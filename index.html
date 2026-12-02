@@ -698,7 +698,7 @@ footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px
   // ---------- public mode ----------
   if (PUBLIC) {
     $("#vip").hidden = false;
-    document.querySelector('.tabs button[data-t="open"]').remove();
+    
     $("#since").dataset.pub = "1";
     document.querySelector(".hero h1").innerHTML = "Wyniki sygnałów z mojego VIP. <em>Ze wszystkimi stopami,</em> bez retuszu.";
     document.querySelector(".sig-sub").innerHTML = 'Chcesz te sygnały na żywo? Napisz „VIP”: <a href="https://t.me/cryptur_xau" target="_blank" rel="noopener">@cryptur_xau</a>';
@@ -719,8 +719,9 @@ footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px
   window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
 
   fetch("trades.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((d) => { data = d; if (PUBLIC) data.trades = data.trades.filter((t) => t.status !== "open"); tab = !PUBLIC && data.trades.some((t) => t.status === "open") ? "open" : "closed"; syncTabs(); render(); })
+    .then((d) => { data = d; tab = !PUBLIC && data.trades.some((t) => t.status === "open") ? "open" : "closed"; syncTabs(); render(); })
     .catch(() => { $("#list").innerHTML = `<div class="empty">Nie udało się wczytać transakcji. Odśwież stronę.</div>`; });
+  setInterval(() => fetch("trades.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((d) => { if (d && (!data || d.updated !== data.updated)) { data = d; syncTabs(); render(); } }).catch(() => {}), 60000);
 
   (async () => {
     if (PUBLIC || !window.claude || !window.claude.use) return;
