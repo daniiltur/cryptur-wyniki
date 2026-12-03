@@ -1187,7 +1187,7 @@
   {
    "id": "v216",
    "open": "2026-11-23T14:13:12Z",
-   "status": "closed",
+   "status": "void",
    "sym": "BTCUSD",
    "side": "sell",
    "entry": [
@@ -1208,10 +1208,7 @@
     {
      "p": 60600.0
     }
-   ],
-   "slHit": "2026-11-23T14:25:00Z",
-   "closed": "2026-11-23T14:25:00Z",
-   "source": "price"
+   ]
   },
   {
    "id": "v219",
