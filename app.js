@@ -27,7 +27,7 @@
     let cum = 0, pk = 0, dd = 0;
     const curve = c.map((t) => { cum += t.r; pk = Math.max(pk, cum); dd = Math.min(dd, cum - pk); return { t, cum }; });
     const win = rs.filter((x) => x > 0.05).length, loss = rs.filter((x) => x < -0.05).length;
-    return { c, n: c.length, win, loss, flat: c.length - win - loss, sum: cum, avg: c.length ? cum / c.length : 0, wr: c.length ? (win / c.length) * 100 : 0, dd, curve, est: c.filter((t) => t.estimate).length, bec: c.filter((t) => t.beConfirmed).length };
+    return { c, n: c.length, win, loss, flat: c.length - win - loss, sum: cum, avg: c.length ? cum / c.length : 0, wr: c.length ? (win / c.length) * 100 : 0, dd, curve, bec: c.filter((t) => t.beConfirmed).length };
   }
 
   function renderSummary(s) {
@@ -35,10 +35,10 @@
     big.textContent = sR(s.sum);
     big.className = "big " + cls(s.sum);
     const first = T.reduce((m, t) => (t.opened < m ? t.opened : m), T[0].opened);
-    $("#sumHint").textContent = `${s.n} ${plural(s.n, "zamknięta transakcja", "zamknięte transakcje", "zamkniętych transakcji")} od ${fDateY.format(new Date(first))}` + (s.est ? ` · ${s.est} z ceną szacowaną` : "") + (s.bec ? ` · ${s.bec} z BE potwierdzonym poza kanałem` : "");
+    $("#sumHint").textContent = `${s.n} ${plural(s.n, "zamknięta transakcja", "zamknięte transakcje", "zamkniętych transakcji")} od ${fDateY.format(new Date(first))}` + (s.bec ? ` · ${s.bec} z BE potwierdzonym poza kanałem` : "");
     const tile = (l, v, h, c = "") => `<div class="tile"><span class="label">${l}</span><span class="v ${c}">${v}</span><span class="h">${h}</span></div>`;
     $("#tiles").innerHTML =
-      tile("Skuteczność", num(s.wr, 0) + "%", `${s.win} na plus, ${s.loss} na minus${s.flat ? `, ${s.flat} ok. zera` : ""}`) +
+      tile("Skuteczność", num(s.wr, 0) + "%", `${s.win} na plus, ${s.loss} na minus${s.flat ? `, ${s.flat} na BE` : ""}`) +
       tile("Średni wynik", sR(s.avg), "na jedną zamkniętą transakcję", cls(s.avg)) +
       tile("Maks. obsunięcie", sR(s.dd, 1), "najgłębszy spadek krzywej od szczytu", s.dd < 0 ? "neg" : "") +
       tile("Stop loss", String(s.c.filter((t) => t.r <= -0.95).length), "pełnych stopów −1R, wszystkie w sumie");
@@ -121,11 +121,11 @@
     else if (t.status === "bez domknięcia") { res = `<span class="part">${sR(t.rRealized)}</span>`; sub = `zamknięta część ·${Math.round(t.openShare * 100)}% brak danych`; }
     else if (t.status === "otwarta") { res = "w grze"; sub = "otwarta"; }
     else { res = "—"; sub = "nie liczę"; }
-    const tags = (t.estimate ? `<span class="tag est">szacunek</span>` : "") + (t.beConfirmed ? `<span class="tag">BE potw.</span>` : "");
+    const tags = (t.beConfirmed ? `<span class="tag">BE potw.</span>` : "");
     const lv = `<div class="levels"><div class="lv e"><span class="k">Wejście</span><span class="x">${px(t.entry[0])} – ${px(t.entry[1])}</span></div><div class="lv s"><span class="k">Stop loss</span><span class="x">${px(t.sl)}</span></div>` +
       t.tps.map((p, i) => `<div class="lv t"><span class="k">Take profit ${i + 1}</span><span class="x">${px(p)}</span>${t.rrTp ? ` <span class="hit">${(t.tpHit || []).includes(i + 1) ? "✓ " : ""}${num(t.rrTp[i], 2)}R</span>` : ""}</div>`).join("") + `</div>`;
     const ev = `<ul class="events"><li><time>${fDT.format(new Date(t.opened))}</time><span>Sygnał, post #${t.post}</span></li>` +
-      t.events.map((e) => `<li><time>${fDT.format(new Date(e.at))}</time><span>${esc(evText(t, e))} · post #${e.post}</span></li>`).join("") + `</ul>`;
+      t.events.map((e) => `<li><time>${fDT.format(new Date(e.at))}</time><span>${esc(evText(t, e))} · ${e.post == null ? "z notowań" + (e.priceSource ? " " + esc(e.priceSource) : "") : "post #" + e.post + (e.byQuotes ? ", czas z notowań" : "")}</span></li>`).join("") + `</ul>`;
     const fl = (t.flags || []).filter((x) => !/stary dziennik|starym dzienniku|stary dziennik/i.test(x));
     const notes = (t.reason ? [t.reason] : []).concat(fl);
     return `<details class="tr"><summary><span class="d">${d}</span><span><span class="sym">${esc(nice(t.sym))}</span><span class="side">${SIDE[t.side]}</span>${tags}</span><span class="meta">${esc(t.market)} · post #${t.post}<span class="d-m"> · ${d}</span></span><span class="res">${res}<small>${esc(sub)}</small></span></summary><div class="body">${lv}${ev}${notes.length ? `<div class="flags">${notes.map((n) => `<p>${esc(n[0].toUpperCase() + n.slice(1))}</p>`).join("")}</div>` : ""}</div></details>`;

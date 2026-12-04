@@ -278,7 +278,7 @@
     }
    ],
    "flags": [
-    "interpretacja: #54 zapowiada BE po TP2, a #56 podaje TP3 i TP4 „dla tych, którzy nie przenieśli stopa na BE” — przyjmuję, że u Daniela reszta zamknęła się na BE"
+    "po TP2 stop na BE (#54); TP3 i TP4 z #56 były „dla tych, którzy nie przenieśli stopa na BE”. Reszta na BE potwierdzona przez autora"
    ],
    "rrTp": [
     0.22,
@@ -340,7 +340,7 @@
     }
    ],
    "flags": [
-    "interpretacja: TP3 (#60) i TP4 (#61) są w kanale, ale #62 pisze o nich „dla tych, którzy nie przenieśli stopa na BE” — przyjmuję BE po TP2 jak w #52; do potwierdzenia"
+    "TP3 (#60) i TP4 (#61) według #62 dotyczą tych, „którzy nie przenieśli stopa na BE”. Reszta na BE po TP2 potwierdzona przez autora"
    ],
    "rrTp": [
     0.37,
@@ -886,11 +886,30 @@
    "post": 101,
    "opened": "2026-11-13T10:10:04Z",
    "market": "złoto",
-   "events": [],
-   "flags": [],
-   "status": "pominięta",
-   "reason": "brak jakiejkolwiek aktualizacji w kanale — nie wiadomo, czy zlecenie weszło",
-   "r": null
+   "events": [
+    {
+     "type": "sl",
+     "post": null,
+     "at": "2026-11-13T13:16:00Z",
+     "byQuotes": true
+    }
+   ],
+   "flags": [
+    "w kanale nie było aktualizacji. Notowania Dukascopy: w chwili posta (11:10) cena była w strefie 3898–3902, więc zlecenie weszło; TP1 3907 nie został osiągnięty, bid zszedł do SL 3885 o 14:16"
+   ],
+   "rrTp": [
+    0.47,
+    0.87,
+    1.4,
+    2.2
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-11-13T13:16:00Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
   },
   {
    "sym": "XAUUSD",
@@ -1027,24 +1046,26 @@
    ],
    "id": 114,
    "post": 114,
-   "opened": "2026-11-18T07:01:29Z",
+   "opened": "2026-11-16T13:30:00Z",
    "market": "waluty",
    "events": [
     {
      "type": "tp",
      "post": 116,
-     "at": "2026-11-18T07:01:33Z",
+     "at": "2026-11-16T19:34:00Z",
+     "byQuotes": true,
      "tp": 1
     },
     {
      "type": "tp",
      "post": 125,
-     "at": "2026-11-18T07:01:47Z",
+     "at": "2026-11-17T15:54:00Z",
+     "byQuotes": true,
      "tp": 2
     }
    ],
    "flags": [
-    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny wejścia i TP nieznane",
+    "repost 18.11 8:01. Godziny z notowań Dukascopy: cena w strefie 1,42970–1,42990 od 16.11 14:30, TP1 16.11 20:34, TP2 17.11 16:54; SL 1,43175 nie został dotknięty przed TP2",
     "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
    "beConfirmed": true,
@@ -1059,7 +1080,7 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-18T07:01:47Z",
+   "closed": "2026-11-17T15:54:00Z",
    "r": 0.27,
    "rAlt": 0.27,
    "estimate": false,
@@ -1085,7 +1106,7 @@
    "events": [],
    "flags": [],
    "status": "pominięta",
-   "reason": "duplikat #110 (te same poziomy, repost 18.11 07:01)",
+   "reason": "duplikat #110 (te same poziomy, repost 18.11 8:01)",
    "r": null
   },
   {
@@ -1114,7 +1135,7 @@
     }
    ],
    "flags": [
-    "repost 18.11 07:01; otwarcie 17.11 08:33 wg poprawki w starym dzienniku",
+    "repost 18.11 8:01 z poprawionymi poziomami; pierwsza wersja to #108 (17.11 9:33), TP1 z posta #113 (17.11 15:41)",
     "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
    "beConfirmed": true,
@@ -1149,35 +1170,39 @@
    ],
    "id": 120,
    "post": 120,
-   "opened": "2026-11-18T07:01:41Z",
+   "opened": "2026-11-17T09:16:00Z",
    "market": "złoto",
    "events": [
     {
      "type": "tp",
      "post": 121,
-     "at": "2026-11-18T07:01:43Z",
+     "at": "2026-11-17T09:41:00Z",
+     "byQuotes": true,
      "tp": 1
     },
     {
      "type": "tp",
      "post": 122,
-     "at": "2026-11-18T07:01:44Z",
+     "at": "2026-11-17T11:49:00Z",
+     "byQuotes": true,
      "tp": 2
     },
     {
      "type": "tp",
      "post": 123,
-     "at": "2026-11-18T07:01:45Z",
+     "at": "2026-11-17T15:42:00Z",
+     "byQuotes": true,
      "tp": 3
     },
     {
      "type": "be",
      "post": 124,
-     "at": "2026-11-18T07:01:47Z"
+     "at": "2026-11-17T15:42:00Z",
+     "byQuotes": true
     }
    ],
    "flags": [
-    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny nieznane",
+    "repost 18.11 8:01. Godziny z notowań Dukascopy: cena w strefie 3858–3861 od 17.11 10:16 (pierwszy raz po sygnale #108/#117 z 9:33), TP1 10:41, TP2 12:49, TP3 16:42; minimum przed TP3 3836,66, SL 3836 nietknięty",
     "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
    "beConfirmed": true,
@@ -1193,7 +1218,7 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-11-18T07:01:47Z",
+   "closed": "2026-11-17T15:42:00Z",
    "r": 0.44,
    "rAlt": 0.17,
    "estimate": false,
@@ -1409,11 +1434,13 @@
     {
      "type": "close",
      "post": 140,
-     "at": "2026-11-19T14:56:34Z"
+     "at": "2026-11-19T14:56:34Z",
+     "price": 3706.395,
+     "priceSource": "Dukascopy"
     }
    ],
    "flags": [
-    "#140 „Domykam resztę” 14:56, a TP3/TP4 są „dla tych, którzy nie wyszli z złota” (#146, #150) — cena domknięcia nieznana, wycena ostrożna po BE"
+    "#140 „Domykam resztę” 15:56; TP3/TP4 były „dla tych, którzy nie wyszli z złota” (#146, #150). Cena domknięcia: ask XAUUSD w chwili posta, 3706,395 (Dukascopy)"
    ],
    "rrTp": [
     0.33,
@@ -1427,9 +1454,9 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-19T14:56:34Z",
-   "r": 0.22,
-   "rAlt": 0.22,
-   "estimate": true,
+   "r": 0.5,
+   "rAlt": 0.5,
+   "estimate": false,
    "outcome": "domknięta ręcznie"
   },
   {
@@ -1913,11 +1940,13 @@
     {
      "type": "close",
      "post": 195,
-     "at": "2026-11-23T09:17:47Z"
+     "at": "2026-11-23T09:17:47Z",
+     "price": 3624.315,
+     "priceSource": "Dukascopy"
     }
    ],
    "flags": [
-    "#195 „zamykam po bieżącej cenie rynkowej ze stratą” — cena nieznana, wycena ostrożna −1R"
+    "#195 „zamykam po bieżącej cenie rynkowej ze stratą”. Cena: ask XAUUSD w chwili posta, 3624,315 (Dukascopy)"
    ],
    "rrTp": [
     0.23,
@@ -1928,9 +1957,9 @@
    "tpHit": [],
    "status": "zamknięta",
    "closed": "2026-11-23T09:17:47Z",
-   "r": -1.0,
-   "rAlt": -1.0,
-   "estimate": true,
+   "r": -0.74,
+   "rAlt": -0.74,
+   "estimate": false,
    "outcome": "domknięta ręcznie"
   },
   {
@@ -2106,7 +2135,7 @@
     }
    ],
    "flags": [
-    "stop z posta #223 „SL na BTC mamy” (bez odpowiedzi na sygnał; jedyny otwarty BTC)"
+    "stop z posta #223 „SL na BTC mamy”. Notowania Binance: wejście w strefę 15:14, cena przebiła SL 64050 o 15:25, post o 15:27. #197 zamknął się stopem wcześniej (#214, 15:00)"
    ],
    "rrTp": [
     0.64,
@@ -2289,11 +2318,13 @@
     {
      "type": "close",
      "post": 246,
-     "at": "2026-11-24T13:43:46Z"
+     "at": "2026-11-24T13:43:46Z",
+     "price": 0.83803,
+     "priceSource": "Dukascopy"
     }
    ],
    "flags": [
-    "#246 „zamykam pozostałości po cenie rynkowej” — cena nieznana, BE nie był ogłoszony; wycena ostrożna po pierwotnym SL"
+    "#246 „zamykam pozostałości po cenie rynkowej”. Cena: ask USDCHF w chwili posta, 0,83803 (Dukascopy)"
    ],
    "rrTp": [
     0.51,
@@ -2306,9 +2337,9 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-24T13:43:46Z",
-   "r": 0.01,
-   "rAlt": 0.01,
-   "estimate": true,
+   "r": 1.55,
+   "rAlt": 1.55,
+   "estimate": false,
    "outcome": "domknięta ręcznie"
   },
   {
@@ -3413,11 +3444,13 @@
     {
      "type": "close",
      "post": 369,
-     "at": "2026-12-01T13:27:32Z"
+     "at": "2026-12-01T13:27:32Z",
+     "price": 60932.05,
+     "priceSource": "Binance"
     }
    ],
    "flags": [
-    "#369 „Domykam resztę BTC” — cena nieznana, wycena ostrożna po BE 60450"
+    "#369 „Domykam resztę BTC”. Cena: BTCUSDT na początku minuty posta, 60932,05 (Binance)"
    ],
    "rrTp": [
     0.54,
@@ -3432,9 +3465,9 @@
    ],
    "status": "zamknięta",
    "closed": "2026-12-01T13:27:32Z",
-   "r": 0.63,
-   "rAlt": 0.29,
-   "estimate": true,
+   "r": 0.81,
+   "rAlt": 0.66,
+   "estimate": false,
    "outcome": "domknięta ręcznie"
   },
   {
