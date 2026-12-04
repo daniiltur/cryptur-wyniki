@@ -2169,7 +2169,7 @@
   {
    "id": "v415",
    "open": "2026-12-03T11:11:35Z",
-   "status": "open",
+   "status": "closed",
    "sym": "USDCAD",
    "side": "sell",
    "entry": [
@@ -2189,7 +2189,8 @@
      "p": 1.4217
     }
    ],
-   "source": "price"
+   "source": "price",
+   "closed": "2026-12-04T07:15:00Z"
   }
  ]
 }
