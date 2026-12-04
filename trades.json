@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:06:28Z",
- "source": "VIP Cryptur, posty #30–#419",
+ "updated": "2026-12-04T11:34:25Z",
+ "source": "VIP Cryptur, posty #30–#424",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
   {
@@ -4216,6 +4216,38 @@
     1.93,
     2.46,
     3.62
+   ],
+   "tpHit": [],
+   "status": "otwarta",
+   "r": null
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "sell",
+   "entry": [
+    1573.0,
+    1578.0
+   ],
+   "sl": 1601.0,
+   "tps": [
+    1555.0,
+    1543.0,
+    1527.0,
+    1498.0
+   ],
+   "id": 421,
+   "post": 421,
+   "opened": "2026-12-04T10:25:54Z",
+   "market": "krypto",
+   "events": [],
+   "flags": [
+    "#422 „wchodzę teraz” (11:26)"
+   ],
+   "rrTp": [
+    0.8,
+    1.27,
+    1.9,
+    3.04
    ],
    "tpHit": [],
    "status": "otwarta",
