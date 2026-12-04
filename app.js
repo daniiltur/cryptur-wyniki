@@ -15,7 +15,7 @@
   const px = (v) => (/^[A-Z]{6}$/.test(SYM) && !/XAU/.test(SYM) ? Number(v).toFixed(/JPY/.test(SYM) ? 3 : 5) : String(v)).replace(".", ",");
   const nice = (s) => (/^[A-Z]{6}$/.test(s) ? s.slice(0, 3) + "/" + s.slice(3) : s);
   const SIDE = { buy: "kupno", sell: "sprzedaż" };
-  const MARKETS = ["złoto", "waluty", "krypto", "indeksy"];
+  const MARKETS = ["złoto", "waluty", "krypto", "indeksy", "akcje"];
   const STATUS = [["zamknięta", "Zamknięte"], ["bez domknięcia", "Bez domknięcia"], ["otwarta", "Otwarte"], ["pominięta", "Pominięte"]];
   const plural = (n, a, b, c) => (n === 1 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? b : c);
   const state = { status: "zamknięta", market: "all", month: "all", limit: 25 };
@@ -95,7 +95,7 @@
     $("#byMarket").innerHTML = rows.map(({ m, s }) => {
       const w = (Math.abs(s.sum) / max) * 50;
       return `<div class="bar-row"><div>${m[0].toUpperCase() + m.slice(1)}<span class="n">${s.n} ${plural(s.n, "transakcja", "transakcje", "transakcji")}</span></div><div class="track"><div class="fill ${s.sum >= 0 ? "p" : "n"}" style="width:${w}%"></div></div><div class="val ${cls(s.sum)}">${sR(s.sum)}</div></div>`;
-    }).join("") + `<p class="sub">Krypto to BTC i ETH, indeksy to GER40.</p>`;
+    }).join("") + `<p class="sub">Krypto to BTC i ETH, indeksy to GER40. Akcje: na razie bez transakcji z wejściem i stopem, więc 0.</p>`;
     const months = [...new Set(T.filter((t) => t.closed).map((t) => monthKey(t.closed)))].sort();
     $("#byMonth").innerHTML = `<table class="mini"><thead><tr><th>Miesiąc</th><th class="r">Transakcje</th><th class="r">Skuteczność</th><th class="r">Suma R</th></tr></thead><tbody>` +
       months.map((mk) => { const s = stats(T.filter((t) => t.closed && monthKey(t.closed) === mk)); const label = fMonth.format(new Date(mk + "-15T12:00:00Z"));
