@@ -92,11 +92,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-03T12:42:00Z",
+     "at": "2026-11-03T12:05:00Z",
      "byQuotes": true,
-     "level": 1.39815
+     "level": 1.39575
     }
    ],
    "flags": [
@@ -112,11 +112,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-03T12:42:00Z",
-   "r": -0.69,
-   "rAlt": -0.69,
+   "closed": "2026-11-03T12:05:00Z",
+   "r": 0.06,
+   "rAlt": 0.06,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "USDCHF",
@@ -143,11 +143,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-04T15:09:00Z",
+     "at": "2026-11-04T13:30:00Z",
      "byQuotes": true,
-     "level": 0.81835
+     "level": 0.8156
     }
    ],
    "flags": [
@@ -163,11 +163,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-04T15:09:00Z",
-   "r": -0.7,
-   "rAlt": -0.7,
+   "closed": "2026-11-04T13:30:00Z",
+   "r": 0.05,
+   "rAlt": 0.05,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "GBPUSD",
@@ -881,11 +881,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-13T12:47:00Z",
+     "at": "2026-11-13T10:16:00Z",
      "byQuotes": true,
-     "level": 3886.0
+     "level": 3897.5
     }
    ],
    "flags": [
@@ -902,11 +902,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-13T12:47:00Z",
-   "r": -0.61,
-   "rAlt": -0.61,
+   "closed": "2026-11-13T10:16:00Z",
+   "r": 0.14,
+   "rAlt": 0.14,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -1188,11 +1188,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-17T15:41:00Z",
+     "at": "2026-11-17T14:42:00Z",
      "byQuotes": true,
-     "level": 1.3206
+     "level": 1.3188499999999999
     }
    ],
    "flags": [
@@ -1209,11 +1209,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-17T15:41:00Z",
-   "r": -0.63,
-   "rAlt": -0.63,
+   "closed": "2026-11-17T14:42:00Z",
+   "r": 0.12,
+   "rAlt": 0.12,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -1385,15 +1385,15 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-19T11:57:00Z",
+     "at": "2026-11-19T11:05:00Z",
      "byQuotes": true,
-     "level": 3721.0
+     "level": 3732.0
     }
    ],
    "flags": [
-    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — to propozycja, nie mój ruch; stop na BE liczę domyślnie od TP2",
+    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — post nie mówi, że stop został, więc liczę po mojej regule: po TP1 stop na BE",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -1407,11 +1407,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T11:57:00Z",
-   "r": -0.64,
-   "rAlt": -0.64,
+   "closed": "2026-11-19T11:05:00Z",
+   "r": 0.11,
+   "rAlt": 0.11,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "GER40",
@@ -1567,11 +1567,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-20T05:10:00Z",
+     "at": "2026-11-19T15:36:00Z",
      "byQuotes": true,
-     "level": 0.84171
+     "level": 0.84335
     }
    ],
    "flags": [
@@ -1588,11 +1588,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-20T05:10:00Z",
-   "r": -0.67,
-   "rAlt": -0.67,
+   "closed": "2026-11-19T15:36:00Z",
+   "r": 0.08,
+   "rAlt": 0.08,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -1628,6 +1628,7 @@
     }
    ],
    "flags": [
+    "#158 „po tp2 przestawiam na BE” — tu wyjątek od reguły: stop na BE dopiero po TP2, więc reszta poszła do pierwotnego SL",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -2470,11 +2471,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-30T06:23:00Z",
+     "at": "2026-11-25T19:05:00Z",
      "byQuotes": true,
-     "level": 159.68
+     "level": 159.17000000000002
     }
    ],
    "flags": [
@@ -2490,11 +2491,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-30T06:23:00Z",
-   "r": -0.59,
-   "rAlt": -0.59,
+   "closed": "2026-11-25T19:05:00Z",
+   "r": 0.16,
+   "rAlt": 0.16,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "EURUSD",
@@ -3626,11 +3627,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-01T12:32:00Z",
+     "at": "2026-12-01T10:31:00Z",
      "byQuotes": true,
-     "level": 3676.5
+     "level": 3656.0
     }
    ],
    "flags": [
@@ -3647,11 +3648,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-01T12:32:00Z",
-   "r": -0.69,
-   "rAlt": -0.69,
+   "closed": "2026-12-01T10:31:00Z",
+   "r": 0.06,
+   "rAlt": 0.06,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -3923,7 +3924,7 @@
     }
    ],
    "flags": [
-    "#397 „SL na 1661 po osiągnięciu TP1” — stary dziennik (v388) liczył pełne −1R i pominął TP1"
+    "#397 „SL na 1661 po osiągnięciu TP1” — tu wyjątek od reguły: stop nie był na BE, reszta zamknięta na pierwotnym SL (wg posta). Stary dziennik (v388) liczył pełne −1R i pominął TP1"
    ],
    "rrTp": [
     0.42,
@@ -4127,11 +4128,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-03T09:49:00Z",
+     "at": "2026-12-03T09:23:00Z",
      "byQuotes": true,
-     "level": 3680.0
+     "level": 3661.0
     }
    ],
    "flags": [
@@ -4147,11 +4148,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-03T09:49:00Z",
-   "r": -0.64,
-   "rAlt": -0.64,
+   "closed": "2026-12-03T09:23:00Z",
+   "r": 0.11,
+   "rAlt": 0.11,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "USDCAD",
