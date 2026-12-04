@@ -39,9 +39,10 @@
     <h2 id="h-sum" class="sr">Podsumowanie</h2>
     <div class="summary">
       <div class="card hero-num">
-        <span class="label">Suma R · zamknięte transakcje</span>
+        <span class="label" id="sumLabel">Suma R · zamknięte transakcje</span>
         <span class="big" id="sumR">…</span>
         <span class="hint" id="sumHint"></span>
+        <span class="hint split" id="sumSplit"></span>
       </div>
       <div class="tiles" id="tiles"></div>
     </div>
@@ -82,7 +83,7 @@
   </section>
 
   <section class="wrap" id="otwarte" aria-labelledby="h-open">
-    <div class="card-head flat"><h2 id="h-open">Otwarte teraz</h2><p class="sub">Pozycje w grze. Do wyniku wchodzą dopiero po zamknięciu.</p></div>
+    <div class="card-head flat"><h2 id="h-open">Otwarte teraz</h2><p class="sub">Pozycje w grze. Do sumy wchodzi tylko część już zamknięta na TP, reszta po zamknięciu.</p></div>
     <div id="openList" class="list"></div>
   </section>
 

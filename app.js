@@ -44,8 +44,13 @@
 
   function renderSummary(s) {
     const big = $("#sumR");
-    big.textContent = sR(s.sum);
-    big.className = "big " + cls(s.sum);
+    // VIP: do sumy dochodzi część otwartych pozycji już zamknięta na TP (methodology.md §12); publiczna: tylko zamknięte
+    const part = PUBLIC ? [] : T.filter((t) => t.status === "otwarta" && t.rRealized != null && inPeriod(t.lastUpdate));
+    const pr = part.reduce((a, t) => a + t.rRealized, 0), total = s.sum + pr;
+    big.textContent = sR(total);
+    big.className = "big " + cls(total);
+    $("#sumLabel").textContent = part.length ? "Suma R · zamknięte + zamknięte części otwartych" : "Suma R · zamknięte transakcje";
+    $("#sumSplit").innerHTML = part.length ? `${s.n} ${plural(s.n, "zamknięta", "zamknięte", "zamkniętych")} (${sR(s.sum)}) + ${part.length} ${plural(part.length, "otwarta", "otwarte", "otwartych")} z częściowo zamkniętym zyskiem (${sR(pr)})` : PUBLIC ? "Tu liczę tylko zamknięte transakcje. Część zysku z pozycji, które są jeszcze otwarte, doliczam po ich zamknięciu, dlatego wynik w VIP-ie może się chwilowo różnić." : "";
     const first = T.reduce((m, t) => (t.opened < m ? t.opened : m), T[0].opened);
     const lbl = PERIODS.find((p) => p[0] === state.period)[1].toLowerCase();
     $("#sumHint").textContent = `${s.n} ${plural(s.n, "zamknięta transakcja", "zamknięte transakcje", "zamkniętych transakcji")} ` + (state.period === "all" ? `od ${fDateY.format(new Date(first))}` : `· okres: ${lbl}`) + (s.rq ? ` · w ${s.rq} reszta policzona z notowań` : "");
@@ -59,7 +64,7 @@
       tile("Zysk / strata", `${sR(s.avgWin)} <span class="slash">/</span> ${sR(s.avgLoss)}`, "średnio na transakcję na plus i na minus");
     const un = T.filter((t) => t.status === "bez domknięcia"), op = T.filter((t) => t.status === "otwarta");
     const realized = un.reduce((a, t) => a + t.rRealized, 0);
-    $("#unsettledNote").innerHTML = !un.length ? (PUBLIC ? "Tu jest historia zamkniętych transakcji. Otwarte pozycje prowadzę na żywo w VIP-ie." : op.length ? `Otwarte teraz: ${op.length}. Wchodzą do wyniku dopiero po zamknięciu.` : "") : `<b>${un.length} ${plural(un.length, "transakcja", "transakcje", "transakcji")} bez domknięcia</b> nie ${un.length === 1 ? "wchodzi" : "wchodzą"} do sumy: po TP w kanale nie napisałem, jak zamknęła się reszta. Zamknięte części dają razem ${sR(realized)}, reszta to brak danych. Uzupełnię je i wtedy wejdą do wyniku.` + (op.length ? ` Otwarte teraz: ${op.length}.` : "");
+    $("#unsettledNote").innerHTML = !un.length ? (PUBLIC ? "" : op.length ? `Otwarte teraz: ${op.length}. Do sumy wchodzi tylko to, co już zamknąłem na TP, resztę doliczam po zamknięciu.` : "") : `<b>${un.length} ${plural(un.length, "transakcja", "transakcje", "transakcji")} bez domknięcia</b> nie ${un.length === 1 ? "wchodzi" : "wchodzą"} do sumy: po TP w kanale nie napisałem, jak zamknęła się reszta. Zamknięte części dają razem ${sR(realized)}, reszta to brak danych. Uzupełnię je i wtedy wejdą do wyniku.` + (op.length ? ` Otwarte teraz: ${op.length}.` : "");
   }
 
   function renderCurve(s) {

@@ -55,6 +55,8 @@ section { margin-bottom: 18px; }
 .hero-num { display: flex; flex-direction: column; gap: 6px; }
 .big { font-family: var(--display); font-weight: 800; font-size: 76px; line-height: .9; }
 .hint { color: var(--muted); font-size: 14px; }
+.hint.split { display: block; margin-top: 8px; max-width: 46ch; line-height: 1.45; }
+.hint.split:empty { display: none; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
 .tile .v { display: block; font-family: var(--display); font-weight: 700; font-size: 34px; line-height: 1; margin-top: 8px; }
