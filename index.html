@@ -17,8 +17,9 @@
 <body>
 <header class="top wrap">
   <img src="assets/logo-dark.svg" alt="Cryptur" class="logo" width="150" height="34">
+  <span class="live" id="live" hidden><i aria-hidden="true"></i><a href="#otwarte" id="liveTxt"></a></span>
   <nav class="nav" aria-label="Sekcje">
-    <a href="#transakcje">Transakcje</a><a href="#jak-licze">Jak liczę</a><a href="#ryzyko">Ryzyko</a>
+    <a href="#transakcje">Transakcje</a><a href="#kalendarz">Kalendarz</a><a href="#jak-licze">Jak liczę</a><a href="#ryzyko">Ryzyko</a>
   </nav>
 </header>
 
@@ -28,6 +29,11 @@
     <h1>Każda transakcja. <span class="acc">Policzona</span> tak, jak ją zamykam.</h1>
     <p class="lead">Tu jest wszystko, co wrzuciłem do VIP-a od 3 listopada: wejścia, stopy, częściowe zamknięcia i BE. Każda pozycja ma numer posta z kanału, więc możesz ją sprawdzić. To moje decyzje, a nie rekomendacje dla ciebie.</p>
   </section>
+
+  <div class="wrap period-bar">
+    <div class="seg" id="fPeriod" role="radiogroup" aria-label="Okres"></div>
+    <span class="period-note" id="periodNote"></span>
+  </div>
 
   <section class="wrap" aria-labelledby="h-sum">
     <h2 id="h-sum" class="sr">Podsumowanie</h2>
@@ -42,6 +48,8 @@
     <p class="note" id="unsettledNote"></p>
   </section>
 
+  <div class="ticker" aria-label="Ostatnie wyniki"><div class="ticker-track" id="ticker"></div></div>
+
   <section class="wrap" aria-labelledby="h-curve">
     <div class="card chart-card">
       <div class="card-head">
@@ -55,13 +63,27 @@
 
   <section class="wrap split" aria-label="Podział wyników">
     <div class="card">
-      <div class="card-head"><h2>Według rynku</h2><p class="sub">Suma R i liczba zamkniętych transakcji</p></div>
+      <div class="card-head row-head"><div><h2 id="h-by">Według rynku</h2><p class="sub">Suma R i liczba zamkniętych transakcji</p></div>
+        <div class="seg small" id="fBy" role="radiogroup" aria-label="Podział"><button class="chip" role="radio" data-by="market" aria-checked="true">Rynek</button><button class="chip" role="radio" data-by="sym" aria-checked="false">Instrument</button></div></div>
       <div id="byMarket" class="bars"></div>
     </div>
     <div class="card">
       <div class="card-head"><h2>Według miesiąca</h2><p class="sub">Data zamknięcia</p></div>
       <div id="byMonth"></div>
     </div>
+  </section>
+
+  <section class="wrap" id="kalendarz" aria-labelledby="h-cal">
+    <div class="card">
+      <div class="card-head row-head"><div><h2 id="h-cal">Kalendarz</h2><p class="sub">Suma R z transakcji zamkniętych danego dnia</p></div>
+        <div class="cal-nav"><button class="navb" id="calPrev" aria-label="Poprzedni miesiąc">‹</button><span id="calTitle"></span><button class="navb" id="calNext" aria-label="Następny miesiąc">›</button></div></div>
+      <div class="cal" id="cal"></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="otwarte" aria-labelledby="h-open">
+    <div class="card-head flat"><h2 id="h-open">Otwarte teraz</h2><p class="sub">Pozycje w grze. Do wyniku wchodzą dopiero po zamknięciu.</p></div>
+    <div id="openList" class="list"></div>
   </section>
 
   <section class="wrap" id="transakcje" aria-labelledby="h-list">
@@ -73,6 +95,7 @@
       <div class="seg" id="fStatus" role="radiogroup" aria-label="Status"></div>
       <div class="seg" id="fMarket" role="radiogroup" aria-label="Rynek"></div>
       <label class="sel"><span class="sr">Miesiąc</span><select id="fMonth"></select></label>
+      <label class="sel"><span class="sr">Sortowanie</span><select id="fSort"><option value="new">Najnowsze</option><option value="old">Najstarsze</option><option value="best">Najlepszy wynik</option><option value="worst">Najgorszy wynik</option></select></label>
     </div>
     <div id="list" class="list" aria-live="polite"></div>
   </section>
@@ -118,7 +141,7 @@
 
 <footer class="foot wrap">
   <img src="assets/favicon.svg" alt="" width="28" height="28">
-  <p id="updated">Dane z kanału VIP Cryptur.</p>
+  <div><p id="updated">Dane z kanału VIP Cryptur.</p><p>Pytania: <a href="https://t.me/cryptur_xau" target="_blank" rel="noopener">@cryptur_xau</a> · odpisuję sam.</p></div>
 </footer>
 
 <script src="app.js" defer></script>
