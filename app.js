@@ -27,7 +27,7 @@
     let cum = 0, pk = 0, dd = 0;
     const curve = c.map((t) => { cum += t.r; pk = Math.max(pk, cum); dd = Math.min(dd, cum - pk); return { t, cum }; });
     const win = rs.filter((x) => x > 0.05).length, loss = rs.filter((x) => x < -0.05).length;
-    return { c, n: c.length, win, loss, flat: c.length - win - loss, sum: cum, avg: c.length ? cum / c.length : 0, wr: c.length ? (win / c.length) * 100 : 0, dd, curve, bec: c.filter((t) => t.beConfirmed).length };
+    return { c, n: c.length, win, loss, flat: c.length - win - loss, sum: cum, avg: c.length ? cum / c.length : 0, wr: c.length ? (win / c.length) * 100 : 0, dd, curve, rq: c.filter((t) => t.remainderByQuotes).length };
   }
 
   function renderSummary(s) {
@@ -35,7 +35,7 @@
     big.textContent = sR(s.sum);
     big.className = "big " + cls(s.sum);
     const first = T.reduce((m, t) => (t.opened < m ? t.opened : m), T[0].opened);
-    $("#sumHint").textContent = `${s.n} ${plural(s.n, "zamknięta transakcja", "zamknięte transakcje", "zamkniętych transakcji")} od ${fDateY.format(new Date(first))}` + (s.bec ? ` · ${s.bec} z BE potwierdzonym poza kanałem` : "");
+    $("#sumHint").textContent = `${s.n} ${plural(s.n, "zamknięta transakcja", "zamknięte transakcje", "zamkniętych transakcji")} od ${fDateY.format(new Date(first))}` + (s.rq ? ` · w ${s.rq} reszta policzona z notowań` : "");
     const tile = (l, v, h, c = "") => `<div class="tile"><span class="label">${l}</span><span class="v ${c}">${v}</span><span class="h">${h}</span></div>`;
     $("#tiles").innerHTML =
       tile("Skuteczność", num(s.wr, 0) + "%", `${s.win} na plus, ${s.loss} na minus${s.flat ? `, ${s.flat} na BE` : ""}`) +
@@ -107,6 +107,8 @@
     if (e.type === "tp") { const sh = e.share ? Math.round(e.share * 100) : shares[e.tp - 1];
       return `TP${e.tp} ${e.price ? "zrealizowany po " + px(e.price) : px(t.tps[e.tp - 1])}${e.tp === t.tps.length ? ", zamknięta reszta" : sh ? `, zamknięte ${sh}%` : ""}`; }
     if (e.type === "be") return `Stop na BE${e.level ? " (" + px(e.level) + ")" : ""}`;
+    if (e.type === "slexit") return `Stop loss ${px(e.level)} (stop jeszcze nie na BE), reszta zamknięta`;
+    if (e.type === "beexit") return `Cena wróciła do BE (${px(e.level)}), reszta zamknięta`;
     if (e.type === "slmove") return `Stop przesunięty na ${px(e.level)}`;
     if (e.type === "sl") return t.tpHit && t.tpHit.length || t.events.some((x) => x.type === "slmove" || x.type === "be") ? "Reszta zamknięta na stopie" : "Stop loss";
     if (e.type === "close") return e.price ? `Reszta domknięta ręcznie po ${px(e.price)}` : "Reszta domknięta ręcznie, bez podanej ceny";
@@ -121,7 +123,7 @@
     else if (t.status === "bez domknięcia") { res = `<span class="part">${sR(t.rRealized)}</span>`; sub = `zamknięta część ·${Math.round(t.openShare * 100)}% brak danych`; }
     else if (t.status === "otwarta") { res = "w grze"; sub = "otwarta"; }
     else { res = "—"; sub = "nie liczę"; }
-    const tags = (t.beConfirmed ? `<span class="tag">BE potw.</span>` : "");
+    const tags = (t.remainderByQuotes ? `<span class="tag">z notowań</span>` : "");
     const lv = `<div class="levels"><div class="lv e"><span class="k">Wejście</span><span class="x">${px(t.entry[0])} – ${px(t.entry[1])}</span></div><div class="lv s"><span class="k">Stop loss</span><span class="x">${px(t.sl)}</span></div>` +
       t.tps.map((p, i) => `<div class="lv t"><span class="k">Take profit ${i + 1}</span><span class="x">${px(p)}</span>${t.rrTp ? ` <span class="hit">${(t.tpHit || []).includes(i + 1) ? "✓ " : ""}${num(t.rrTp[i], 2)}R</span>` : ""}</div>`).join("") + `</div>`;
     const ev = `<ul class="events"><li><time>${fDT.format(new Date(t.opened))}</time><span>Sygnał, post #${t.post}</span></li>` +

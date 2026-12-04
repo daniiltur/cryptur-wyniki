@@ -90,12 +90,19 @@
      "post": 34,
      "at": "2026-11-03T11:49:16Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-03T12:42:00Z",
+     "byQuotes": true,
+     "level": 1.39815
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.25,
     0.63,
@@ -105,11 +112,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-03T11:49:16Z",
-   "r": 0.06,
-   "rAlt": 0.06,
+   "closed": "2026-11-03T12:42:00Z",
+   "r": -0.69,
+   "rAlt": -0.69,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "USDCHF",
@@ -134,12 +141,19 @@
      "post": 46,
      "at": "2026-11-04T12:54:39Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-04T15:09:00Z",
+     "byQuotes": true,
+     "level": 0.81835
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.19,
     0.4,
@@ -149,11 +163,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-04T12:54:39Z",
-   "r": 0.05,
-   "rAlt": 0.05,
+   "closed": "2026-11-04T15:09:00Z",
+   "r": -0.7,
+   "rAlt": -0.7,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "GBPUSD",
@@ -272,14 +286,18 @@
      "at": "2026-11-05T12:40:27Z"
     },
     {
-     "type": "sl",
-     "post": 56,
-     "at": "2026-11-05T17:16:41Z"
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-05T13:48:00Z",
+     "byQuotes": true,
+     "level": 4126.0
     }
    ],
    "flags": [
-    "po TP2 stop na BE (#54); TP3 i TP4 z #56 były „dla tych, którzy nie przenieśli stopa na BE”. Reszta na BE potwierdzona przez autora"
+    "#54: plan przeniesienia stopa na BE po TP2; #56 podaje TP3 i TP4 „dla tych, którzy nie przenieśli stopa”. Posta o wyjściu nie ma",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
+   "remainderByQuotes": true,
    "rrTp": [
     0.22,
     0.42,
@@ -291,7 +309,7 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-05T17:16:41Z",
+   "closed": "2026-11-05T13:48:00Z",
    "r": 0.16,
    "rAlt": 0.16,
    "estimate": false,
@@ -329,19 +347,25 @@
      "tp": 2
     },
     {
-     "type": "be",
-     "post": 62,
-     "at": "2026-11-06T14:02:37Z"
+     "type": "tp",
+     "post": null,
+     "at": "2026-11-06T14:05:00Z",
+     "byQuotes": true,
+     "tp": 3
     },
     {
-     "type": "sl",
-     "post": 62,
-     "at": "2026-11-06T14:02:37Z"
+     "type": "tp",
+     "post": null,
+     "at": "2026-11-06T14:19:00Z",
+     "byQuotes": true,
+     "tp": 4
     }
    ],
    "flags": [
-    "TP3 (#60) i TP4 (#61) według #62 dotyczą tych, „którzy nie przenieśli stopa na BE”. Reszta na BE po TP2 potwierdzona przez autora"
+    "#62: TP3 (#60) i TP4 (#61) „dla tych, którzy nie przenieśli stopa na BE”. Posta o wyjściu nie ma",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
+   "remainderByQuotes": true,
    "rrTp": [
     0.37,
     0.67,
@@ -350,14 +374,16 @@
    ],
    "tpHit": [
     1,
-    2
+    2,
+    3,
+    4
    ],
    "status": "zamknięta",
-   "closed": "2026-11-06T14:02:37Z",
-   "r": 0.26,
-   "rAlt": 0.26,
+   "closed": "2026-11-06T14:19:00Z",
+   "r": 1.03,
+   "rAlt": 1.19,
    "estimate": false,
-   "outcome": "TP + BE"
+   "outcome": "wszystkie TP"
   },
   {
    "sym": "EURUSD",
@@ -450,12 +476,19 @@
      "post": 68,
      "at": "2026-11-09T07:45:34Z",
      "tp": 3
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-09T12:38:00Z",
+     "byQuotes": true,
+     "level": 4118.5
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.35,
     0.8,
@@ -468,11 +501,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-11-09T07:45:34Z",
+   "closed": "2026-11-09T12:38:00Z",
    "r": 0.59,
    "rAlt": 0.29,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "USDCHF",
@@ -846,12 +879,19 @@
      "post": 100,
      "at": "2026-11-13T10:04:01Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-13T12:47:00Z",
+     "byQuotes": true,
+     "level": 3886.0
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.57,
     0.91,
@@ -862,11 +902,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-13T10:04:01Z",
-   "r": 0.14,
-   "rAlt": 0.14,
+   "closed": "2026-11-13T12:47:00Z",
+   "r": -0.61,
+   "rAlt": -0.61,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "XAUUSD",
@@ -946,12 +986,19 @@
      "post": 107,
      "at": "2026-11-16T14:56:44Z",
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-16T15:20:00Z",
+     "byQuotes": true,
+     "level": 3869.5
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.44,
     0.9,
@@ -963,11 +1010,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-16T14:56:44Z",
+   "closed": "2026-11-16T15:20:00Z",
    "r": 0.33,
    "rAlt": 0.33,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "GBPUSD",
@@ -1062,13 +1109,20 @@
      "at": "2026-11-17T15:54:00Z",
      "byQuotes": true,
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-17T21:29:00Z",
+     "byQuotes": true,
+     "level": 1.4298
     }
    ],
    "flags": [
     "repost 18.11 8:01. Godziny z notowań Dukascopy: cena w strefie 1,42970–1,42990 od 16.11 14:30, TP1 16.11 20:34, TP2 17.11 16:54; SL 1,43175 nie został dotknięty przed TP2",
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.36,
     0.7,
@@ -1080,11 +1134,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-17T15:54:00Z",
+   "closed": "2026-11-17T21:29:00Z",
    "r": 0.27,
    "rAlt": 0.27,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "EURUSD",
@@ -1132,13 +1186,20 @@
      "post": 113,
      "at": "2026-11-17T14:41:06Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-17T15:41:00Z",
+     "byQuotes": true,
+     "level": 1.3206
     }
    ],
    "flags": [
     "repost 18.11 8:01 z poprawionymi poziomami; pierwsza wersja to #108 (17.11 9:33), TP1 z posta #113 (17.11 15:41)",
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.47,
     1.04,
@@ -1148,11 +1209,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-17T14:41:06Z",
-   "r": 0.12,
-   "rAlt": 0.12,
+   "closed": "2026-11-17T15:41:00Z",
+   "r": -0.63,
+   "rAlt": -0.63,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "XAUUSD",
@@ -1199,13 +1260,20 @@
      "post": 124,
      "at": "2026-11-17T15:42:00Z",
      "byQuotes": true
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-17T18:12:00Z",
+     "byQuotes": true,
+     "level": 3859.5
     }
    ],
    "flags": [
     "repost 18.11 8:01. Godziny z notowań Dukascopy: cena w strefie 3858–3861 od 17.11 10:16 (pierwszy raz po sygnale #108/#117 z 9:33), TP1 10:41, TP2 12:49, TP3 16:42; minimum przed TP3 3836,66, SL 3836 nietknięty",
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.23,
     0.45,
@@ -1218,11 +1286,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-11-17T15:42:00Z",
+   "closed": "2026-11-17T18:12:00Z",
    "r": 0.44,
    "rAlt": 0.17,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "EURUSD",
@@ -1260,12 +1328,19 @@
      "post": 129,
      "at": "2026-11-19T09:37:28Z",
      "tp": 3
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-19T17:06:00Z",
+     "byQuotes": true,
+     "level": 1.0972
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.28,
     0.81,
@@ -1278,11 +1353,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T09:37:28Z",
+   "closed": "2026-11-19T17:06:00Z",
    "r": 0.56,
    "rAlt": 0.27,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -1308,13 +1383,20 @@
      "post": 131,
      "at": "2026-11-19T10:48:52Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-19T11:57:00Z",
+     "byQuotes": true,
+     "level": 3721.0
     }
    ],
    "flags": [
-    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — nie wiadomo, co zrobił Daniel; #159 liczy ją jako „TP1, 1 z 4”",
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — to propozycja, nie mój ruch; stop na BE liczę domyślnie od TP2",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.45,
     0.91,
@@ -1325,11 +1407,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T10:48:52Z",
-   "r": 0.11,
-   "rAlt": 0.11,
+   "closed": "2026-11-19T11:57:00Z",
+   "r": -0.64,
+   "rAlt": -0.64,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "GER40",
@@ -1483,12 +1565,19 @@
      "post": 143,
      "at": "2026-11-19T15:15:03Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-20T05:10:00Z",
+     "byQuotes": true,
+     "level": 0.84171
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.34,
     0.85,
@@ -1499,11 +1588,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T15:15:03Z",
-   "r": 0.08,
-   "rAlt": 0.08,
+   "closed": "2026-11-20T05:10:00Z",
+   "r": -0.67,
+   "rAlt": -0.67,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "XAUUSD",
@@ -1529,12 +1618,19 @@
      "post": 158,
      "at": "2026-11-19T17:20:22Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-19T21:24:00Z",
+     "byQuotes": true,
+     "level": 3644.0
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.32,
     0.65,
@@ -1545,11 +1641,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T17:20:22Z",
-   "r": 0.08,
-   "rAlt": 0.08,
+   "closed": "2026-11-19T21:24:00Z",
+   "r": -0.67,
+   "rAlt": -0.67,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "XAUUSD",
@@ -2262,12 +2358,19 @@
      "post": 244,
      "at": "2026-11-24T12:43:05Z",
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-24T13:33:00Z",
+     "byQuotes": true,
+     "level": 3623.5
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.37,
     0.89,
@@ -2279,11 +2382,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-24T12:43:05Z",
+   "closed": "2026-11-24T13:33:00Z",
    "r": 0.31,
    "rAlt": 0.31,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "USDCHF",
@@ -2365,12 +2468,19 @@
      "post": 250,
      "at": "2026-11-25T17:07:02Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-11-30T06:23:00Z",
+     "byQuotes": true,
+     "level": 159.68
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.65,
     1.45,
@@ -2380,11 +2490,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-25T17:07:02Z",
-   "r": 0.16,
-   "rAlt": 0.16,
+   "closed": "2026-11-30T06:23:00Z",
+   "r": -0.59,
+   "rAlt": -0.59,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "EURUSD",
@@ -2684,12 +2794,19 @@
      "post": 301,
      "at": "2026-11-30T08:07:07Z",
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-30T13:30:00Z",
+     "byQuotes": true,
+     "level": 1.4255499999999999
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.31,
     0.52,
@@ -2701,11 +2818,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-30T08:07:07Z",
+   "closed": "2026-11-30T13:30:00Z",
    "r": 0.21,
    "rAlt": 0.21,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "BTCUSD",
@@ -2742,12 +2859,19 @@
      "type": "be",
      "post": 288,
      "at": "2026-11-29T08:26:49Z"
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-29T13:22:00Z",
+     "byQuotes": true,
+     "level": 59500.0
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.61,
     1.06,
@@ -2759,11 +2883,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-29T08:26:49Z",
+   "closed": "2026-11-29T13:22:00Z",
    "r": 0.42,
    "rAlt": 0.42,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "ETHUSD",
@@ -2841,12 +2965,19 @@
      "post": 299,
      "at": "2026-11-29T23:10:10Z",
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-11-30T01:15:00Z",
+     "byQuotes": true,
+     "level": 1667
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     1.29,
     1.86,
@@ -2858,11 +2989,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-11-29T23:10:10Z",
+   "closed": "2026-11-30T01:15:00Z",
    "r": 0.76,
    "rAlt": 0.76,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -3493,13 +3624,20 @@
      "post": 362,
      "at": "2026-12-01T09:52:23Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-01T12:32:00Z",
+     "byQuotes": true,
+     "level": 3676.5
     }
    ],
    "flags": [
     "stary dziennik powołuje się na „Wyniki dnia 1 grudnia” (po TP1 zamknięta) — takiego posta nie ma w VIP ani w kanale publicznym",
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.24,
     0.78,
@@ -3509,11 +3647,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-01T09:52:23Z",
-   "r": 0.06,
-   "rAlt": 0.06,
+   "closed": "2026-12-01T12:32:00Z",
+   "r": -0.69,
+   "rAlt": -0.69,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "XAUUSD",
@@ -3935,12 +4073,19 @@
      "post": 411,
      "at": "2026-12-02T15:01:25Z",
      "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-03T02:10:00Z",
+     "byQuotes": true,
+     "level": 1.4246
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.35,
     0.95,
@@ -3951,11 +4096,11 @@
     2
    ],
    "status": "zamknięta",
-   "closed": "2026-12-02T15:01:25Z",
+   "closed": "2026-12-03T02:10:00Z",
    "r": 0.33,
    "rAlt": 0.33,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -3980,12 +4125,19 @@
      "post": 414,
      "at": "2026-12-03T08:32:41Z",
      "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-03T09:49:00Z",
+     "byQuotes": true,
+     "level": 3680.0
     }
    ],
    "flags": [
-    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
-   "beConfirmed": true,
+   "remainderByQuotes": true,
    "rrTp": [
     0.42,
     0.84,
@@ -3995,11 +4147,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-03T08:32:41Z",
-   "r": 0.11,
-   "rAlt": 0.11,
+   "closed": "2026-12-03T09:49:00Z",
+   "r": -0.64,
+   "rAlt": -0.64,
    "estimate": false,
-   "outcome": "TP + BE (potw.)"
+   "outcome": "TP + SL"
   },
   {
    "sym": "USDCAD",
