@@ -92,7 +92,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.25,
     0.63,
@@ -101,11 +104,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.06,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-03T11:49:16Z"
+   "status": "zamknięta",
+   "closed": "2026-11-03T11:49:16Z",
+   "r": 0.06,
+   "rAlt": 0.06,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "USDCHF",
@@ -132,7 +136,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.19,
     0.4,
@@ -141,11 +148,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.05,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-04T12:54:39Z"
+   "status": "zamknięta",
+   "closed": "2026-11-04T12:54:39Z",
+   "r": 0.05,
+   "rAlt": 0.05,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "GBPUSD",
@@ -444,7 +452,10 @@
      "tp": 3
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.35,
     0.8,
@@ -456,11 +467,12 @@
     2,
     3
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.59,
-   "openShare": 0.25,
-   "r": null,
-   "lastUpdate": "2026-11-09T07:45:34Z"
+   "status": "zamknięta",
+   "closed": "2026-11-09T07:45:34Z",
+   "r": 0.59,
+   "rAlt": 0.29,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "USDCHF",
@@ -836,7 +848,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.57,
     0.91,
@@ -846,11 +861,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.14,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-13T10:04:01Z"
+   "status": "zamknięta",
+   "closed": "2026-11-13T10:04:01Z",
+   "r": 0.14,
+   "rAlt": 0.14,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -913,7 +929,10 @@
      "tp": 2
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.44,
     0.9,
@@ -924,11 +943,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.33,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-16T14:56:44Z"
+   "status": "zamknięta",
+   "closed": "2026-11-16T14:56:44Z",
+   "r": 0.33,
+   "rAlt": 0.33,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "GBPUSD",
@@ -1024,8 +1044,10 @@
     }
    ],
    "flags": [
-    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny wejścia i TP nieznane"
+    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny wejścia i TP nieznane",
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
+   "beConfirmed": true,
    "rrTp": [
     0.36,
     0.7,
@@ -1036,11 +1058,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.27,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-18T07:01:47Z"
+   "status": "zamknięta",
+   "closed": "2026-11-18T07:01:47Z",
+   "r": 0.27,
+   "rAlt": 0.27,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "EURUSD",
@@ -1091,8 +1114,10 @@
     }
    ],
    "flags": [
-    "repost 18.11 07:01; otwarcie 17.11 08:33 wg poprawki w starym dzienniku"
+    "repost 18.11 07:01; otwarcie 17.11 08:33 wg poprawki w starym dzienniku",
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
+   "beConfirmed": true,
    "rrTp": [
     0.47,
     1.04,
@@ -1101,11 +1126,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.12,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-17T14:41:06Z"
+   "status": "zamknięta",
+   "closed": "2026-11-17T14:41:06Z",
+   "r": 0.12,
+   "rAlt": 0.12,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -1151,8 +1177,10 @@
     }
    ],
    "flags": [
-    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny nieznane"
+    "post i aktualizacje wrzucone naraz 18.11 07:01 (repost) — prawdziwe godziny nieznane",
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
+   "beConfirmed": true,
    "rrTp": [
     0.23,
     0.45,
@@ -1164,11 +1192,12 @@
     2,
     3
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.44,
-   "openShare": 0.25,
-   "r": null,
-   "lastUpdate": "2026-11-18T07:01:47Z"
+   "status": "zamknięta",
+   "closed": "2026-11-18T07:01:47Z",
+   "r": 0.44,
+   "rAlt": 0.17,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "EURUSD",
@@ -1208,7 +1237,10 @@
      "tp": 3
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.28,
     0.81,
@@ -1220,11 +1252,12 @@
     2,
     3
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.56,
-   "openShare": 0.25,
-   "r": null,
-   "lastUpdate": "2026-11-19T09:37:28Z"
+   "status": "zamknięta",
+   "closed": "2026-11-19T09:37:28Z",
+   "r": 0.56,
+   "rAlt": 0.27,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -1253,8 +1286,10 @@
     }
    ],
    "flags": [
-    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — nie wiadomo, co zrobił Daniel; #159 liczy ją jako „TP1, 1 z 4”"
+    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — nie wiadomo, co zrobił Daniel; #159 liczy ją jako „TP1, 1 z 4”",
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
+   "beConfirmed": true,
    "rrTp": [
     0.45,
     0.91,
@@ -1264,11 +1299,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.11,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-19T10:48:52Z"
+   "status": "zamknięta",
+   "closed": "2026-11-19T10:48:52Z",
+   "r": 0.11,
+   "rAlt": 0.11,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "GER40",
@@ -1422,7 +1458,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.34,
     0.85,
@@ -1432,11 +1471,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.08,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-19T15:15:03Z"
+   "status": "zamknięta",
+   "closed": "2026-11-19T15:15:03Z",
+   "r": 0.08,
+   "rAlt": 0.08,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -1464,7 +1504,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.32,
     0.65,
@@ -1474,11 +1517,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.08,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-19T17:20:22Z"
+   "status": "zamknięta",
+   "closed": "2026-11-19T17:20:22Z",
+   "r": 0.08,
+   "rAlt": 0.08,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -2191,7 +2235,10 @@
      "tp": 2
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.37,
     0.89,
@@ -2202,11 +2249,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.31,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-24T12:43:05Z"
+   "status": "zamknięta",
+   "closed": "2026-11-24T12:43:05Z",
+   "r": 0.31,
+   "rAlt": 0.31,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "USDCHF",
@@ -2288,7 +2336,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.65,
     1.45,
@@ -2297,11 +2348,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.16,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-11-25T17:07:02Z"
+   "status": "zamknięta",
+   "closed": "2026-11-25T17:07:02Z",
+   "r": 0.16,
+   "rAlt": 0.16,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "EURUSD",
@@ -2603,7 +2655,10 @@
      "tp": 2
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.31,
     0.52,
@@ -2614,11 +2669,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.21,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-30T08:07:07Z"
+   "status": "zamknięta",
+   "closed": "2026-11-30T08:07:07Z",
+   "r": 0.21,
+   "rAlt": 0.21,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "BTCUSD",
@@ -2657,7 +2713,10 @@
      "at": "2026-11-29T08:26:49Z"
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.61,
     1.06,
@@ -2668,11 +2727,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.42,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-29T08:26:49Z"
+   "status": "zamknięta",
+   "closed": "2026-11-29T08:26:49Z",
+   "r": 0.42,
+   "rAlt": 0.42,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "ETHUSD",
@@ -2752,7 +2812,10 @@
      "tp": 2
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     1.29,
     1.86,
@@ -2763,11 +2826,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.79,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-11-29T23:10:10Z"
+   "status": "zamknięta",
+   "closed": "2026-11-29T23:10:10Z",
+   "r": 0.76,
+   "rAlt": 0.76,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -3399,8 +3463,10 @@
     }
    ],
    "flags": [
-    "stary dziennik powołuje się na „Wyniki dnia 1 grudnia” (po TP1 zamknięta) — takiego posta nie ma w VIP ani w kanale publicznym"
+    "stary dziennik powołuje się na „Wyniki dnia 1 grudnia” (po TP1 zamknięta) — takiego posta nie ma w VIP ani w kanale publicznym",
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
    ],
+   "beConfirmed": true,
    "rrTp": [
     0.24,
     0.78,
@@ -3409,11 +3475,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.06,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-12-01T09:52:23Z"
+   "status": "zamknięta",
+   "closed": "2026-12-01T09:52:23Z",
+   "r": 0.06,
+   "rAlt": 0.06,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -3837,7 +3904,10 @@
      "tp": 2
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.35,
     0.95,
@@ -3847,11 +3917,12 @@
     1,
     2
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.33,
-   "openShare": 0.5,
-   "r": null,
-   "lastUpdate": "2026-12-02T15:01:25Z"
+   "status": "zamknięta",
+   "closed": "2026-12-02T15:01:25Z",
+   "r": 0.33,
+   "rAlt": 0.33,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "XAUUSD",
@@ -3878,7 +3949,10 @@
      "tp": 1
     }
    ],
-   "flags": [],
+   "flags": [
+    "reszta zamknięta na BE — potwierdził autor (04.12); w kanale nie było posta o zamknięciu"
+   ],
+   "beConfirmed": true,
    "rrTp": [
     0.42,
     0.84,
@@ -3887,11 +3961,12 @@
    "tpHit": [
     1
    ],
-   "status": "bez domknięcia",
-   "rRealized": 0.11,
-   "openShare": 0.75,
-   "r": null,
-   "lastUpdate": "2026-12-03T08:32:41Z"
+   "status": "zamknięta",
+   "closed": "2026-12-03T08:32:41Z",
+   "r": 0.11,
+   "rAlt": 0.11,
+   "estimate": false,
+   "outcome": "TP + BE (potw.)"
   },
   {
    "sym": "USDCAD",
