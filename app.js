@@ -16,6 +16,7 @@
   const nice = (s) => (/^[A-Z]{6}$/.test(s) ? s.slice(0, 3) + "/" + s.slice(3) : s);
   const SIDE = { buy: "kupno", sell: "sprzedaż" };
   const MARKETS = ["złoto", "waluty", "krypto", "indeksy", "akcje"];
+  const PUBLIC = document.documentElement.dataset.mode === "public"; // publiczna wersja: tylko historia, bez otwartych pozycji
   const STATUS = [["zamknięta", "Zamknięte"], ["bez domknięcia", "Bez domknięcia"], ["otwarta", "Otwarte"], ["pominięta", "Pominięte"]];
   const plural = (n, a, b, c) => (n === 1 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? b : c);
   const state = { status: "zamknięta", market: "all", month: "all", limit: 25, period: "all", sort: "new", by: "market", calOff: 0 };
@@ -58,7 +59,7 @@
       tile("Zysk / strata", `${sR(s.avgWin)} <span class="slash">/</span> ${sR(s.avgLoss)}`, "średnio na transakcję na plus i na minus");
     const un = T.filter((t) => t.status === "bez domknięcia"), op = T.filter((t) => t.status === "otwarta");
     const realized = un.reduce((a, t) => a + t.rRealized, 0);
-    $("#unsettledNote").innerHTML = !un.length ? (op.length ? `Otwarte teraz: ${op.length}. Wchodzą do wyniku dopiero po zamknięciu.` : "") : `<b>${un.length} ${plural(un.length, "transakcja", "transakcje", "transakcji")} bez domknięcia</b> nie ${un.length === 1 ? "wchodzi" : "wchodzą"} do sumy: po TP w kanale nie napisałem, jak zamknęła się reszta. Zamknięte części dają razem ${sR(realized)}, reszta to brak danych. Uzupełnię je i wtedy wejdą do wyniku.` + (op.length ? ` Otwarte teraz: ${op.length}.` : "");
+    $("#unsettledNote").innerHTML = !un.length ? (PUBLIC ? "Tu jest historia zamkniętych transakcji. Otwarte pozycje prowadzę na żywo w VIP-ie." : op.length ? `Otwarte teraz: ${op.length}. Wchodzą do wyniku dopiero po zamknięciu.` : "") : `<b>${un.length} ${plural(un.length, "transakcja", "transakcje", "transakcji")} bez domknięcia</b> nie ${un.length === 1 ? "wchodzi" : "wchodzą"} do sumy: po TP w kanale nie napisałem, jak zamknęła się reszta. Zamknięte części dają razem ${sR(realized)}, reszta to brak danych. Uzupełnię je i wtedy wejdą do wyniku.` + (op.length ? ` Otwarte teraz: ${op.length}.` : "");
   }
 
   function renderCurve(s) {
@@ -140,7 +141,7 @@
     let res = "", sub = "";
     if (t.status === "zamknięta") { res = `<span class="${cls(t.r)}">${sR(t.r)}</span>`; sub = t.outcome; }
     else if (t.status === "bez domknięcia") { res = `<span class="part">${sR(t.rRealized)}</span>`; sub = `zamknięta część ·${Math.round(t.openShare * 100)}% brak danych`; }
-    else if (t.status === "otwarta") { res = "w grze"; sub = "otwarta"; }
+    else if (t.status === "otwarta") { res = t.rRealized != null ? `<span class="part">${sR(t.rRealized)}</span>` : "w grze"; sub = t.rRealized != null ? `w grze · zamknięte ${100 - Math.round(t.openShare * 100)}%, reszta pracuje` : "otwarta"; }
     else { res = "—"; sub = "nie liczę"; }
     const tags = (t.remainderByQuotes ? `<span class="tag">z notowań</span>` : "");
     const lv = `<div class="levels"><div class="lv e"><span class="k">Wejście</span><span class="x">${px(t.entry[0])} – ${px(t.entry[1])}</span></div><div class="lv s"><span class="k">Stop loss</span><span class="x">${px(t.sl)}</span></div>` +
@@ -195,6 +196,7 @@
   }
 
   function renderOpen() {
+    if (PUBLIC) { $("#live").hidden = true; $("#otwarte").hidden = true; document.querySelectorAll('a[href="#otwarte"]').forEach((a) => a.remove()); return; }
     const op = T.filter((t) => t.status === "otwarta" || t.status === "bez domknięcia").sort((a, b) => b.opened.localeCompare(a.opened));
     $("#live").hidden = !op.length;
     $("#liveTxt").textContent = `${op.length} ${plural(op.length, "pozycja otwarta", "pozycje otwarte", "pozycji otwartych")} teraz`;

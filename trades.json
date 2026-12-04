@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T11:34:25Z",
- "source": "VIP Cryptur, posty #30–#424",
+ "updated": "2026-12-04T16:50:24Z",
+ "source": "VIP Cryptur, posty #30–#461",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
   {
@@ -4210,8 +4210,22 @@
    "post": 418,
    "opened": "2026-12-04T08:39:21Z",
    "market": "krypto",
-   "events": [],
-   "flags": [],
+   "events": [
+    {
+     "type": "slmove",
+     "post": 427,
+     "at": "2026-12-04T13:04:49Z",
+     "level": 52666
+    },
+    {
+     "type": "sl",
+     "post": 431,
+     "at": "2026-12-04T13:32:46Z"
+    }
+   ],
+   "flags": [
+    "#420 „otwieram teraz” (11:22); #427 SL podciągnięty na 52666, #431 „SL 52666, po podciągniętym SL” (14:32)"
+   ],
    "rrTp": [
     1.04,
     1.93,
@@ -4219,8 +4233,12 @@
     3.62
    ],
    "tpHit": [],
-   "status": "otwarta",
-   "r": null
+   "status": "zamknięta",
+   "closed": "2026-12-04T13:32:46Z",
+   "r": -0.9,
+   "rAlt": -0.9,
+   "estimate": false,
+   "outcome": "SL po przesunięciu"
   },
   {
    "sym": "ETHUSD",
@@ -4240,9 +4258,27 @@
    "post": 421,
    "opened": "2026-12-04T10:25:54Z",
    "market": "krypto",
-   "events": [],
+   "events": [
+    {
+     "type": "slmove",
+     "post": 427,
+     "at": "2026-12-04T13:04:49Z",
+     "level": 1597
+    },
+    {
+     "type": "slmove",
+     "post": 430,
+     "at": "2026-12-04T13:32:25Z",
+     "level": 1596
+    },
+    {
+     "type": "sl",
+     "post": 430,
+     "at": "2026-12-04T13:32:25Z"
+    }
+   ],
    "flags": [
-    "#422 „wchodzę teraz” (11:26)"
+    "#422 „wchodzę teraz” (11:26); #427 SL na 1597, #430 „SL 1596, po podciągniętym SL” (14:32) — liczę wyjście 1596 z posta"
    ],
    "rrTp": [
     0.8,
@@ -4251,8 +4287,54 @@
     3.04
    ],
    "tpHit": [],
-   "status": "otwarta",
-   "r": null
+   "status": "zamknięta",
+   "closed": "2026-12-04T13:32:25Z",
+   "r": -0.8,
+   "rAlt": -0.8,
+   "estimate": false,
+   "outcome": "SL po przesunięciu"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3711.0,
+    3714.0
+   ],
+   "sl": 3753.0,
+   "tps": [
+    3702.0,
+    3685.0,
+    3632.0,
+    3575.0
+   ],
+   "id": 450,
+   "post": 450,
+   "opened": "2026-12-04T14:22:24Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 459,
+     "at": "2026-12-04T16:08:46Z"
+    }
+   ],
+   "flags": [
+    "#451 „otwieram pozycję” (15:25)"
+   ],
+   "rrTp": [
+    0.26,
+    0.68,
+    1.99,
+    3.4
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-04T16:08:46Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
   }
  ]
 }
