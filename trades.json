@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T18:56:53Z",
- "source": "VIP Cryptur, posty #30–#469",
+ "updated": "2026-12-04T23:12:51Z",
+ "source": "VIP Cryptur, posty #30–#479",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
   {
@@ -4295,6 +4295,154 @@
    "outcome": "SL po przesunięciu"
   },
   {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    52350,
+    52650
+   ],
+   "sl": 53444,
+   "tps": [
+    51852,
+    49936,
+    49444,
+    47888
+   ],
+   "id": 438,
+   "post": 438,
+   "opened": "2026-12-04T13:48:59Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 442,
+     "at": "2026-12-04T14:01:12Z",
+     "tp": 1,
+     "share": 0.15
+    },
+    {
+     "type": "tp",
+     "post": 464,
+     "at": "2026-12-04T18:01:09Z",
+     "tp": 2,
+     "share": 0.35
+    },
+    {
+     "type": "be",
+     "post": 466,
+     "at": "2026-12-04T18:02:57Z"
+    },
+    {
+     "type": "tp",
+     "post": 469,
+     "at": "2026-12-04T18:56:53Z",
+     "tp": 3,
+     "share": 0.2
+    },
+    {
+     "type": "tp",
+     "post": 471,
+     "at": "2026-12-04T20:29:28Z",
+     "tp": 4
+    }
+   ],
+   "flags": [
+    "#441 „jestem w pozycji” (14:55); #442 TP1, domykam 15%, „SL po tp2 dopiero przesunę” — wyjątek od reguły: BE dopiero po TP2. W sygnale dwa razy „Take-profit 3”, drugi (47888) to TP4. #464 TP2 49936, domykam 35%; #466 „eth i btc daję na poziom wejście” → BE; #469 TP3 49444, domykam kolejne 20% (łącznie 70%), reszta 30% na BE; #471 „Take-profit 3: 47888” = TP4 (drugi „TP3” w sygnale), reszta 30%, „cały setup w 100% zrealizowany” (21:29)"
+   ],
+   "rrTp": [
+    0.69,
+    2.72,
+    3.24,
+    4.89
+   ],
+   "tpHit": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-04T20:29:28Z",
+   "r": 3.17,
+   "rAlt": 3.17,
+   "estimate": false,
+   "outcome": "wszystkie TP"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "sell",
+   "entry": [
+    1579,
+    1579
+   ],
+   "sl": 1611,
+   "tps": [
+    1572,
+    1555,
+    1534,
+    1492
+   ],
+   "id": 443,
+   "post": 443,
+   "opened": "2026-12-04T14:07:58Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 454,
+     "at": "2026-12-04T14:38:53Z",
+     "tp": 1,
+     "share": 0.15
+    },
+    {
+     "type": "tp",
+     "post": 457,
+     "at": "2026-12-04T14:46:52Z",
+     "tp": 2,
+     "share": 0.25
+    },
+    {
+     "type": "be",
+     "post": 458,
+     "at": "2026-12-04T14:47:17Z"
+    },
+    {
+     "type": "tp",
+     "post": 465,
+     "at": "2026-12-04T18:01:54Z",
+     "tp": 3,
+     "share": 0.2
+    },
+    {
+     "type": "tp",
+     "post": 473,
+     "at": "2026-12-04T22:39:23Z",
+     "tp": 4
+    }
+   ],
+   "flags": [
+    "#447 „daję sell po cenie rynkowej / 1579” (15:16) — wejście poza strefą 1591–1597, więc R liczę od prawdziwego wejścia 1579 (stop 1611, ryzyko 32). TP1 15%, TP2 25% („łącznie 40%”), #458 SL na BE. Uwaga: na Binance ETHUSDT 1555 padło dopiero 16:15, post o TP2 jest z 15:46 — liczę wg posta (cena CFD u brokera może się różnić). #465 TP3 20%, #473 TP4 1492, reszta 40%, „cały setup w 100% zrealizowany” (23:39)"
+   ],
+   "rrTp": [
+    0.22,
+    0.75,
+    1.41,
+    2.72
+   ],
+   "tpHit": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-04T22:39:23Z",
+   "r": 1.59,
+   "rAlt": 1.59,
+   "estimate": false,
+   "outcome": "wszystkie TP"
+  },
+  {
    "sym": "XAUUSD",
    "side": "sell",
    "entry": [
@@ -4331,6 +4479,90 @@
    "tpHit": [],
    "status": "zamknięta",
    "closed": "2026-12-04T16:08:46Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3755.0,
+    3759.0
+   ],
+   "sl": 3778.0,
+   "tps": [
+    3747.0,
+    3733.0,
+    3717.0,
+    3693.0
+   ],
+   "id": 467,
+   "post": 467,
+   "opened": "2026-12-04T18:04:27Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 470,
+     "at": "2026-12-04T19:11:14Z"
+    }
+   ],
+   "flags": [
+    "#468 „Otwieram teraz” (19:09); #470 „Stop-loss: 3778, −1%” (20:11)"
+   ],
+   "rrTp": [
+    0.48,
+    1.14,
+    1.9,
+    3.05
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-04T19:11:14Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "buy",
+   "entry": [
+    1413.0,
+    1423.0
+   ],
+   "sl": 1378.0,
+   "tps": [
+    1466.0,
+    1489.0,
+    1512.0,
+    1533.0
+   ],
+   "id": 474,
+   "post": 474,
+   "opened": "2026-12-04T22:51:00Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 479,
+     "at": "2026-12-04T23:12:51Z"
+    }
+   ],
+   "flags": [
+    "#475 „czekam na odpowiedni przedział”, #477 „otwieram” (23:51), #478 „high risk”. Binance ETHUSDT 22:51 UTC: 1399,8–1423,9 — wejście w strefie 1413–1423. Uwaga: o 22:48 UTC (przed wejściem) cena spadła do 1350,9, poniżej SL 1378 — to było przed wejściem. #479 „Stop-loss: 1378” (00:12); Binance: 1378 o 23:06 UTC, TP1 nietknięty"
+   ],
+   "rrTp": [
+    1.2,
+    1.77,
+    2.35,
+    2.88
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-04T23:12:51Z",
    "r": -1.0,
    "rAlt": -1.0,
    "estimate": false,
