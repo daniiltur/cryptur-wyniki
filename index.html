@@ -1,751 +1,124 @@
-<title>Wyniki Cryptur</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dziennik transakcji · Cryptur</title>
+<meta name="description" content="Wszystkie moje transakcje z VIP-a Cryptur, policzone w R z częściowymi zamknięciami. Materiał edukacyjny, nie rekomendacja inwestycyjna.">
+<meta name="theme-color" content="#070906">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<style>
-/* Layout: private-bank ledger — signature hero number, gold equity line, personal scenario, calendar, trade tickets on a to-scale price rail.
-   Deliberately single dark theme: obsidian + champagne-gold foil (XAU), jade for profit, garnet for loss. */
-:root{
-  --ink:#08080a; --ink-2:#0f0f12; --ink-3:#16161a;
-  --glass:rgba(255,248,230,.028); --glass-2:rgba(255,248,230,.05);
-  --hair:rgba(230,200,140,.14); --hair-2:rgba(230,200,140,.28);
-  --ivory:#f2ecdf; --mute:#8d877a; --mute-2:#5f5a50;
-  --g1:#fbebc2; --g2:#e0b45c; --g3:#a77a2c; --g4:#5e4216;
-  --jade:#73d1a8; --jade-soft:rgba(115,209,168,.14);
-  --garnet:#e5696c; --garnet-soft:rgba(229,105,108,.14);
-  --foil:linear-gradient(100deg,var(--g3) 0%,var(--g1) 28%,var(--g2) 46%,var(--g1) 64%,var(--g3) 100%);
-  --f-serif:"Sora","Manrope",system-ui,sans-serif;
-  --f-sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-html{background:var(--ink)}
-body{background:var(--ink);color:var(--ivory);font-family:var(--f-sans);font-size:15px;line-height:1.55;font-weight:400;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 72px;
-  overflow-x:hidden;-webkit-font-smoothing:antialiased}
-#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-.glow{position:fixed;pointer-events:none;z-index:0;border-radius:50%;filter:blur(90px)}
-.glow.a{width:620px;height:620px;left:-180px;top:-260px;background:rgba(224,180,92,.13)}
-.glow.b{width:520px;height:520px;right:-200px;top:40%;background:rgba(80,140,130,.07)}
-.grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.06;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-.wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
-.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-.jade{color:var(--jade)} .garnet{color:var(--garnet)} .mute{color:var(--mute)}
-.foil{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:1px solid var(--g2);outline-offset:3px}
-.label{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
-.label.g{color:var(--g2)}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <img src="assets/logo-dark.svg" alt="Cryptur" class="logo" width="150" height="34">
+  <nav class="nav" aria-label="Sekcje">
+    <a href="#transakcje">Transakcje</a><a href="#jak-licze">Jak liczę</a><a href="#ryzyko">Ryzyko</a>
+  </nav>
+</header>
 
-/* hairline-gold framed surface */
-.frame{position:relative;background:linear-gradient(180deg,var(--glass-2),var(--glass));border-radius:20px;isolation:isolate}
-.frame::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;z-index:-1;
-  background:linear-gradient(140deg,var(--hair-2),rgba(230,200,140,.05) 40%,rgba(230,200,140,.04) 60%,var(--hair));
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Dziennik moich transakcji z VIP-a</p>
+    <h1>Każda transakcja. <span class="acc">Policzona</span> tak, jak ją zamykam.</h1>
+    <p class="lead">Tu jest wszystko, co wrzuciłem do VIP-a od 3 listopada: wejścia, stopy, częściowe zamknięcia i BE. Każda pozycja ma numer posta z kanału, więc możesz ją sprawdzić. To moje decyzje, a nie rekomendacje dla ciebie.</p>
+  </section>
 
-/* top bar */
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px}
-.who{display:flex;align-items:center;gap:14px}
-.mono{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;position:relative;
-  background:radial-gradient(circle at 30% 25%,var(--g1),var(--g2) 45%,var(--g4) 100%);box-shadow:0 0 0 1px rgba(251,235,194,.35),0 8px 30px rgba(224,180,92,.25)}
-.mono span{font-family:var(--f-serif);font-weight:700;font-size:16px;color:#2a1d07;letter-spacing:-.02em}
-.who b{display:block;font-weight:500;font-size:15px;letter-spacing:.01em}
-.who a{font-family:var(--f-mono);font-size:12px;color:var(--mute);text-decoration:none}
-.who a:hover{color:var(--g1)}
-.live{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:999px;background:var(--glass-2);border:1px solid var(--hair);font-size:12.5px;color:var(--ivory)}
-.live i{width:7px;height:7px;border-radius:50%;background:var(--g2);box-shadow:0 0 0 0 rgba(224,180,92,.6);animation:ping 2.2s infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(224,180,92,.55)}80%,100%{box-shadow:0 0 0 9px rgba(224,180,92,0)}}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
-.hero-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.hero h1{font-family:var(--f-serif);font-weight:300;font-size:clamp(19px,2.4vw,26px);line-height:1.3;letter-spacing:-.01em;margin:10px 0 0;max-width:30ch;text-wrap:balance;color:var(--ivory)}
-.hero h1 em{font-style:normal;font-weight:500;color:var(--g1)}
-.big{font-family:var(--f-serif);font-weight:600;font-size:clamp(64px,12.5vw,156px);line-height:.9;letter-spacing:-.055em;white-space:nowrap;
-  animation:shine 7s ease-in-out infinite}
-.big small{font-size:.36em;font-weight:500;letter-spacing:0;margin-left:.08em}
-@keyframes shine{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
-.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
-.hs{display:flex;flex-direction:column;gap:2px}
-.hs .v{font-family:var(--f-serif);font-weight:500;font-size:28px;line-height:1;letter-spacing:-.03em}
-.seg{display:inline-flex;gap:2px;padding:4px;border-radius:999px;background:var(--glass-2);border:1px solid var(--hair);flex-wrap:wrap}
-.seg button{border:0;background:none;padding:7px 14px;border-radius:999px;font-size:13px;color:var(--mute);transition:color .2s,background .2s}
-.seg button:hover{color:var(--ivory)}
-.seg button[aria-pressed="true"]{background:linear-gradient(180deg,rgba(251,235,194,.16),rgba(224,180,92,.08));color:var(--g1);box-shadow:inset 0 0 0 1px var(--hair-2)}
-
-/* equity */
-.eq{padding:22px 22px 14px}
-.eq-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
-.eq-chart{position:relative}
-.eq-chart svg{display:block;width:100%;height:auto;overflow:visible}
-.eq-line{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.2s cubic-bezier(.65,0,.2,1) .2s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.tip{position:absolute;pointer-events:none;transform:translate(-50%,-100%);margin-top:-14px;background:rgba(15,15,18,.92);backdrop-filter:blur(8px);
-  border:1px solid var(--hair-2);border-radius:12px;padding:9px 12px;font-size:12.5px;white-space:nowrap;opacity:0;transition:opacity .15s}
-.tip b{font-family:var(--f-serif);font-size:18px;font-weight:600}
-
-/* ticker */
-.ticker{overflow:hidden;border-block:1px solid var(--hair);padding:13px 0;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
-  mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ticker-track{display:flex;gap:44px;width:max-content;animation:tick 40s linear infinite}
-.ticker:hover .ticker-track{animation-play-state:paused}
-@keyframes tick{to{transform:translateX(-50%)}}
-.tk{display:inline-flex;gap:10px;align-items:baseline;font-family:var(--f-mono);font-size:13px;white-space:nowrap}
-.tk .s{color:var(--ivory)} .tk .d{color:var(--mute);font-size:11px;letter-spacing:.12em}
-.tk::after{content:"✦";color:var(--g3);margin-left:34px;font-size:10px}
-
-/* metrics */
-.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.metric{padding:22px;display:flex;flex-direction:column;gap:14px;min-height:170px}
-.metric .v{font-family:var(--f-serif);font-weight:500;font-size:42px;line-height:1;letter-spacing:-.045em}
-.metric .h{font-size:12.5px;color:var(--mute);margin-top:auto}
-.ring{display:flex;align-items:center;gap:16px}
-.ring svg{flex:none}
-@media (max-width:900px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.metric{padding:16px;min-height:0;gap:10px}.metric .v{font-size:30px}.ring svg{width:52px;height:52px}.ring{gap:10px}}
-
-/* scenario */
-.scen{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;overflow:hidden}
-.scen-l{padding:30px;display:flex;flex-direction:column;gap:22px;border-right:1px solid var(--hair)}
-.scen-r{padding:30px;display:flex;flex-direction:column;gap:10px;justify-content:center;background:radial-gradient(120% 90% at 100% 0%,rgba(224,180,92,.10),transparent 60%)}
-@media (max-width:820px){.scen{grid-template-columns:minmax(0,1fr)}.scen-l{border-right:0;border-bottom:1px solid var(--hair)}}
-.scen h2{font-family:var(--f-serif);font-weight:500;font-size:clamp(24px,3vw,30px);line-height:1.15;letter-spacing:-.03em;margin:0}
-.scen h2 em{color:var(--g1)}
-.field{display:flex;flex-direction:column;gap:8px}
-.field .row{display:flex;justify-content:space-between;align-items:baseline}
-.field output{font-family:var(--f-mono);font-size:14px;color:var(--g1)}
-.name{background:transparent;border:0;border-bottom:1px solid var(--hair-2);padding:6px 0;font-family:var(--f-serif);font-size:22px;font-weight:400;color:var(--ivory);width:100%}
-.name::placeholder{color:var(--mute-2)}
-.name:focus{outline:none;border-bottom-color:var(--g2)}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:linear-gradient(90deg,var(--g2) var(--p,30%),var(--hair-2) var(--p,30%));border-radius:2px}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--g1),var(--g2) 60%,var(--g3));box-shadow:0 0 0 4px rgba(224,180,92,.15),0 2px 10px rgba(0,0,0,.6);cursor:pointer}
-input[type=range]::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--g2);cursor:pointer}
-.res-big{font-family:var(--f-serif);font-weight:600;font-size:clamp(48px,7vw,80px);line-height:1;letter-spacing:-.05em}
-.res-line{font-size:15px;color:var(--mute);max-width:40ch}
-.res-line b{color:var(--ivory);font-weight:500}
-.mini svg{display:block;width:100%;height:auto}
-
-/* calendar + instruments */
-.duo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
-@media (max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
-.pad{padding:24px}
-.sec-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}
-.sec-h h3{font-family:var(--f-serif);font-weight:500;font-size:20px;margin:0;line-height:1.1;letter-spacing:-.02em}
-.navb{border:1px solid var(--hair);background:none;width:30px;height:30px;border-radius:50%;color:var(--mute)}
-.navb:hover{color:var(--g1);border-color:var(--hair-2)}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.cal .dw{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;color:var(--mute-2);text-align:center;padding-bottom:4px}
-.cell{aspect-ratio:1/1;max-width:100%;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,.03);padding:6px 7px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
-.cell .d{font-family:var(--f-mono);font-size:10.5px;color:var(--mute-2)}
-.cell .r{font-family:var(--f-mono);font-size:12px;text-align:right;white-space:nowrap;overflow:hidden}
-.cell.out{opacity:.25}
-.cell.today{box-shadow:inset 0 0 0 1px var(--g3)}
-@media (max-width:480px){.cell .r{font-size:9.5px}.cell{padding:4px;border-radius:7px}}
-.inst{display:flex;flex-direction:column;gap:16px}
-.ir{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:baseline}
-.ir .s{font-family:var(--f-serif);font-weight:500;font-size:16px;letter-spacing:-.01em}
-.ir .s small{font-family:var(--f-mono);font-size:11px;color:var(--mute);margin-left:8px;letter-spacing:.06em}
-.ir .r{font-family:var(--f-mono);font-size:14px}
-.ir .bar{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.05);display:flex;overflow:hidden}
-.ir .bar span{display:block;height:100%}
-
-/* trades */
-.tabs{display:flex;gap:28px;align-items:baseline;border-bottom:1px solid var(--hair);margin-bottom:18px;flex-wrap:wrap}
-.tabs button{border:0;background:none;padding:0 0 12px;font-family:var(--f-serif);font-weight:500;font-size:24px;letter-spacing:-.03em;line-height:1;color:var(--mute-2);border-bottom:1px solid transparent;margin-bottom:-1px;transition:color .2s}
-.tabs button sup{font-family:var(--f-mono);font-size:12px;margin-left:5px;color:var(--mute)}
-.tabs button[aria-selected="true"]{color:var(--ivory);border-bottom-color:var(--g2)}
-.list{display:flex;flex-direction:column;gap:12px}
-.ticket{display:grid;grid-template-columns:200px minmax(0,1fr) 150px;gap:24px;padding:22px 24px;align-items:center}
-.ticket.open{box-shadow:0 0 0 1px rgba(224,180,92,.35),0 0 40px rgba(224,180,92,.08)}
-@media (max-width:860px){.ticket{grid-template-columns:minmax(0,1fr) auto}.ticket .rail-box{grid-column:1/-1;order:3}}
-.t-id .sym{font-family:var(--f-serif);font-weight:600;font-size:26px;line-height:1;letter-spacing:-.035em}
-.t-id .meta{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
-.side{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
-.side.buy{background:var(--jade-soft);color:var(--jade)} .side.sell{background:var(--garnet-soft);color:var(--garnet)}
-.when{font-family:var(--f-mono);font-size:11.5px;color:var(--mute)}
-.state{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.state.on{color:var(--g1)}
-.t-res{text-align:right}
-.t-res .r{font-family:var(--f-serif);font-weight:600;font-size:34px;line-height:1;letter-spacing:-.045em;white-space:nowrap}
-.t-res .p{font-family:var(--f-mono);font-size:12px;color:var(--mute);margin-top:6px}
-.rail-box{min-width:0;display:flex;flex-direction:column;gap:14px}
-.rail{position:relative;height:30px;margin:0 8px}
-.rail .base{position:absolute;left:0;right:0;top:14px;height:2px;background:rgba(255,255,255,.06);border-radius:2px}
-.rail .seg-l{position:absolute;top:14px;height:2px;background:linear-gradient(90deg,var(--garnet),rgba(229,105,108,.25))}
-.rail .seg-w{position:absolute;top:14px;height:2px;background:linear-gradient(90deg,rgba(224,180,92,.25),var(--g2))}
-.rail .seg-h{position:absolute;top:13px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--g2),var(--g1));box-shadow:0 0 14px rgba(251,235,194,.45)}
-.node{position:absolute;top:15px;width:11px;height:11px;border-radius:50%;transform:translate(-50%,-50%);background:var(--ink);border:1.5px solid var(--mute-2)}
-.node.tp.hit{background:var(--g1);border-color:var(--g1);box-shadow:0 0 0 4px rgba(251,235,194,.12),0 0 16px rgba(251,235,194,.6)}
-.node.sl{border-color:var(--garnet)} .node.sl.hit{background:var(--garnet);box-shadow:0 0 14px rgba(229,105,108,.6)}
-.node.en{width:3px;height:22px;border-radius:2px;border:0;background:var(--ivory)}
-.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
-.chip{flex:none;border-radius:10px;padding:6px 10px;background:var(--glass);border:1px solid rgba(255,255,255,.04);display:flex;flex-direction:column;gap:1px;min-width:84px}
-.chip .k{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--mute)}
-.chip .pr{font-family:var(--f-mono);font-size:13px}
-.chip .rr{font-family:var(--f-mono);font-size:10.5px;color:var(--mute-2)}
-.chip.hit{border-color:rgba(251,235,194,.3);background:linear-gradient(180deg,rgba(251,235,194,.09),rgba(224,180,92,.03))}
-.chip.hit .k{color:var(--g1)}
-.chip.sl .k{color:var(--garnet)}
-.chip.sl.hit{border-color:rgba(229,105,108,.4);background:var(--garnet-soft)}
-.empty{padding:40px 20px;text-align:center;color:var(--mute);font-family:var(--f-serif);font-weight:300;font-size:17px}
-
-/* VIP offer (public version) */
-.vip{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden}
-.vip-l{padding:34px;display:flex;flex-direction:column;gap:18px;border-right:1px solid var(--hair)}
-.vip-r{padding:34px;display:flex;flex-direction:column;gap:18px;justify-content:center;background:radial-gradient(110% 100% at 100% 100%,rgba(224,180,92,.16),transparent 65%)}
-.vip h2{font-family:var(--f-serif);font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.08;letter-spacing:-.04em;margin:0}
-.vip p{margin:0;color:var(--mute);max-width:52ch}
-.vip ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-.vip li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
-.vip li i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:var(--f-mono);font-size:12px;color:#24190a;background:linear-gradient(180deg,var(--g1),var(--g2))}
-.vip li b{display:block;font-weight:600;color:var(--ivory)}
-.vip li span{font-size:13.5px;color:var(--mute)}
-.price{font-family:var(--f-serif);font-weight:600;font-size:64px;line-height:1;letter-spacing:-.05em}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:18px 28px;border-radius:999px;background:linear-gradient(180deg,var(--g1),var(--g2));color:#24190a;font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 14px 44px rgba(224,180,92,.3);transition:transform .2s,box-shadow .2s}
-.cta:hover{transform:translateY(-2px);box-shadow:0 18px 54px rgba(224,180,92,.42)}
-.handle{font-family:var(--f-mono);font-size:13px;color:var(--mute)}
-.handle b{color:var(--g1);font-weight:500}
-@media (max-width:820px){.vip{grid-template-columns:minmax(0,1fr)}.vip-l{border-right:0;border-bottom:1px solid var(--hair)}}
-@media (max-width:640px){.vip-l,.vip-r{padding:22px}.price{font-size:48px}.cta{width:100%}}
-
-/* admin */
-.admin{padding:24px;display:flex;flex-direction:column;gap:16px}
-.admin form{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;align-items:end}
-.admin label{display:flex;flex-direction:column;gap:6px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.admin input,.admin select{padding:9px 11px;border-radius:10px;border:1px solid var(--hair);background:rgba(0,0,0,.35);font-family:var(--f-mono);font-size:14px;width:100%;min-width:0;letter-spacing:0;text-transform:none}
-.btn{border:1px solid var(--hair-2);background:var(--glass-2);padding:8px 14px;border-radius:999px;font-size:12.5px;font-weight:500;transition:border-color .2s,background .2s}
-.btn:hover{border-color:var(--g2)}
-.btn.gold{background:linear-gradient(180deg,var(--g1),var(--g2));color:#24190a;border-color:transparent;font-weight:600}
-.btn.bad{color:var(--garnet)}
-.btn:disabled{opacity:.4;cursor:default}
-.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;padding-top:6px;border-top:1px dashed var(--hair)}
-.savebar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.msg{font-size:13px;color:var(--mute)}
-
-/* signature */
-footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;padding-top:36px;border-top:1px solid var(--hair);align-items:end}
-@media (max-width:760px){footer{grid-template-columns:minmax(0,1fr)}}
-.sig{font-family:var(--f-serif);font-weight:600;font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.05em}
-.sig-sub{margin-top:14px;font-size:13.5px;color:var(--mute)}
-.sig-sub a{color:var(--g1);text-decoration:none;border-bottom:1px solid var(--hair-2)}
-.method{font-size:12.5px;line-height:1.7;color:var(--mute);max-width:68ch}
-.method b{color:var(--ivory);font-weight:500}
-
-
-/* phones */
-@media (max-width:640px){
-  body{font-size:14.5px}
-  .wrap{gap:36px}
-  .top{padding-top:18px}
-  .mono{width:40px;height:40px}
-  .live{padding:6px 11px;font-size:11.5px}
-  .hero{gap:18px}
-  .hero-head{gap:16px}
-  .seg{width:100%;justify-content:space-between}
-  .seg button{padding:7px 0;flex:1;font-size:12.5px}
-  .big{font-size:clamp(60px,19vw,92px)}
-  .hero-stats{gap:0;width:100%;justify-content:space-between}
-  .hs .v{font-size:22px}
-  .hs:last-child{align-items:flex-end}
-  .hs .label{letter-spacing:.1em}
-  .eq{padding:16px 12px 8px;border-radius:16px}
-  .eq-head{flex-direction:column;gap:2px}
-  .ticker{padding:10px 0}
-  .tk{font-size:12px}
-  .metrics{gap:10px}
-  .scen-l,.scen-r{padding:20px}
-  .pad{padding:18px}
-  .cal{gap:4px}
-  .ticket{grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:16px;border-radius:16px}
-  .t-id .sym{font-size:22px}
-  .t-res .r{font-size:26px}
-  .rail{margin:0 4px}
-  .chip{min-width:78px;padding:5px 8px}
-  .tabs{gap:20px}
-  .tabs button{font-size:20px}
-  .admin{padding:18px}
-  .admin form{grid-template-columns:repeat(2,minmax(0,1fr))}
-  footer{gap:18px;padding-top:26px}
-}
-.reveal{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.eq-line{stroke-dashoffset:0}}
-</style>
-
-<canvas id="dust" aria-hidden="true"></canvas>
-<div class="glow a"></div><div class="glow b"></div><div class="grain"></div>
-
-<div class="wrap">
-  <div class="top">
-    <div class="who">
-      <div class="mono"><span>DT</span></div>
-      <div><b>Daniel Tur</b><a href="https://t.me/cryptur_xau" target="_blank" rel="noopener">@cryptur_xau</a></div>
+  <section class="wrap" aria-labelledby="h-sum">
+    <h2 id="h-sum" class="sr">Podsumowanie</h2>
+    <div class="summary">
+      <div class="card hero-num">
+        <span class="label">Suma R · zamknięte transakcje</span>
+        <span class="big" id="sumR">…</span>
+        <span class="hint" id="sumHint"></span>
+      </div>
+      <div class="tiles" id="tiles"></div>
     </div>
-    <span class="live" id="live" hidden><i></i><span id="liveTxt"></span></span>
-  </div>
+    <p class="note" id="unsettledNote"></p>
+  </section>
 
-  <section class="hero reveal">
-    <div class="hero-head">
+  <section class="wrap" aria-labelledby="h-curve">
+    <div class="card chart-card">
+      <div class="card-head">
+        <h2 id="h-curve">Krzywa R</h2>
+        <p class="sub">Suma R narastająco, po kolei według zamknięcia. 1R to jeden stop.</p>
+      </div>
+      <div class="chart" id="curve" role="img" aria-label="Wykres sumy R narastająco"></div>
+      <p class="chart-foot" id="curveFoot"></p>
+    </div>
+  </section>
+
+  <section class="wrap split" aria-label="Podział wyników">
+    <div class="card">
+      <div class="card-head"><h2>Według rynku</h2><p class="sub">Suma R i liczba zamkniętych transakcji</p></div>
+      <div id="byMarket" class="bars"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Według miesiąca</h2><p class="sub">Data zamknięcia</p></div>
+      <div id="byMonth"></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="transakcje" aria-labelledby="h-list">
+    <div class="card-head flat">
+      <h2 id="h-list">Transakcje</h2>
+      <p class="sub">Kliknij wiersz, żeby zobaczyć poziomy i każdy post po kolei.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtry">
+      <div class="seg" id="fStatus" role="radiogroup" aria-label="Status"></div>
+      <div class="seg" id="fMarket" role="radiogroup" aria-label="Rynek"></div>
+      <label class="sel"><span class="sr">Miesiąc</span><select id="fMonth"></select></label>
+    </div>
+    <div id="list" class="list" aria-live="polite"></div>
+  </section>
+
+  <section class="wrap prose" id="jak-licze" aria-labelledby="h-how">
+    <h2 id="h-how">Jak liczę</h2>
+    <div class="cols">
       <div>
-        <span class="label g" id="since">Dziennik sygnałów VIP</span>
-        <h1>Każdy sygnał z mojego VIP. <em>Bez kasowania stopów,</em> bez retuszu.</h1>
+        <h3>R zamiast złotówek</h3>
+        <p>1R to odległość od środka strefy wejścia do stop lossa. Stop to −1R. Jeśli cena przeszła dwa razy tyle w moją stronę, to +2R. Dzięki temu wynik nie zależy od wielkości konta. Nie podaję tu kwot ani procentów, bo twoje konto, lot i ryzyko są inne niż moje.</p>
+        <h3>Zamykam częściami</h3>
+        <p>Na TP1 zamykam 25% pozycji, na TP2 kolejne 25%, resztę na dalszych celach. Przy czterech celach liczę 25% na każdy. Jeśli w poście napisałem inną część (np. 33%), liczę tę z posta. Wynik transakcji to suma tych kawałków, a nie cała pozycja na najdalszym TP.</p>
+        <h3>BE i przesunięty stop</h3>
+        <p>Gdy przesuwam stop na BE, reszta zamyka się na wejściu, czyli około 0R. Jeśli podałem swój poziom („u mnie to 3606”), liczę od niego. Przesunięty stop liczę po nowym poziomie.</p>
       </div>
-      <div class="seg" role="group" aria-label="Okres" id="periods">
-        <button data-p="day">Dziś</button><button data-p="7d">7 dni</button><button data-p="30d">30 dni</button><button data-p="month">Miesiąc</button><button data-p="all" aria-pressed="true">Całość</button>
+      <div>
+        <h3>Czego nie doliczam</h3>
+        <p>Posty „dla tych, którzy nie przenieśli stopa” albo „kto nie wyszedł, ma TP3” to nie moja pozycja. Ja byłem już na BE albo poza rynkiem, więc tych celów sobie nie liczę.</p>
+        <h3>Brak danych</h3>
+        <p>Jeśli zamknąłem resztę „po rynku” i nie podałem ceny, liczę ostrożnie: tak, jakby reszta zamknęła się na moim stopie. Takie pozycje mają znaczek <span class="tag est">szacunek</span>. Jeśli po TP w kanale nie ma informacji, jak skończyła się reszta, transakcja trafia do „bez domknięcia” i nie wchodzi do sumy, dopóki tego nie uzupełnię.</p>
+        <h3>Ponowne wejście</h3>
+        <p>Nowe wejście po stopie albo po BE to osobna transakcja z własnym wynikiem. Statystyka liczy tylko zamknięte. Maks. obsunięcie to najgłębszy spadek krzywej R od poprzedniego szczytu.</p>
       </div>
     </div>
-    <div class="hero-head">
-      <div class="big foil" id="bigR">+0<small>R</small></div>
-      <div class="hero-stats" id="heroStats"></div>
-    </div>
-    <div class="frame eq">
-      <div class="eq-head"><span class="label">Krzywa kapitału · wynik narastająco w R</span><span class="label" id="upd"></span></div>
-      <div class="eq-chart" id="eq"><div class="tip" id="tip"></div></div>
+    <div class="card rule">
+      <span class="label">Witryna w kanale publicznym</span>
+      <p>Do publicznego kanału trafia zawsze <strong>pierwsza transakcja dnia z VIP-a po 9:00</strong>. Ta zasada jest ogłoszona z góry, więc nie wybieram tam tylko tych, które wyszły. W tym dzienniku są wszystkie, także stopy.</p>
     </div>
   </section>
 
-  <div class="ticker" aria-label="Ostatnie wyniki"><div class="ticker-track" id="ticker"></div></div>
-
-  <section class="metrics" id="metrics"></section>
-
-  <section class="frame scen">
-    <div class="scen-l">
-      <div><span class="label g">Twój scenariusz</span><h2 style="margin-top:10px">Ile ta seria dałaby <em>tobie?</em></h2></div>
-      <div class="field"><label class="label" for="nm">Twoje imię</label><input class="name" id="nm" maxlength="24" placeholder="np. Kasia" autocomplete="given-name"></div>
-      <div class="field"><div class="row"><label class="label" for="dep">Depozyt</label><output id="depO" for="dep"></output></div><input type="range" id="dep" min="500" max="20000" step="100" value="2000"></div>
-      <div class="field"><div class="row"><label class="label" for="rsk">Ryzyko na transakcję</label><output id="rskO" for="rsk"></output></div><input type="range" id="rsk" min="0.5" max="3" step="0.25" value="1"></div>
-    </div>
-    <div class="scen-r">
-      <span class="label" id="resLbl">Twój wynik</span>
-      <div class="res-big foil" id="resBig">$0</div>
-      <p class="res-line" id="resLine"></p>
-      <div class="mini" id="mini"></div>
+  <section class="wrap prose" id="ryzyko" aria-labelledby="h-risk">
+    <h2 id="h-risk">Ryzyko i zastrzeżenia</h2>
+    <div class="card disclaimer">
+      <p><strong>Materiały mają charakter wyłącznie edukacyjny i nie stanowią rekomendacji inwestycyjnej w rozumieniu przepisów prawa ani porady inwestycyjnej.</strong> To zapis moich własnych transakcji. Nie mówię, co ty masz zrobić, i nie dobieram nikomu wielkości pozycji. Decyzja i ryzyko są zawsze po twojej stronie.</p>
+      <p>Inwestowanie na rynkach finansowych, w tym w kontrakty CFD na waluty, złoto i indeksy, wiąże się z ryzykiem utraty części lub całości kapitału. Kontrakty CFD są złożonymi instrumentami i wiążą się z wysokim ryzykiem szybkiej utraty środków pieniężnych z powodu dźwigni finansowej. Większość rachunków inwestorów detalicznych odnotowuje straty na CFD. Zastanów się, czy rozumiesz, jak działają, i czy możesz pozwolić sobie na wysokie ryzyko utraty pieniędzy.</p>
+      <p>Kryptoaktywa są wysoce zmienne i mogą stracić całą wartość. Nie są objęte systemem gwarantowania depozytów ani rekompensat dla inwestorów. Kontrakty CFD na kryptowaluty wiążą się z wysokim ryzykiem szybkiej utraty środków z powodu dźwigni.</p>
+      <p>Wyniki historyczne nie gwarantują przyszłych zysków. Wynik w R nie uwzględnia spreadu, prowizji, swapów ani poślizgu, a twoje wejście mogło być w innym miejscu strefy niż mój środek.</p>
     </div>
   </section>
+</main>
 
-  <section class="duo">
-    <div class="frame pad">
-      <div class="sec-h"><h3 id="calTitle">Kalendarz</h3><div style="display:flex;gap:6px"><button class="navb" id="calPrev" aria-label="Poprzedni miesiąc">‹</button><button class="navb" id="calNext" aria-label="Następny miesiąc">›</button></div></div>
-      <div class="cal" id="cal"></div>
-    </div>
-    <div class="frame pad">
-      <div class="sec-h"><h3>Instrumenty</h3><span class="label">wynik w R</span></div>
-      <div class="inst" id="inst"></div>
-    </div>
-  </section>
+<footer class="foot wrap">
+  <img src="assets/favicon.svg" alt="" width="28" height="28">
+  <p id="updated">Dane z kanału VIP Cryptur.</p>
+</footer>
 
-  <section class="frame vip" id="vip" hidden>
-    <div class="vip-l">
-      <span class="label g">Darmowy VIP</span>
-      <h2>Tu widzisz historię. W VIP dostajesz te sygnały na żywo.</h2>
-      <p>Każda transakcja z tego dziennika najpierw trafiła do VIP: w chwili wejścia, ze stopem i celami. Tutaj pojawia się dopiero po zamknięciu.</p>
-      <ul>
-        <li><i>1</i><div><b>1–3 setupy dziennie, pon–pt</b><span>Złoto, EUR/USD, GBP/USD, USD/CHF, USD/CAD, czasem GER40. Jak nie ma setupu, nic nie wrzucam na siłę.</span></div></li>
-        <li><i>2</i><div><b>Wejście, stop loss i do 4 celów</b><span>Plus krótko, dlaczego wchodzę: poziomy, płynność, FVG.</span></div></li>
-        <li><i>3</i><div><b>Prowadzenie pozycji na żywo</b><span>Każdy TP, przesunięcie stopa na BE i każdy stop. Stopów nie chowam.</span></div></li>
-        <li><i>4</i><div><b>Piszesz prosto do mnie</b><span>Coś niejasne przed wejściem albo nie wiesz, jaki lot? Pytasz mnie, nie bota.</span></div></li>
-      </ul>
-    </div>
-    <div class="vip-r">
-      <span class="label">Ile kosztuje VIP</span>
-      <div class="price foil">0 zł</div>
-      <p>Nie biorę za VIP pieniędzy. Zakładasz konto u brokera z mojego linku i wpłacasz własny depozyt. Kasa zostaje na twoim koncie, na twoje nazwisko, wypłacasz kiedy chcesz. Broker płaci mi prowizję, mówię o tym otwarcie.</p>
-      <a class="cta" href="https://t.me/cryptur_xau" target="_blank" rel="noopener">Napisz do mnie „VIP” <span>→</span></a>
-      <span class="handle">Telegram: <b>@cryptur_xau</b> · odpisuję sam. VIP trzymam mały, żeby z każdym pisać osobiście.</span>
-    </div>
-  </section>
-
-  <section class="frame admin" id="admin" hidden>
-    <div class="sec-h" style="margin:0"><h3>Panel Daniela</h3><span class="msg">Widzisz go tylko ty. Sygnały z VIP dochodzą tu same; ręcznie dodawaj tylko to, czego nie było w kanale.</span></div>
-    <form id="addForm" autocomplete="off">
-      <label for="fSym">Instrument<input id="fSym" required placeholder="XAUUSD"></label>
-      <label for="fSide">Kierunek<select id="fSide"><option value="buy">Buy</option><option value="sell">Sell</option></select></label>
-      <label for="fE1">Wejście od<input id="fE1" required inputmode="decimal"></label>
-      <label for="fE2">Wejście do<input id="fE2" inputmode="decimal"></label>
-      <label for="fSl">Stop loss<input id="fSl" required inputmode="decimal"></label>
-      <label for="fT1">TP1<input id="fT1" required inputmode="decimal"></label>
-      <label for="fT2">TP2<input id="fT2" inputmode="decimal"></label>
-      <label for="fT3">TP3<input id="fT3" inputmode="decimal"></label>
-      <label for="fT4">TP4<input id="fT4" inputmode="decimal"></label>
-      <button class="btn" type="submit">+ Dodaj sygnał</button>
-    </form>
-    <div class="savebar"><span class="msg" id="saveMsg">Brak niezapisanych zmian.</span><button class="btn gold" id="saveBtn" disabled>Opublikuj zmiany</button></div>
-  </section>
-
-  <section>
-    <div class="tabs" role="tablist">
-      <button role="tab" data-t="open" aria-selected="false">Aktywne<sup id="cOpen">0</sup></button>
-      <button role="tab" data-t="closed" aria-selected="true">Historia<sup id="cClosed">0</sup></button>
-    </div>
-    <div class="list" id="list"><div class="empty">Wczytuję transakcje…</div></div>
-  </section>
-
-  <footer>
-    <div>
-      <div class="sig foil">Daniel Tur</div>
-      <p class="sig-sub">Pytania o VIP — pisz prosto do mnie: <a href="https://t.me/cryptur_xau" target="_blank" rel="noopener">@cryptur_xau</a></p>
-    </div>
-    <p class="method"><b>Jak liczę.</b> Wejście to środek strefy wejścia, 1R to odległość do stop lossa. RR celu = odległość do TP / ryzyko.
-      Wynik transakcji = RR najdalszego osiągniętego TP; stop loss = −1R; zamknięcie na BE bez TP = 0R. Punkty jak w kanale, od lepszego brzegu strefy
-      (złoto: 1 pkt = 0,01 $). Otwarte pozycje wchodzą do wyniku dopiero po zamknięciu. Scenariusz zakłada stałe ryzyko na każdą transakcję.
-      To historia, nie obietnica przyszłych wyników.<span id="voidNote"></span></p>
-  </footer>
-</div>
-
-<script>
-(() => {
-  const PUBLIC = true; // публичная версия собирается pl_journal_build.py с PUBLIC = true
-  const TZ = "Europe/Warsaw";
-  let data = { trades: [] };
-  let period = "all", tab = "closed", isAdmin = false, dirty = false, art = null, calOff = 0;
-  const $ = (s) => document.querySelector(s);
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  // ---------- math ----------
-  const fmtD = new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-  const fmtT = new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
-  const fmtLong = new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, day: "numeric", month: "long" });
-  const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(d));
-  const tick = (s) => /XAU/.test(s) ? 0.01 : /JPY/.test(s) ? 0.001 : /^(BTC|ETH|SOL|XRP|LTC|BNB|ADA|DOGE)/.test(s) || /\d{2,}$/.test(s) ? 1 : 0.00001;   // 30.11: крипта 1 pkt = 1 $ (BTC SL был −86 600 000 pkt)
-  const dec = (s) => /XAU/.test(s) ? 2 : /JPY/.test(s) ? 3 : tick(s) === 1 ? 0 : 5;
-  const px = (t, v) => Number(v).toLocaleString("pl-PL", { minimumFractionDigits: dec(t.sym), maximumFractionDigits: dec(t.sym), useGrouping: false });
-  const nice = (s) => s.length === 6 && !/\d/.test(s) ? s.slice(0, 3) + "/" + s.slice(3) : s;
-  const mid = (t) => (t.entry[0] + (t.entry[1] ?? t.entry[0])) / 2;
-  const best = (t) => t.side === "buy" ? Math.min(...t.entry) : Math.max(...t.entry);
-  const risk = (t) => Math.abs(mid(t) - t.sl);
-  const rrOf = (t, p) => Math.abs(p - mid(t)) / risk(t);
-  const ptsOf = (t, p) => Math.round(Math.abs(p - best(t)) / tick(t.sym));
-  const f2 = (n, d = 2) => Math.abs(n).toFixed(d).replace(".", ",");
-  const sgn = (n, d = 2) => (n > 0 ? "+" : n < 0 ? "−" : "") + f2(n, d);
-  const usd = (n) => "$" + Math.round(Math.abs(n)).toLocaleString("pl-PL");
-  const lastHit = (t) => { let k = -1; t.tps.forEach((x, i) => { if (x.hit) k = i; }); return k; };
-  function result(t) {
-    if (t.slHit) { const sp = t.slPx ?? t.sl, rr = (t.side === "buy" ? sp - mid(t) : mid(t) - sp) / risk(t);   // 30.11: стоп по передвинутой цене (XAU 23.11 — 3629) — меньший убыток
-      return { r: rr, pts: Math.round((t.side === "buy" ? sp - best(t) : best(t) - sp) / tick(t.sym)), kind: "loss" }; }
-    const k = lastHit(t);
-    if (k < 0) return { r: 0, pts: 0, kind: t.status === "open" ? "open" : "be" };
-    const px_ = t.tps[k].fill ?? t.tps[k].p;   // 30.11 USD/CHF: «Zrealizowany zysk 1: 0.84063» — считаем по цене фиксации, а не по уровню TP
-    return { r: rrOf(t, px_), pts: t.tps[k].pts ?? ptsOf(t, px_), kind: "win", k };
-  }
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  function inPeriod(iso) {
-    if (period === "all") return true;
-    const now = new Date(), d = new Date(iso);
-    if (period === "day") return dayKey(d) === dayKey(now);
-    if (period === "7d") return now - d <= 7 * 864e5;
-    if (period === "30d") return now - d <= 30 * 864e5;
-    return dayKey(d).slice(0, 7) === dayKey(now).slice(0, 7);
-  }
-  function stats(closed) {
-    const res = closed.map(result), wins = res.filter((r) => r.kind === "win"), losses = res.filter((r) => r.kind === "loss");
-    const gp = wins.reduce((s, r) => s + r.r, 0), gl = Math.abs(losses.reduce((s, r) => s + r.r, 0));
-    const planned = closed.map((t) => rrOf(t, t.tps[t.tps.length - 1].p));
-    return { n: closed.length, wins: wins.length, losses: losses.length, be: res.length - wins.length - losses.length,
-      sumR: res.reduce((s, r) => s + r.r, 0), pts: res.reduce((s, r) => s + r.pts, 0), gp, gl,
-      wr: closed.length ? wins.length / closed.length * 100 : 0, avgWin: wins.length ? gp / wins.length : 0,
-      avgPlan: planned.length ? planned.reduce((a, b) => a + b, 0) / planned.length : 0, pf: gl ? gp / gl : (gp ? Infinity : 0) };
-  }
-  const closeAt = (t) => t.closed || t.open;
-  const plural = (n, a, b, c) => n === 1 ? a : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? b : c;
-
-  // ---------- render ----------
-  function render() {
-    if (PUBLIC) { $("#live").hidden = true; }
-    const voids = data.trades.filter((t) => t.status === "void");
-    $("#voidNote").textContent = voids.length ? ` Bez raportu wyniku w kanale (nie liczone): ${voids.map((t) => `${nice(t.sym)} ${t.side} z ${fmtD.format(new Date(t.open))}`).join(", ")}.` : "";
-    const all = data.trades.filter((t) => t.status !== "void").sort((a, b) => new Date(b.open) - new Date(a.open));
-    const open = all.filter((t) => t.status === "open");
-    const closed = all.filter((t) => t.status !== "open" && inPeriod(closeAt(t)));
-    const s = stats(closed);
-    renderHero(all, open, s);
-    renderEquity(closed);
-    renderTicker(all.filter((t) => t.status !== "open"));
-    renderMetrics(s, open);
-    renderScenario(closed, s);
-    renderCal(all.filter((t) => t.status !== "open"));
-    renderInst(closed);
-    if ($("#cOpen")) $("#cOpen").textContent = open.length; $("#cClosed").textContent = closed.length;
-    renderList(tab === "open" ? open : closed);
-  }
-
-  function renderHero(all, open, s) {
-    const first = all.length ? all[all.length - 1].open : null;
-    $("#since").textContent = first ? `Dziennik sygnałów VIP · od ${fmtLong.format(new Date(first))}` : "Dziennik sygnałów VIP";
-    $("#bigR").innerHTML = `${sgn(s.sumR)}<small>R</small>`;
-    $("#heroStats").innerHTML = [
-      [s.n, plural(s.n, "transakcja", "transakcje", "transakcji")],
-      [`${s.wr.toFixed(0)}%`, "skuteczności"],
-      [`${s.wins}<span class="mute">/</span>${s.losses}`, "TP / SL"],
-    ].map(([v, l]) => `<div class="hs"><span class="v">${v}</span><span class="label">${l}</span></div>`).join("");
-    $("#live").hidden = PUBLIC || !open.length;
-    $("#liveTxt").textContent = `${open.length} ${plural(open.length, "pozycja otwarta", "pozycje otwarte", "pozycji otwartych")} teraz`;
-    $("#upd").textContent = data.updated ? `aktualizacja ${fmtD.format(new Date(data.updated))}` : "";
-  }
-
-  let eqPts = [];
-  function renderEquity(closed) {
-    const host = $("#eq"), tip = $("#tip");
-    const seq = closed.slice().sort((a, b) => new Date(closeAt(a)) - new Date(closeAt(b)));
-    host.querySelector("svg")?.remove(); host.querySelector(".empty")?.remove();
-    if (!seq.length) { host.insertAdjacentHTML("afterbegin", `<div class="empty">Brak zamkniętych transakcji w tym okresie.</div>`); eqPts = []; return; }
-    let c = 0; eqPts = [{ i: 0, y: 0 }].concat(seq.map((t, i) => ({ i: i + 1, y: (c += result(t).r), t })));
-    const W = 1060, H = 300, L = 8, R = 60, T = 26, B = 26;
-    const ys = eqPts.map((p) => p.y), lo = Math.min(0, ...ys), hi = Math.max(1, ...ys);
-    const pad = (hi - lo) * .12, y0 = lo - (lo < 0 ? pad : 0), y1 = hi + pad;
-    const sx = (i) => L + (W - L - R) * i / (eqPts.length - 1), sy = (y) => T + (H - T - B) * (1 - (y - y0) / (y1 - y0));
-    // smooth path (monotone-ish cardinal)
-    const P = eqPts.map((p) => [sx(p.i), sy(p.y)]);
-    let d = `M${P[0][0]},${P[0][1]}`;
-    for (let i = 1; i < P.length; i++) { const [x0, y0_] = P[i - 1], [x1, y1_] = P[i], cx = (x0 + x1) / 2; d += ` C${cx},${y0_} ${cx},${y1_} ${x1},${y1_}`; }
-    const area = `${d} L${P[P.length - 1][0]},${H - B} L${P[0][0]},${H - B} Z`;
-    const step = niceStep((y1 - y0) / 4);
-    let grid = "";
-    for (let v = Math.ceil(y0 / step) * step; v <= y1; v += step) {
-      const yy = sy(v);
-      grid += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="${Math.abs(v) < 1e-9 ? "rgba(242,236,223,.22)" : "rgba(242,236,223,.06)"}" ${Math.abs(v) < 1e-9 ? "" : 'stroke-dasharray="1 6"'}/>
-        <text x="${W - R + 12}" y="${yy + 4}" font-size="11" fill="#8d877a" font-family="JetBrains Mono, monospace">${sgn(v, step < 1 ? 1 : 0)}R</text>`;
-    }
-    const nodes = eqPts.slice(1).map((p) => { const r = result(p.t); return `<circle cx="${sx(p.i)}" cy="${sy(p.y)}" r="3.5" fill="${r.kind === "loss" ? "#e5696c" : "#fbebc2"}" stroke="#08080a" stroke-width="2"/>`; }).join("");
-    const last = P[P.length - 1];
-    host.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Krzywa kapitału">
-      <defs>
-        <linearGradient id="eqF" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e0b45c" stop-opacity=".30"/><stop offset=".7" stop-color="#e0b45c" stop-opacity=".04"/><stop offset="1" stop-color="#e0b45c" stop-opacity="0"/></linearGradient>
-        <linearGradient id="eqS" x1="0" x2="1"><stop offset="0" stop-color="#a77a2c"/><stop offset=".55" stop-color="#e0b45c"/><stop offset="1" stop-color="#fbebc2"/></linearGradient>
-        <filter id="glw" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      </defs>
-      ${grid}
-      <path d="${area}" fill="url(#eqF)"/>
-      <path class="eq-line" d="${d}" fill="none" stroke="url(#eqS)" stroke-width="2.6" stroke-linecap="round" filter="url(#glw)"/>
-      ${nodes}
-      <circle cx="${last[0]}" cy="${last[1]}" r="7" fill="#fbebc2" opacity=".25"><animate attributeName="r" values="6;14;6" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;0;.35" dur="2.4s" repeatCount="indefinite"/></circle>
-      <circle cx="${last[0]}" cy="${last[1]}" r="5" fill="#fbebc2"/>
-      <line id="xh" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="rgba(251,235,194,.35)" stroke-dasharray="2 4" opacity="0"/>
-      <rect x="0" y="0" width="${W}" height="${H}" fill="transparent" id="hit"/>
-    </svg>`);
-    const svg = host.querySelector("svg"), line = svg.querySelector(".eq-line"), xh = svg.querySelector("#xh");
-    const len = line.getTotalLength(); line.style.setProperty("--len", len);
-    const move = (ev) => {
-      const r = svg.getBoundingClientRect(), x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left, k = W / r.width;
-      let bi = 1, bd = 1e9; eqPts.forEach((p, i) => { if (!i) return; const dd = Math.abs(sx(p.i) / k - x); if (dd < bd) { bd = dd; bi = i; } });
-      const p = eqPts[bi], res = result(p.t);
-      xh.setAttribute("x1", sx(p.i)); xh.setAttribute("x2", sx(p.i)); xh.setAttribute("opacity", 1);
-      tip.style.left = (sx(p.i) / k) + "px"; tip.style.top = (sy(p.y) / k) + "px"; tip.style.opacity = 1;
-      tip.innerHTML = `<div class="label" style="margin-bottom:3px">${esc(nice(p.t.sym))} · ${p.t.side} · ${fmtD.format(new Date(closeAt(p.t)))}</div><b class="${res.r >= 0 ? "jade" : "garnet"}">${sgn(res.r)}R</b> <span class="mute">· razem ${sgn(p.y)}R</span>`;
-    };
-    const out = () => { tip.style.opacity = 0; xh.setAttribute("opacity", 0); };
-    svg.addEventListener("mousemove", move); svg.addEventListener("touchmove", move, { passive: true }); svg.addEventListener("mouseleave", out); svg.addEventListener("touchend", out);
-  }
-  function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(raw || 1))), n = raw / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p; }
-
-  function renderTicker(closed) {
-    const items = closed.slice(0, 14).map((t) => { const r = result(t);
-      return `<span class="tk"><span class="d">${t.side === "buy" ? "▲" : "▼"}</span><span class="s">${esc(nice(t.sym))}</span><span class="${r.r > 0 ? "jade" : r.r < 0 ? "garnet" : "mute"}">${sgn(r.r)}R</span><span class="d">${r.kind === "win" ? "TP" + (r.k + 1) : r.kind === "loss" ? "SL" : "BE"}</span></span>`; }).join("");
-    $("#ticker").innerHTML = items + items;
-  }
-
-  function renderMetrics(s, open) {
-    const C = 2 * Math.PI * 30, wr = s.wr / 100;
-    $("#metrics").innerHTML = `
-      <div class="frame metric"><span class="label">Skuteczność</span>
-        <div class="ring"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="30" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="4"/>
-          <circle cx="37" cy="37" r="30" fill="none" stroke="url(#rg)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${C * wr} ${C}" transform="rotate(-90 37 37)"/>
-          <defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#a77a2c"/><stop offset="1" stop-color="#fbebc2"/></linearGradient></defs></svg>
-          <span class="v">${s.wr.toFixed(0)}<span style="font-size:.5em">%</span></span></div>
-        <span class="h">${s.wins} na plusie z ${s.n}${s.be ? ` · ${s.be} na BE` : ""}</span></div>
-      <div class="frame metric"><span class="label">Profit factor</span><span class="v foil">${s.pf === Infinity ? "∞" : f2(s.pf)}</span><span class="h">suma zysków do sumy strat, w R</span></div>
-      <div class="frame metric"><span class="label">Średni RR planu</span><span class="v">1:${f2(s.avgPlan, 1)}</span><span class="h">do ostatniego TP · realnie ${f2(s.avgWin)}R na wygraną</span></div>
-      <div class="frame metric"><span class="label">Punkty</span><span class="v ${s.pts >= 0 ? "" : "garnet"}">${s.pts > 0 ? "+" : ""}${s.pts.toLocaleString("pl-PL")}</span><span class="h">jak w kanale${PUBLIC ? ", tylko zamknięte" : ` · ${open.length} ${plural(open.length, "otwarta", "otwarte", "otwartych")} poza wynikiem`}</span></div>`;
-  }
-
-  function renderScenario(closed, s) {
-    const dep = +$("#dep").value, rk = +$("#rsk").value, name = $("#nm").value.trim();
-    [["#dep", 500, 20000], ["#rsk", .5, 3]].forEach(([id, a, b]) => $(id).style.setProperty("--p", (($(id).value - a) / (b - a) * 100) + "%"));
-    $("#depO").textContent = usd(dep); $("#rskO").textContent = f2(rk, rk % 1 ? 2 : 0).replace(/,?0+$/, "") + "%";
-    const seq = closed.slice().sort((a, b) => new Date(closeAt(a)) - new Date(closeAt(b)));
-    let bal = dep; const curve = [dep];
-    seq.forEach((t) => { bal += dep * rk / 100 * result(t).r; curve.push(bal); });
-    const gain = bal - dep;
-    $("#resLbl").textContent = name ? `${name}, twój wynik` : "Twój wynik";
-    animNum($("#resBig"), bal, (v) => usd(v));
-    $("#resLine").innerHTML = seq.length
-      ? `${name ? esc(name) + ", z" : "Z"} depozytem <b>${usd(dep)}</b> i ryzykiem <b>${$("#rskO").textContent}</b> na sygnał ta seria to <b class="${gain >= 0 ? "jade" : "garnet"}">${gain >= 0 ? "+" : "−"}${usd(gain)}</b> (${sgn(gain / dep * 100, 1)}%) w ${seq.length} ${plural(seq.length, "transakcji", "transakcjach", "transakcjach")}.`
-      : "W tym okresie nie ma jeszcze zamkniętych transakcji.";
-    const W = 420, H = 70, lo = Math.min(...curve), hi = Math.max(...curve, lo + 1);
-    const pts = curve.map((v, i) => [i / Math.max(1, curve.length - 1) * W, 6 + (H - 12) * (1 - (v - lo) / (hi - lo))]);
-    const d = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + "," + p[1].toFixed(1)).join("");
-    $("#mini").innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${d}L${W},${H}L0,${H}Z" fill="rgba(224,180,92,.10)"/><path d="${d}" fill="none" stroke="#e0b45c" stroke-width="1.6"/></svg>`;
-  }
-  const animState = new WeakMap();
-  function animNum(el, to, fmt) {
-    const from = animState.get(el) ?? to; animState.set(el, to);
-    if (reduce || from === to) { el.textContent = fmt(to); return; }
-    const t0 = performance.now(), dur = 450;
-    const stepF = (now) => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(from + (to - from) * e); if (k < 1) requestAnimationFrame(stepF); };
-    requestAnimationFrame(stepF);
-  }
-
-  function renderCal(closed) {
-    const by = {}; closed.forEach((t) => { const k = dayKey(closeAt(t)); (by[k] ||= { r: 0, n: 0 }); by[k].r += result(t).r; by[k].n++; });
-    const ref = closed.length ? new Date(closeAt(closed[0])) : new Date();
-    const [ry, rm] = dayKey(ref).split("-").map(Number);
-    const base = new Date(Date.UTC(ry, rm - 1 + calOff, 1)), y = base.getUTCFullYear(), m = base.getUTCMonth();
-    const title = new Intl.DateTimeFormat("pl-PL", { month: "long", year: "numeric", timeZone: "UTC" }).format(base);
-    $("#calTitle").textContent = title.charAt(0).toUpperCase() + title.slice(1);
-    const startDow = (new Date(Date.UTC(y, m, 1)).getUTCDay() + 6) % 7, days = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
-    const maxAbs = Math.max(1, ...Object.values(by).map((o) => Math.abs(o.r))), today = dayKey(new Date());
-    let html = ["Pn", "Wt", "Śr", "Cz", "Pt", "Sb", "Nd"].map((d) => `<div class="dw">${d}</div>`).join("");
-    for (let i = 0; i < startDow; i++) html += `<div class="cell out"></div>`;
-    for (let d = 1; d <= days; d++) {
-      const k = `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`, o = by[k];
-      const a = o ? .12 + .5 * Math.min(1, Math.abs(o.r) / maxAbs) : 0;
-      const bg = o ? (o.r >= 0 ? `background:rgba(224,180,92,${a});border-color:rgba(251,235,194,${a * .8})` : `background:rgba(229,105,108,${a});border-color:rgba(229,105,108,${a})`) : "";
-      html += `<div class="cell${k === today ? " today" : ""}" style="${bg}" title="${o ? `${k}: ${sgn(o.r)}R · ${o.n} ${plural(o.n, "transakcja", "transakcje", "transakcji")}` : k}"><span class="d">${d}</span><span class="r ${o ? (o.r >= 0 ? "" : "") : ""}" style="color:${o ? (o.r >= 0 ? "#fbebc2" : "#ffd6d6") : "transparent"}">${o ? sgn(o.r, 1) : "·"}</span></div>`;
-    }
-    $("#cal").innerHTML = html;
-  }
-
-  function renderInst(closed) {
-    const by = {}; closed.forEach((t) => { const r = result(t), o = by[t.sym] ||= { n: 0, w: 0, l: 0, r: 0 }; o.n++; o.r += r.r; if (r.kind === "win") o.w++; if (r.kind === "loss") o.l++; });
-    const rows = Object.entries(by).sort((a, b) => b[1].r - a[1].r);
-    if (!rows.length) { $("#inst").innerHTML = `<div class="empty">Brak danych.</div>`; return; }
-    const max = Math.max(...rows.map(([, o]) => Math.abs(o.r)), 0.01);
-    $("#inst").innerHTML = rows.map(([s, o]) => `<div class="ir"><span class="s">${esc(nice(s))}<small>${o.n}× · ${o.w} TP${o.l ? ` · ${o.l} SL` : ""}</small></span>
-      <span class="r ${o.r >= 0 ? "" : "garnet"}">${sgn(o.r)}R</span>
-      <span class="bar"><span style="width:${Math.abs(o.r) / max * 100}%;background:${o.r >= 0 ? "linear-gradient(90deg,#a77a2c,#fbebc2)" : "#e5696c"}"></span></span></div>`).join("");
-  }
-
-  function rail(t) {
-    const lvls = [t.sl, ...t.entry, ...t.tps.map((x) => x.p)], lo = Math.min(...lvls), hi = Math.max(...lvls), span = hi - lo || 1;
-    const X = (p) => (t.side === "buy" ? (p - lo) / span : (hi - p) / span) * 100;
-    const e = X(mid(t)), k = lastHit(t), far = X(t.tps[t.tps.length - 1].p);
-    let h = `<div class="rail"><span class="base"></span><span class="seg-l" style="left:${Math.min(X(t.sl), e)}%;width:${Math.abs(e - X(t.sl))}%"></span>
-      <span class="seg-w" style="left:${e}%;width:${far - e}%"></span>`;
-    if (k >= 0) h += `<span class="seg-h" style="left:${e}%;width:${X(t.tps[k].p) - e}%"></span>`;
-    h += `<span class="node sl${t.slHit ? " hit" : ""}" style="left:${X(t.sl)}%" title="SL"></span><span class="node en" style="left:${e}%" title="Wejście"></span>`;
-    h += t.tps.map((x, i) => `<span class="node tp${x.hit ? " hit" : ""}" style="left:${X(x.p)}%" title="TP${i + 1}"></span>`).join("") + `</div>`;
-    const chips = [`<div class="chip sl${t.slHit ? " hit" : ""}"><span class="k">SL</span><span class="pr">${px(t, t.sl)}</span><span class="rr">−1R · ${ptsOf(t, t.sl)} pkt</span></div>`,
-      `<div class="chip"><span class="k">WEJŚCIE</span><span class="pr">${px(t, t.entry[0])}${t.entry[1] != null && t.entry[1] !== t.entry[0] ? "–" + px(t, t.entry[1]) : ""}</span><span class="rr">${fmtD.format(new Date(t.open))}</span></div>`]
-      .concat(t.tps.map((x, i) => `<div class="chip${x.hit ? " hit" : ""}"><span class="k">TP${i + 1}${x.hit ? " ✓" : ""}</span><span class="pr">${px(t, x.p)}</span><span class="rr">1:${f2(rrOf(t, x.p))}${x.hit ? " · " + fmtT.format(new Date(x.hit)) : ""}</span></div>`)).join("");
-    return h + `<div class="chips">${chips}</div>`;
-  }
-
-  function renderList(items) {
-    if (!items.length) { $("#list").innerHTML = `<div class="empty">${tab === "open" ? "Teraz nie ma otwartych pozycji. Nowy sygnał pojawi się tutaj zaraz po publikacji na VIP." : "W tym okresie nie ma zamkniętych transakcji."}</div>`; return; }
-    $("#list").innerHTML = items.map((t) => {
-      const r = result(t), open = t.status === "open";
-      const st = open ? (lastHit(t) >= 0 ? `w grze · TP${lastHit(t) + 1} zrobiony` : "w grze") : r.kind === "loss" ? "stop loss" : r.kind === "be" ? "zamknięta na BE" : `zamknięta na TP${r.k + 1}${t.be ? " · BE" : ""}`;
-      const res = open ? (lastHit(t) >= 0 ? `<div class="r foil">${sgn(r.r)}R</div><div class="p">otwarta · +${r.pts} pkt</div>` : `<div class="r mute">—</div><div class="p">czeka na TP1</div>`)
-        : `<div class="r ${r.r > 0 ? "foil" : r.r < 0 ? "garnet" : "mute"}">${sgn(r.r)}R</div><div class="p">${r.pts > 0 ? "+" : ""}${r.pts.toLocaleString("pl-PL")} pkt</div>`;
-      return `<article class="frame ticket${open ? " open" : ""}">
-        <div class="t-id"><div class="sym">${esc(nice(t.sym))}</div><div class="meta"><span class="side ${t.side}">${t.side === "buy" ? "▲ buy" : "▼ sell"}</span><span class="when">${fmtD.format(new Date(t.open))}</span></div>
-          <div class="state${open ? " on" : ""}" style="margin-top:10px">${st}</div></div>
-        <div class="rail-box">${rail(t)}</div>
-        <div class="t-res">${res}</div>
-        ${isAdmin ? adminActs(t) : ""}</article>`;
-    }).join("");
-  }
-
-  // ---------- admin ----------
-  function adminActs(t) {
-    if (t.status !== "open") return `<div class="acts"><button class="btn" data-a="reopen" data-id="${t.id}">Otwórz ponownie</button><button class="btn bad" data-a="del" data-id="${t.id}">Usuń</button></div>`;
-    const next = t.tps.findIndex((x) => !x.hit);
-    return `<div class="acts">${next >= 0 ? `<button class="btn" data-a="tp" data-id="${t.id}">TP${next + 1} osiągnięty</button>` : ""}
-      ${!t.be ? `<button class="btn" data-a="be" data-id="${t.id}">Stop na BE</button>` : ""}
-      <button class="btn bad" data-a="sl" data-id="${t.id}">${t.be ? "Wybiło na BE" : "Stop loss"}</button>
-      <button class="btn" data-a="close" data-id="${t.id}">Zamknij</button><button class="btn bad" data-a="del" data-id="${t.id}">Usuń</button></div>`;
-  }
-  let pendingDel = null;
-  function onAct(e) {
-    const b = e.target.closest("button[data-a]"); if (!b || !isAdmin) return;
-    const t = data.trades.find((x) => x.id === b.dataset.id); if (!t) return;
-    const now = new Date().toISOString(), a = b.dataset.a;
-    if (a !== "del") t.manual = now;   // 30.11: метка ручной правки — сборщик берёт её главнее авто-статуса (а не статусы прошлых сборок)
-    if (a === "tp") { const i = t.tps.findIndex((x) => !x.hit); t.tps[i].hit = now; t.tps[i].pts = ptsOf(t, t.tps[i].p); if (i === t.tps.length - 1) { t.status = "closed"; t.closed = now; } }
-    if (a === "be") t.be = now;
-    if (a === "sl") { if (!t.be && lastHit(t) < 0) t.slHit = now; t.status = "closed"; t.closed = now; }
-    if (a === "close") { t.status = "closed"; t.closed = now; }
-    if (a === "reopen") { t.status = "open"; delete t.closed; delete t.slHit; }
-    if (a === "del") { if (pendingDel !== t.id) { pendingDel = t.id; b.textContent = "Na pewno?"; return; } data.trades = data.trades.filter((x) => x !== t); pendingDel = null; }
-    markDirty();
-  }
-  function markDirty() { dirty = true; data.updated = new Date().toISOString(); $("#saveBtn").disabled = false; $("#saveMsg").textContent = "Są niezapisane zmiany — widzisz je tylko ty."; render(); }
-  const num = (id) => { const v = $(id).value.trim().replace(",", "."); return v === "" ? null : parseFloat(v); };
-  function onAdd(e) {
-    e.preventDefault();
-    const sym = $("#fSym").value.trim().toUpperCase().replace(/[\/\s]/g, ""), e1 = num("#fE1"), e2 = num("#fE2") ?? e1, sl = num("#fSl");
-    const tps = ["#fT1", "#fT2", "#fT3", "#fT4"].map(num).filter((v) => v != null).map((p) => ({ p }));
-    if (!sym || e1 == null || sl == null || !tps.length) { $("#saveMsg").textContent = "Uzupełnij instrument, wejście, stop loss i co najmniej TP1."; return; }
-    data.trades.push({ id: "m" + Date.now().toString(36), sym, side: $("#fSide").value, open: new Date().toISOString(), entry: [Math.min(e1, e2), Math.max(e1, e2)], sl, tps, status: "open" });
-    e.target.reset(); tab = "open"; syncTabs(); markDirty();
-  }
-  async function save() {
-    if (!art) return;
-    $("#saveBtn").disabled = true; $("#saveMsg").textContent = "Publikuję…";
-    try { await art.publish({ "trades.json": JSON.stringify(data, null, 1) }); dirty = false; $("#saveMsg").textContent = "Opublikowano."; }
-    catch (err) {
-      const c = err && err.code;
-      $("#saveMsg").textContent = c === "conflict" ? "W międzyczasie przyszła aktualizacja z VIP — strona się przeładuje, powtórz zmianę."
-        : c === "capability_disabled" ? "Zapis ze strony jest tu wyłączony (link publiczny). Napisz do Claude, doda to za ciebie."
-        : "Nie udało się zapisać (" + (c || "błąd") + "). Spróbuj ponownie.";
-      $("#saveBtn").disabled = c === "conflict";
-    }
-  }
-
-  // ---------- public mode ----------
-  if (PUBLIC) {
-    $("#vip").hidden = false;
-    
-    $("#since").dataset.pub = "1";
-    document.querySelector(".hero h1").innerHTML = "Wyniki sygnałów z mojego VIP. <em>Ze wszystkimi stopami,</em> bez retuszu.";
-    document.querySelector(".sig-sub").innerHTML = 'Chcesz te sygnały na żywo? Napisz „VIP”: <a href="https://t.me/cryptur_xau" target="_blank" rel="noopener">@cryptur_xau</a>';
-  }
-
-  // ---------- wiring ----------
-  function syncTabs() { document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.t === tab))); }
-  $("#periods").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; period = b.dataset.p; document.querySelectorAll("#periods button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); render(); });
-  document.querySelector(".tabs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; tab = b.dataset.t; syncTabs(); render(); });
-  $("#calPrev").addEventListener("click", () => { calOff--; render(); });
-  $("#calNext").addEventListener("click", () => { calOff++; render(); });
-  const saveScen = () => { try { localStorage.setItem("cj-scen", JSON.stringify({ n: $("#nm").value, d: $("#dep").value, r: $("#rsk").value })); } catch (_) {} };
-  ["#nm", "#dep", "#rsk"].forEach((id) => $(id).addEventListener("input", () => { saveScen(); const all = data.trades.filter((t) => t.status !== "open" && inPeriod(closeAt(t))); renderScenario(all, stats(all)); }));
-  try { const c = JSON.parse(localStorage.getItem("cj-scen") || "null"); if (c) { $("#nm").value = c.n || ""; $("#dep").value = c.d || 2000; $("#rsk").value = c.r || 1; } } catch (_) {}
-  $("#list").addEventListener("click", onAct);
-  $("#addForm").addEventListener("submit", onAdd);
-  $("#saveBtn").addEventListener("click", save);
-  window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
-
-  fetch("trades.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((d) => { data = d; tab = !PUBLIC && data.trades.some((t) => t.status === "open") ? "open" : "closed"; syncTabs(); render(); })
-    .catch(() => { $("#list").innerHTML = `<div class="empty">Nie udało się wczytać transakcji. Odśwież stronę.</div>`; });
-  setInterval(() => fetch("trades.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((d) => { if (d && (!data || d.updated !== data.updated)) { data = d; syncTabs(); render(); } }).catch(() => {}), 60000);
-
-  (async () => {
-    if (PUBLIC || !window.claude || !window.claude.use) return;
-    try {
-      const [user, a] = await Promise.all([window.claude.use("user"), window.claude.use("artifact")]);
-      const can = user ? await user.canEdit() : false;
-      if (can === true && a) { isAdmin = true; art = a; $("#admin").hidden = false; render(); }
-    } catch (_) {}
-  })();
-
-  // ---------- gold dust ----------
-  const cv = $("#dust"), cx = cv.getContext("2d"); let W = 0, H = 0, parts = [];
-  function size() { const dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    parts = Array.from({ length: Math.round(Math.min(90, W * H / 16000)) }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + .3, v: Math.random() * .18 + .04, a: Math.random() * .5 + .15, ph: Math.random() * 6.28 })); }
-  function frame(t) {
-    cx.clearRect(0, 0, W, H);
-    for (const p of parts) {
-      if (!reduce) { p.y -= p.v; p.x += Math.sin(t / 3000 + p.ph) * .12; if (p.y < -4) { p.y = H + 4; p.x = Math.random() * W; } }
-      const tw = reduce ? 1 : .6 + .4 * Math.sin(t / 900 + p.ph);
-      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283); cx.fillStyle = `rgba(240,205,130,${p.a * tw})`; cx.fill();
-    }
-    if (!reduce && !document.hidden) requestAnimationFrame(frame);
-  }
-  size(); addEventListener("resize", size); requestAnimationFrame(frame);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden && !reduce) requestAnimationFrame(frame); });
-})();
-</script>
+<script src="app.js" defer></script>
+</body>
+</html>
