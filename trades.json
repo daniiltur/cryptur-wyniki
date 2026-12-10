@@ -4405,6 +4405,72 @@
   },
   {
    "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3729.0,
+    3733.0
+   ],
+   "sl": 3704.0,
+   "tps": [
+    3755.0,
+    3767.0,
+    3789.0
+   ],
+   "id": 445,
+   "post": 445,
+   "opened": "2026-12-04T14:38:00Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 460,
+     "at": "2026-12-04T16:09:10Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 461,
+     "at": "2026-12-04T16:50:24Z",
+     "tp": 2,
+     "share": 0.35
+    },
+    {
+     "type": "slmove",
+     "post": 461,
+     "at": "2026-12-04T16:50:24Z",
+     "level": 3735.0
+    },
+    {
+     "type": "tp",
+     "post": null,
+     "at": "2026-12-04T19:24:00Z",
+     "byQuotes": true,
+     "tp": 3
+    }
+   ],
+   "flags": [
+    "#449 „goldu na razie nie ruszamy”, #453 „otwieram” (15:38); TP3 3789 osiągnięty z notowań minutowych Dukascopy 04.12 19:24 UTC (potwierdzone przez autora)"
+   ],
+   "rrTp": [
+    0.89,
+    1.33,
+    2.15
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-04T19:24:00Z",
+   "r": 1.55,
+   "rAlt": 1.55,
+   "estimate": false,
+   "outcome": "wszystkie TP"
+  },
+  {
+   "sym": "XAUUSD",
    "side": "sell",
    "entry": [
     3711.0,
