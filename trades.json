@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T23:12:51Z",
- "source": "VIP Cryptur, posty #30–#479",
+ "updated": "2026-12-08T13:00:00Z",
+ "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
   {
@@ -41,13 +41,20 @@
      "tp": 3
     },
     {
+     "type": "be",
+     "post": 39,
+     "at": "2026-11-03T12:58:30Z"
+    },
+    {
      "type": "tp",
      "post": 41,
      "at": "2026-11-03T13:07:43Z",
      "tp": 4
     }
    ],
-   "flags": [],
+   "flags": [
+    "#41: w poście „TP 3”, ale cena 3936.0 to TP4 z planu"
+   ],
    "rrTp": [
     0.3,
     0.55,
@@ -281,11 +288,6 @@
      "tp": 2
     },
     {
-     "type": "be",
-     "post": 54,
-     "at": "2026-11-05T12:40:27Z"
-    },
-    {
      "type": "beexit",
      "post": null,
      "at": "2026-11-05T13:48:00Z",
@@ -294,7 +296,6 @@
     }
    ],
    "flags": [
-    "#54: plan przeniesienia stopa na BE po TP2; #56 podaje TP3 i TP4 „dla tych, którzy nie przenieśli stopa”. Posta o wyjściu nie ma",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -362,7 +363,6 @@
     }
    ],
    "flags": [
-    "#62: TP3 (#60) i TP4 (#61) „dla tych, którzy nie przenieśli stopa na BE”. Posta o wyjściu nie ma",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -1017,29 +1017,6 @@
    "outcome": "TP + BE"
   },
   {
-   "sym": "GBPUSD",
-   "side": "sell",
-   "entry": [
-    1.311,
-    1.313
-   ],
-   "sl": 1.324,
-   "tps": [
-    1.303,
-    1.286,
-    1.251
-   ],
-   "id": 108,
-   "post": 108,
-   "opened": "2026-11-17T08:33:16Z",
-   "market": "waluty",
-   "events": [],
-   "flags": [],
-   "status": "pominięta",
-   "reason": "pierwsza wersja sygnału GBP/USD z błędnymi poziomami; właściwy sygnał to #117 (TP1 #113 odpowiada poziomom #117)",
-   "r": null
-  },
-  {
    "sym": "EURUSD",
    "side": "buy",
    "entry": [
@@ -1139,29 +1116,6 @@
    "rAlt": 0.27,
    "estimate": false,
    "outcome": "TP + BE"
-  },
-  {
-   "sym": "EURUSD",
-   "side": "buy",
-   "entry": [
-    1.1003,
-    1.1004
-   ],
-   "sl": 1.09833,
-   "tps": [
-    1.10122,
-    1.10275,
-    1.10458
-   ],
-   "id": 115,
-   "post": 115,
-   "opened": "2026-11-18T07:01:31Z",
-   "market": "waluty",
-   "events": [],
-   "flags": [],
-   "status": "pominięta",
-   "reason": "duplikat #110 (te same poziomy, repost 18.11 8:01)",
-   "r": null
   },
   {
    "sym": "GBPUSD",
@@ -1393,7 +1347,6 @@
     }
    ],
    "flags": [
-    "#132: „jeśli gracie zachowawczo, przesuńcie stop na BE” — post nie mówi, że stop został, więc liczę po mojej regule: po TP1 stop na BE",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -1509,11 +1462,6 @@
      "tp": 2
     },
     {
-     "type": "be",
-     "post": 139,
-     "at": "2026-11-19T14:33:55Z"
-    },
-    {
      "type": "close",
      "post": 140,
      "at": "2026-11-19T14:56:34Z",
@@ -1522,7 +1470,7 @@
     }
    ],
    "flags": [
-    "#140 „Domykam resztę” 15:56; TP3/TP4 były „dla tych, którzy nie wyszli z złota” (#146, #150). Cena domknięcia: ask XAUUSD w chwili posta, 3706,395 (Dukascopy)"
+    "#140: zamknięcie po cenie rynkowej bez ceny w poście; cena z notowań w chwili posta: 3706.395 (Dukascopy)"
    ],
    "rrTp": [
     0.33,
@@ -1628,7 +1576,6 @@
     }
    ],
    "flags": [
-    "#158 „po tp2 przestawiam na BE” — tu wyjątek od reguły: stop na BE dopiero po TP2, więc reszta poszła do pierwotnego SL",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -1853,11 +1800,11 @@
      "type": "close",
      "post": 186,
      "at": "2026-11-22T11:29:50Z",
-     "price": 1711
+     "price": 1711.0
     }
    ],
    "flags": [
-    "#186: „wczoraj zamknąłem całość po 1711” — reszta po 1711"
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
    ],
    "rrTp": [
     0.95,
@@ -1926,7 +1873,10 @@
      "tp": 4
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4",
+    "#182: w poście „TP 3”, ale cena 60700.0 to TP4 z planu"
+   ],
    "rrTp": [
     1.1,
     1.96,
@@ -1995,7 +1945,10 @@
      "tp": 4
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4",
+    "#212: w poście „TP 3”, ale cena 1789.0 to TP4 z planu"
+   ],
    "rrTp": [
     0.51,
     0.75,
@@ -2043,7 +1996,7 @@
     }
    ],
    "flags": [
-    "#195 „zamykam po bieżącej cenie rynkowej ze stratą”. Cena: ask XAUUSD w chwili posta, 3624,315 (Dukascopy)"
+    "#195: zamknięcie po cenie rynkowej bez ceny w poście; cena z notowań w chwili posta: 3624.315 (Dukascopy)"
    ],
    "rrTp": [
     0.23,
@@ -2084,7 +2037,9 @@
      "at": "2026-11-23T14:00:18Z"
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
+   ],
    "rrTp": [
     0.77,
     1.46,
@@ -2122,13 +2077,13 @@
      "type": "slmove",
      "post": 205,
      "at": "2026-11-23T13:31:44Z",
-     "level": 3633
+     "level": 3633.0
     },
     {
      "type": "slmove",
      "post": 206,
      "at": "2026-11-23T13:39:09Z",
-     "level": 3629
+     "level": 3629.0
     },
     {
      "type": "sl",
@@ -2232,7 +2187,7 @@
     }
    ],
    "flags": [
-    "stop z posta #223 „SL na BTC mamy”. Notowania Binance: wejście w strefę 15:14, cena przebiła SL 64050 o 15:25, post o 15:27. #197 zamknął się stopem wcześniej (#214, 15:00)"
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
    ],
    "rrTp": [
     0.64,
@@ -2271,7 +2226,7 @@
      "type": "slmove",
      "post": 225,
      "at": "2026-11-23T14:33:39Z",
-     "level": 1845
+     "level": 1845.0
     },
     {
      "type": "tp",
@@ -2283,7 +2238,7 @@
      "type": "slmove",
      "post": 227,
      "at": "2026-11-23T14:50:34Z",
-     "level": 1820
+     "level": 1820.0
     },
     {
      "type": "tp",
@@ -2309,7 +2264,9 @@
      "tp": 4
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
+   ],
    "rrTp": [
     0.85,
     1.15,
@@ -2428,7 +2385,7 @@
     }
    ],
    "flags": [
-    "#246 „zamykam pozostałości po cenie rynkowej”. Cena: ask USDCHF w chwili posta, 0,83803 (Dukascopy)"
+    "#246: zamknięcie po cenie rynkowej bez ceny w poście; cena z notowań w chwili posta: 0.83803 (Dukascopy)"
    ],
    "rrTp": [
     0.51,
@@ -2583,9 +2540,7 @@
      "tp": 4
     }
    ],
-   "flags": [
-    "#251 proponował zamknąć z małą stratą; brak informacji, że Daniel sam zamknął — liczę wg TP"
-   ],
+   "flags": [],
    "rrTp": [
     0.26,
     0.69,
@@ -2710,7 +2665,9 @@
      "at": "2026-11-27T14:40:21Z"
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
+   ],
    "rrTp": [
     0.81,
     1.26,
@@ -2750,7 +2707,9 @@
      "at": "2026-11-27T13:15:06Z"
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
+   ],
    "rrTp": [
     2.05,
     2.62,
@@ -2870,6 +2829,7 @@
     }
    ],
    "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -2959,7 +2919,7 @@
      "type": "be",
      "post": 298,
      "at": "2026-11-29T21:49:34Z",
-     "level": 1667
+     "level": 1667.0
     },
     {
      "type": "tp",
@@ -2972,7 +2932,7 @@
      "post": null,
      "at": "2026-11-30T01:15:00Z",
      "byQuotes": true,
-     "level": 1667
+     "level": 1667.0
     }
    ],
    "flags": [
@@ -3099,7 +3059,7 @@
     }
    ],
    "flags": [
-    "TP1 zrealizowany po 0.84063 (#304), poniżej poziomu TP1 0.84103"
+    "TP1 zrealizowany po 0.84063 (#304), przed poziomem TP1 0.84103"
    ],
    "rrTp": [
     0.68,
@@ -3148,7 +3108,7 @@
      "type": "slmove",
      "post": 306,
      "at": "2026-11-30T12:04:58Z",
-     "level": 60333
+     "level": 60333.0
     },
     {
      "type": "tp",
@@ -3161,7 +3121,7 @@
      "type": "be",
      "post": 309,
      "at": "2026-11-30T12:10:48Z",
-     "level": 59600
+     "level": 59600.0
     },
     {
      "type": "sl",
@@ -3169,7 +3129,9 @@
      "at": "2026-11-30T12:58:47Z"
     }
    ],
-   "flags": [],
+   "flags": [
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
+   ],
    "rrTp": [
     0.43,
     0.75,
@@ -3217,7 +3179,7 @@
      "type": "slmove",
      "post": 314,
      "at": "2026-11-30T13:47:44Z",
-     "level": 59900
+     "level": 59900.0
     },
     {
      "type": "tp",
@@ -3230,7 +3192,7 @@
      "type": "be",
      "post": 315,
      "at": "2026-11-30T14:05:56Z",
-     "level": 59666
+     "level": 59666.0
     },
     {
      "type": "tp",
@@ -3243,7 +3205,7 @@
      "type": "slmove",
      "post": 328,
      "at": "2026-11-30T15:33:02Z",
-     "level": 59099
+     "level": 59099.0
     },
     {
      "type": "sl",
@@ -3252,7 +3214,8 @@
     }
    ],
    "flags": [
-    "udziały z postów: 33% / 33% / 20%, reszta 14% zamknięta stopem 59099"
+    "в посте дважды «Take-profit 3»; второй считаю TP4",
+    "ponowne wejście po #305 (te same poziomy)"
    ],
    "rrTp": [
     0.43,
@@ -3301,19 +3264,19 @@
      "type": "slmove",
      "post": 325,
      "at": "2026-11-30T15:03:38Z",
-     "level": 3670
-    },
-    {
-     "type": "slmove",
-     "post": 327,
-     "at": "2026-11-30T15:13:32Z",
-     "level": 3661
+     "level": 3670.0
     },
     {
      "type": "tp",
      "post": 326,
      "at": "2026-11-30T15:10:28Z",
      "tp": 2
+    },
+    {
+     "type": "slmove",
+     "post": 327,
+     "at": "2026-11-30T15:13:32Z",
+     "level": 3661.0
     },
     {
      "type": "tp",
@@ -3333,9 +3296,7 @@
      "tp": 4
     }
    ],
-   "flags": [
-    "ponowne wejście po #302 („Ponownie otwieram short”, #322)"
-   ],
+   "flags": [],
    "rrTp": [
     0.35,
     0.61,
@@ -3565,7 +3526,7 @@
      "type": "be",
      "post": 359,
      "at": "2026-12-01T09:05:58Z",
-     "level": 60450
+     "level": 60450.0
     },
     {
      "type": "tp",
@@ -3582,7 +3543,7 @@
     }
    ],
    "flags": [
-    "#369 „Domykam resztę BTC”. Cena: BTCUSDT na początku minuty posta, 60932,05 (Binance)"
+    "#369: zamknięcie po cenie rynkowej bez ceny w poście; cena z notowań w chwili posta: 60932.05 (Binance)"
    ],
    "rrTp": [
     0.54,
@@ -3635,7 +3596,6 @@
     }
    ],
    "flags": [
-    "stary dziennik powołuje się na „Wyniki dnia 1 grudnia” (po TP1 zamknięta) — takiego posta nie ma w VIP ani w kanale publicznym",
     "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
    ],
    "remainderByQuotes": true,
@@ -3688,7 +3648,7 @@
      "type": "be",
      "post": 373,
      "at": "2026-12-01T13:39:36Z",
-     "level": 3664
+     "level": 3664.0
     },
     {
      "type": "tp",
@@ -3741,6 +3701,12 @@
      "tp": 1
     },
     {
+     "type": "slmove",
+     "post": 375,
+     "at": "2026-12-01T14:02:50Z",
+     "level": 1726.0
+    },
+    {
      "type": "tp",
      "post": 377,
      "at": "2026-12-01T14:11:40Z",
@@ -3756,7 +3722,7 @@
      "type": "be",
      "post": 379,
      "at": "2026-12-01T14:38:14Z",
-     "level": 1716
+     "level": 1716.0
     },
     {
      "type": "sl",
@@ -3787,14 +3753,14 @@
    "sym": "ETHUSD",
    "side": "buy",
    "entry": [
-    1714,
-    1719
+    1714.0,
+    1719.0
    ],
-   "sl": 1690,
+   "sl": 1690.0,
    "tps": [
-    1728,
-    1737,
-    1747
+    1728.0,
+    1737.0,
+    1747.0
    ],
    "id": 380,
    "post": 380,
@@ -3807,9 +3773,7 @@
      "at": "2026-12-01T15:17:04Z"
     }
    ],
-   "flags": [
-    "sygnał bez słowa „Zakres wejścia”"
-   ],
+   "flags": [],
    "rrTp": [
     0.43,
     0.77,
@@ -3853,7 +3817,7 @@
      "type": "slmove",
      "post": 392,
      "at": "2026-12-01T19:53:14Z",
-     "level": 3595
+     "level": 3595.0
     },
     {
      "type": "tp",
@@ -3866,7 +3830,7 @@
      "type": "be",
      "post": 393,
      "at": "2026-12-01T20:06:19Z",
-     "level": 3606
+     "level": 3606.0
     },
     {
      "type": "sl",
@@ -3896,15 +3860,15 @@
    "sym": "ETHUSD",
    "side": "buy",
    "entry": [
-    1675,
-    1685
+    1675.0,
+    1685.0
    ],
-   "sl": 1661,
+   "sl": 1661.0,
    "tps": [
-    1688,
-    1696,
-    1707,
-    1722
+    1688.0,
+    1696.0,
+    1707.0,
+    1722.0
    ],
    "id": 389,
    "post": 389,
@@ -3923,9 +3887,7 @@
      "at": "2026-12-01T22:38:46Z"
     }
    ],
-   "flags": [
-    "#397 „SL na 1661 po osiągnięciu TP1” — tu wyjątek od reguły: stop nie był na BE, reszta zamknięta na pierwotnym SL (wg posta). Stary dziennik (v388) liczył pełne −1R i pominął TP1"
-   ],
+   "flags": [],
    "rrTp": [
     0.42,
     0.84,
@@ -4019,7 +3981,7 @@
      "type": "be",
      "post": 406,
      "at": "2026-12-02T12:47:06Z",
-     "level": 3631
+     "level": 3631.0
     },
     {
      "type": "sl",
@@ -4215,7 +4177,7 @@
      "type": "slmove",
      "post": 427,
      "at": "2026-12-04T13:04:49Z",
-     "level": 52666
+     "level": 52666.0
     },
     {
      "type": "sl",
@@ -4224,7 +4186,7 @@
     }
    ],
    "flags": [
-    "#420 „otwieram teraz” (11:22); #427 SL podciągnięty na 52666, #431 „SL 52666, po podciągniętym SL” (14:32)"
+    "в посте дважды «Take-profit 3»; второй считаю TP4"
    ],
    "rrTp": [
     1.04,
@@ -4263,13 +4225,13 @@
      "type": "slmove",
      "post": 427,
      "at": "2026-12-04T13:04:49Z",
-     "level": 1597
+     "level": 1597.0
     },
     {
      "type": "slmove",
      "post": 430,
      "at": "2026-12-04T13:32:25Z",
-     "level": 1596
+     "level": 1596.0
     },
     {
      "type": "sl",
@@ -4277,9 +4239,7 @@
      "at": "2026-12-04T13:32:25Z"
     }
    ],
-   "flags": [
-    "#422 „wchodzę teraz” (11:26); #427 SL na 1597, #430 „SL 1596, po podciągniętym SL” (14:32) — liczę wyjście 1596 z posta"
-   ],
+   "flags": [],
    "rrTp": [
     0.8,
     1.27,
@@ -4298,15 +4258,15 @@
    "sym": "BTCUSD",
    "side": "sell",
    "entry": [
-    52350,
-    52650
+    52350.0,
+    52650.0
    ],
-   "sl": 53444,
+   "sl": 53444.0,
    "tps": [
-    51852,
-    49936,
-    49444,
-    47888
+    51852.0,
+    49936.0,
+    49444.0,
+    47888.0
    ],
    "id": 438,
    "post": 438,
@@ -4347,7 +4307,8 @@
     }
    ],
    "flags": [
-    "#441 „jestem w pozycji” (14:55); #442 TP1, domykam 15%, „SL po tp2 dopiero przesunę” — wyjątek od reguły: BE dopiero po TP2. W sygnale dwa razy „Take-profit 3”, drugi (47888) to TP4. #464 TP2 49936, domykam 35%; #466 „eth i btc daję na poziom wejście” → BE; #469 TP3 49444, domykam kolejne 20% (łącznie 70%), reszta 30% na BE; #471 „Take-profit 3: 47888” = TP4 (drugi „TP3” w sygnale), reszta 30%, „cały setup w 100% zrealizowany” (21:29)"
+    "в посте дважды «Take-profit 3»; второй считаю TP4",
+    "#471: w poście „TP 3”, ale cena 47888.0 to TP4 z planu"
    ],
    "rrTp": [
     0.69,
@@ -4421,7 +4382,7 @@
     }
    ],
    "flags": [
-    "#447 „daję sell po cenie rynkowej / 1579” (15:16) — wejście poza strefą 1591–1597, więc R liczę od prawdziwego wejścia 1579 (stop 1611, ryzyko 32). TP1 15%, TP2 25% („łącznie 40%”), #458 SL na BE. Uwaga: na Binance ETHUSDT 1555 padło dopiero 16:15, post o TP2 jest z 15:46 — liczę wg posta (cena CFD u brokera może się różnić). #465 TP3 20%, #473 TP4 1492, reszta 40%, „cały setup w 100% zrealizowany” (23:39)"
+    "#447 „daję sell po cenie rynkowej / 1579” (15:16) — wejście poza strefą 1591–1597, więc R liczę od prawdziwego wejścia 1579 (stop 1611, ryzyko 32). TP1 15%, TP2 25% („łącznie 40%”), #458 SL na BE. Uwaga: na Binance ETHUSDT 1555 padło dopiero 16:15, post o TP2 jest z 15:46 — liczę wg posta (cena CFD u brokera może się różnić)"
    ],
    "rrTp": [
     0.22,
@@ -4467,9 +4428,7 @@
      "at": "2026-12-04T16:08:46Z"
     }
    ],
-   "flags": [
-    "#451 „otwieram pozycję” (15:25)"
-   ],
+   "flags": [],
    "rrTp": [
     0.26,
     0.68,
@@ -4509,9 +4468,7 @@
      "at": "2026-12-04T19:11:14Z"
     }
    ],
-   "flags": [
-    "#468 „Otwieram teraz” (19:09); #470 „Stop-loss: 3778, −1%” (20:11)"
-   ],
+   "flags": [],
    "rrTp": [
     0.48,
     1.14,
@@ -4552,7 +4509,7 @@
     }
    ],
    "flags": [
-    "#475 „czekam na odpowiedni przedział”, #477 „otwieram” (23:51), #478 „high risk”. Binance ETHUSDT 22:51 UTC: 1399,8–1423,9 — wejście w strefie 1413–1423. Uwaga: o 22:48 UTC (przed wejściem) cena spadła do 1350,9, poniżej SL 1378 — to było przed wejściem. #479 „Stop-loss: 1378” (00:12); Binance: 1378 o 23:06 UTC, TP1 nietknięty"
+    "#475 „czekam na odpowiedni przedział”, #477 „otwieram” (23:51), #478 „high risk”. Binance ETHUSDT 22:51 UTC: 1399,8–1423,9 — wejście w strefie 1413–1423. O 22:48 UTC (przed wejściem) cena spadła do 1350,9, poniżej SL 1378 — to było przed wejściem, nie stop"
    ],
    "rrTp": [
     1.2,
@@ -4567,6 +4524,253 @@
    "rAlt": -1.0,
    "estimate": false,
    "outcome": "SL"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "buy",
+   "entry": [
+    46450.0,
+    46550.0
+   ],
+   "sl": 45650.0,
+   "tps": [
+    46933.0,
+    47350.0,
+    47812.0,
+    48882.0
+   ],
+   "id": 480,
+   "post": 480,
+   "opened": "2026-12-06T18:03:31Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 483,
+     "at": "2026-12-06T22:39:46Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.51,
+    1.0,
+    1.54,
+    2.8
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-06T22:39:46Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3773.0,
+    3777.0
+   ],
+   "sl": 3753.0,
+   "tps": [
+    3783.0,
+    3790.0,
+    3807.0
+   ],
+   "id": 484,
+   "post": 484,
+   "opened": "2026-12-07T08:05:29Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 485,
+     "at": "2026-12-07T08:10:58Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 486,
+     "at": "2026-12-07T08:15:58Z",
+     "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-07T09:52:00Z",
+     "byQuotes": true,
+     "level": 3775.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.36,
+    0.68,
+    1.45
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-07T09:52:00Z",
+   "r": 0.26,
+   "rAlt": 0.26,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAGUSD",
+   "side": "buy",
+   "entry": [
+    46.14,
+    46.16
+   ],
+   "sl": 45.7,
+   "tps": [
+    46.36,
+    46.715,
+    47.26
+   ],
+   "id": 488,
+   "post": 488,
+   "opened": "2026-12-07T09:03:27Z",
+   "market": "waluty",
+   "events": [
+    {
+     "type": "sl",
+     "post": 491,
+     "at": "2026-12-07T10:39:09Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.47,
+    1.26,
+    2.47
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-07T10:39:09Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3775.0,
+    3777.0
+   ],
+   "sl": 3753.0,
+   "tps": [
+    3782.0,
+    3791.0,
+    3805.0
+   ],
+   "id": 489,
+   "post": 489,
+   "opened": "2026-12-07T10:00:51Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 490,
+     "at": "2026-12-07T10:10:54Z",
+     "tp": 1
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-07T10:31:00Z",
+     "byQuotes": true,
+     "level": 3776.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.26,
+    0.65,
+    1.26
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-07T10:31:00Z",
+   "r": 0.07,
+   "rAlt": 0.07,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3776.0,
+    3778.0
+   ],
+   "sl": 3797.0,
+   "tps": [
+    3773.0,
+    3769.0,
+    3754.0,
+    3747.0
+   ],
+   "id": 492,
+   "post": 492,
+   "opened": "2026-12-08T08:09:20Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 493,
+     "at": "2026-12-08T08:55:57Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 494,
+     "at": "2026-12-08T12:37:20Z",
+     "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-08T13:00:00Z",
+     "byQuotes": true,
+     "level": 3777.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.2,
+    0.4,
+    1.15,
+    1.5
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-08T13:00:00Z",
+   "r": 0.15,
+   "rAlt": 0.15,
+   "estimate": false,
+   "outcome": "TP + BE"
   }
  ]
 }
