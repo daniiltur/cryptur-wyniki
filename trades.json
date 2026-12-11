@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:33:16Z",
+ "updated": "2026-12-11T07:49:25Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -4837,6 +4837,73 @@
    "rAlt": 0.15,
    "estimate": false,
    "outcome": "TP + BE"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    47833.0,
+    48133.0
+   ],
+   "sl": 48888.0,
+   "tps": [
+    47367.0,
+    47088.0,
+    46778.0,
+    46245.0
+   ],
+   "id": 495,
+   "post": 495,
+   "opened": "2026-12-10T10:30:26Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 498,
+     "at": "2026-12-10T15:07:31Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 504,
+     "at": "2026-12-10T22:47:11Z",
+     "tp": 2,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 505,
+     "at": "2026-12-10T23:00:57Z",
+     "tp": 3,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 509,
+     "at": "2026-12-11T07:49:25Z",
+     "tp": 4
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.68,
+    0.99,
+    1.33,
+    1.92
+   ],
+   "tpHit": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-11T07:49:25Z",
+   "r": 1.23,
+   "rAlt": 1.23,
+   "estimate": false,
+   "outcome": "wszystkie TP"
   },
   {
    "sym": "XAUUSD",
