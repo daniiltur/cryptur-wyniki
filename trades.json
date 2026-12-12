@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:54:23Z",
+ "updated": "2026-12-11T18:03:00Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -5295,6 +5295,79 @@
    "closed": "2026-12-11T13:17:35Z",
    "r": 0.5,
    "rAlt": 0.5,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3724.0,
+    3728.0
+   ],
+   "sl": 3739.0,
+   "tps": [
+    3716.0,
+    3708.0,
+    3697.0,
+    3682.0
+   ],
+   "id": 535,
+   "post": 535,
+   "opened": "2026-12-11T13:44:00Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 538,
+     "at": "2026-12-11T14:06:31Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 544,
+     "at": "2026-12-11T14:49:28Z",
+     "tp": 2,
+     "share": 0.2
+    },
+    {
+     "type": "be",
+     "post": 544,
+     "at": "2026-12-11T14:49:28Z"
+    },
+    {
+     "type": "tp",
+     "post": 546,
+     "at": "2026-12-11T14:53:54Z",
+     "tp": 3,
+     "share": 0.25
+    },
+    {
+     "type": "sl",
+     "post": null,
+     "at": "2026-12-11T18:03:00Z",
+     "byQuotes": true
+    }
+   ],
+   "flags": [
+    "#536 „Czekam na przedział”, #537 „Otworzyłem” (13:44 UTC). Po TP3 #546 reszta (30%) wyszła na BE 3726 — potwierdzone przez autora; czas z notowań minutowych Dukascopy: 11.12 18:03 UTC"
+   ],
+   "rrTp": [
+    0.77,
+    1.38,
+    2.23,
+    3.38
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-11T18:03:00Z",
+   "r": 1.03,
+   "rAlt": 1.03,
    "estimate": false,
    "outcome": "TP + BE"
   }
