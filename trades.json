@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:50:47Z",
+ "updated": "2026-12-11T15:54:23Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -4906,6 +4906,59 @@
    "outcome": "wszystkie TP"
   },
   {
+   "sym": "AUDUSD",
+   "side": "buy",
+   "entry": [
+    0.6584,
+    0.6586
+   ],
+   "sl": 0.655,
+   "tps": [
+    0.65965,
+    0.6611,
+    0.66269,
+    0.6675
+   ],
+   "id": 496,
+   "post": 496,
+   "opened": "2026-12-10T13:09:42Z",
+   "market": "waluty",
+   "events": [
+    {
+     "type": "tp",
+     "post": 497,
+     "at": "2026-12-10T13:31:49Z",
+     "tp": 1
+    },
+    {
+     "type": "be",
+     "post": 508,
+     "at": "2026-12-10T23:53:52Z"
+    },
+    {
+     "type": "sl",
+     "post": 508,
+     "at": "2026-12-10T23:53:52Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.33,
+    0.74,
+    1.2,
+    2.57
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-10T23:53:52Z",
+   "r": 0.08,
+   "rAlt": 0.08,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
    "sym": "XAUUSD",
    "side": "sell",
    "entry": [
@@ -5019,6 +5072,60 @@
    "outcome": "SL"
   },
   {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    46800.0,
+    46900.0
+   ],
+   "sl": 47277.0,
+   "tps": [
+    46378.0,
+    45888.0,
+    45632.0,
+    45278.0
+   ],
+   "id": 514,
+   "post": 514,
+   "opened": "2026-12-11T08:37:52Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 515,
+     "at": "2026-12-11T09:07:38Z",
+     "tp": 1,
+     "share": 0.2
+    },
+    {
+     "type": "be",
+     "post": 515,
+     "at": "2026-12-11T09:07:38Z"
+    },
+    {
+     "type": "sl",
+     "post": 525,
+     "at": "2026-12-11T10:03:07Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    1.11,
+    2.25,
+    2.85,
+    3.68
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-11T10:03:07Z",
+   "r": 0.22,
+   "rAlt": 0.22,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
    "sym": "XAUUSD",
    "side": "sell",
    "entry": [
@@ -5057,6 +5164,139 @@
    "rAlt": -1.0,
    "estimate": false,
    "outcome": "SL"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    46800.0,
+    46900.0
+   ],
+   "sl": 47277.0,
+   "tps": [
+    46378.0,
+    45888.0,
+    45632.0,
+    45278.0
+   ],
+   "id": 527,
+   "post": 527,
+   "opened": "2026-12-11T10:07:26Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 539,
+     "at": "2026-12-11T14:07:08Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 543,
+     "at": "2026-12-11T14:43:53Z",
+     "tp": 2,
+     "share": 0.25
+    },
+    {
+     "type": "be",
+     "post": 543,
+     "at": "2026-12-11T14:43:53Z"
+    },
+    {
+     "type": "tp",
+     "post": 547,
+     "at": "2026-12-11T14:58:47Z",
+     "tp": 3,
+     "share": 0.2
+    },
+    {
+     "type": "sl",
+     "post": 548,
+     "at": "2026-12-11T15:54:23Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    1.11,
+    2.25,
+    2.85,
+    3.68
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-11T15:54:23Z",
+   "r": 1.41,
+   "rAlt": 1.41,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3724.0,
+    3728.0
+   ],
+   "sl": 3739.0,
+   "tps": [
+    3716.0,
+    3708.0,
+    3697.0,
+    3682.0
+   ],
+   "id": 530,
+   "post": 530,
+   "opened": "2026-12-11T12:43:29Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 531,
+     "at": "2026-12-11T13:00:10Z",
+     "tp": 1,
+     "share": 0.2
+    },
+    {
+     "type": "tp",
+     "post": 532,
+     "at": "2026-12-11T13:00:50Z",
+     "tp": 2,
+     "share": 0.25
+    },
+    {
+     "type": "be",
+     "post": 532,
+     "at": "2026-12-11T13:00:50Z",
+     "level": 3726
+    },
+    {
+     "type": "sl",
+     "post": 533,
+     "at": "2026-12-11T13:17:35Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.77,
+    1.38,
+    2.23,
+    3.38
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-11T13:17:35Z",
+   "r": 0.5,
+   "rAlt": 0.5,
+   "estimate": false,
+   "outcome": "TP + BE"
   }
  ]
 }
