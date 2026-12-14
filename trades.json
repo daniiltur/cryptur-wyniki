@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:03:00Z",
+ "updated": "2026-12-12T01:30:00Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -4955,6 +4955,76 @@
    "closed": "2026-12-10T23:53:52Z",
    "r": 0.08,
    "rAlt": 0.08,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "sell",
+   "entry": [
+    1458.0,
+    1463.0
+   ],
+   "sl": 1492.0,
+   "tps": [
+    1439.0,
+    1427.0,
+    1419.0,
+    1388.0
+   ],
+   "id": 499,
+   "post": 499,
+   "opened": "2026-12-10T15:12:59Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 507,
+     "at": "2026-12-10T23:48:36Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 541,
+     "at": "2026-12-11T14:35:49Z",
+     "tp": 2,
+     "share": 0.25
+    },
+    {
+     "type": "tp",
+     "post": 542,
+     "at": "2026-12-11T14:38:40Z",
+     "tp": 3,
+     "share": 0.2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-12T01:30:00Z",
+     "byQuotes": true,
+     "level": 1460.5
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.68,
+    1.06,
+    1.32,
+    2.3
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-12T01:30:00Z",
+   "r": 0.7,
+   "rAlt": 0.7,
    "estimate": false,
    "outcome": "TP + BE"
   },
