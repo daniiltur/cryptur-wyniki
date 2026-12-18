@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:53:00Z",
+ "updated": "2026-12-18T18:24:29Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -5939,6 +5939,46 @@
    "rAlt": -0.26,
    "estimate": false,
    "outcome": "TP + SL"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    45333.0,
+    45666.0
+   ],
+   "sl": 45958.0,
+   "tps": [
+    44933.0,
+    44722.0,
+    44377.0,
+    43985.0
+   ],
+   "id": 614,
+   "post": 614,
+   "opened": "2026-12-18T17:30:36Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 618,
+     "at": "2026-12-18T18:24:29Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    1.24,
+    1.7,
+    2.45,
+    3.3
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-18T18:24:29Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
   }
  ]
 }
