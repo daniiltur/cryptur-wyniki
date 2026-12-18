@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:29:00Z",
+ "updated": "2026-12-17T17:53:00Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -5870,6 +5870,73 @@
    "closed": "2026-12-16T21:29:00Z",
    "r": 0.29,
    "rAlt": -0.21,
+   "estimate": false,
+   "outcome": "TP + SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3691.0,
+    3695.0
+   ],
+   "sl": 3710.0,
+   "tps": [
+    3687.0,
+    3683.0,
+    3679.0,
+    3660.0
+   ],
+   "id": 590,
+   "post": 590,
+   "opened": "2026-12-17T09:23:23Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 592,
+     "at": "2026-12-17T13:00:13Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 595,
+     "at": "2026-12-17T13:17:40Z",
+     "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 596,
+     "at": "2026-12-17T13:31:55Z",
+     "tp": 3
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-17T17:53:00Z",
+     "byQuotes": true,
+     "level": 3710.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.35,
+    0.59,
+    0.82,
+    1.94
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-17T17:53:00Z",
+   "r": 0.19,
+   "rAlt": -0.26,
    "estimate": false,
    "outcome": "TP + SL"
   }
