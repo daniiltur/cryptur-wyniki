@@ -153,8 +153,9 @@
       t.tps.map((p, i) => `<div class="lv t"><span class="k">Take profit ${i + 1}</span><span class="x">${px(p)}</span>${t.rrTp ? ` <span class="hit">${(t.tpHit || []).includes(i + 1) ? "✓ " : ""}${num(t.rrTp[i], 2)}R</span>` : ""}</div>`).join("") + `</div>`;
     const ev = `<ul class="events"><li><time>${fDT.format(new Date(t.opened))}</time><span>Sygnał, post #${t.post}</span></li>` +
       t.events.map((e) => `<li><time>${fDT.format(new Date(e.at))}</time><span>${esc(evText(t, e))} · ${e.post == null ? "z notowań" + (e.priceSource ? " " + esc(e.priceSource) : "") : "post #" + e.post + (e.byQuotes ? ", czas z notowań" : "")}</span></li>`).join("") + `</ul>`;
-    const fl = (t.flags || []).filter((x) => !/stary dziennik|starym dzienniku|stary dziennik/i.test(x));
-    const notes = (t.reason ? [t.reason] : []).concat(fl);
+    const notePl = (s) => s === "в посте дважды «Take-profit 3»; второй считаю TP4" ? "w poście dwukrotnie „Take-profit 3”; drugi liczę jako TP4" : s;
+    const fl = (t.flags || []).map(notePl).filter((x) => !/stary dziennik|starym dzienniku|[\u0400-\u04FF]/i.test(x));
+    const notes = (t.reason ? [notePl(t.reason)].filter((x) => !/[\u0400-\u04FF]/.test(x)) : []).concat(fl);
     const rl = rail(t);
     return `<details class="tr"><summary><span class="d">${d}</span><span><span class="sym">${esc(nice(t.sym))}</span><span class="side">${SIDE[t.side]}</span>${tags}</span><span class="meta">${esc(t.market)} · post #${t.post}<span class="d-m"> · ${d}</span></span><span class="res">${res}<small>${esc(sub)}</small></span></summary><div class="body">${rl}${lv}${ev}${notes.length ? `<div class="flags">${notes.map((n) => `<p>${esc(n[0].toUpperCase() + n.slice(1))}</p>`).join("")}</div>` : ""}</div></details>`;
   }
