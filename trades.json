@@ -5443,6 +5443,92 @@
   },
   {
    "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3727.0,
+    3729.0
+   ],
+   "sl": 3704.0,
+   "tps": [
+    3733.0,
+    3739.0,
+    3745.0,
+    3770.0
+   ],
+   "id": 540,
+   "post": 540,
+   "opened": "2026-12-11T14:30:17Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "sl",
+     "post": null,
+     "at": "2026-12-11T14:50:00Z",
+     "byQuotes": true
+    }
+   ],
+   "flags": [
+    "w kanale nie było aktualizacji; notowania Dukascopy: wejście w strefie 3727–3729 o 14:31 UTC, TP1 3733 nie osiągnięty, BID zszedł do SL 3704 o 11.12 14:50 UTC (3702.255)"
+   ],
+   "rrTp": [
+    0.21,
+    0.46,
+    0.71,
+    1.75
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-11T14:50:00Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    46800.0,
+    46900.0
+   ],
+   "sl": 47277.0,
+   "tps": [
+    46378.0,
+    45888.0,
+    45632.0,
+    45278.0
+   ],
+   "id": 549,
+   "post": 549,
+   "opened": "2026-12-11T15:56:16Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "sl",
+     "post": null,
+     "at": "2026-12-12T00:05:00Z",
+     "byQuotes": true
+    }
+   ],
+   "flags": [
+    "w kanale nie było aktualizacji po #550; notowania Binance BTCUSDT: wejście w strefie 46800–46900 o 11.12 15:56 UTC, TP1 46378 nie osiągnięty, cena doszła do SL 47277 o 12.12 00:05 UTC (47325.59)"
+   ],
+   "rrTp": [
+    1.11,
+    2.25,
+    2.85,
+    3.68
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-12T00:05:00Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
    "side": "sell",
    "entry": [
     3696.0,
@@ -5939,6 +6025,51 @@
    "rAlt": -0.26,
    "estimate": false,
    "outcome": "TP + SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3652.0,
+    3656.0
+   ],
+   "sl": 3636.0,
+   "tps": [
+    3660.0,
+    3664.0,
+    3668.0,
+    3690.0
+   ],
+   "id": 598,
+   "post": 598,
+   "opened": "2026-12-18T02:33:23Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "be",
+     "post": 601,
+     "at": "2026-12-18T09:22:07Z"
+    },
+    {
+     "type": "sl",
+     "post": 601,
+     "at": "2026-12-18T09:22:07Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.33,
+    0.56,
+    0.78,
+    2.0
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-18T09:22:07Z",
+   "r": 0.0,
+   "rAlt": 0.0,
+   "estimate": false,
+   "outcome": "SL"
   },
   {
    "sym": "ETHUSD",
