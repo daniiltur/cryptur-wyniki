@@ -5684,11 +5684,11 @@
      "tp": 3
     },
     {
-     "type": "tp",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-15T13:59:00Z",
+     "at": "2026-12-15T13:16:00Z",
      "byQuotes": true,
-     "tp": 4
+     "level": 3713.0
     }
    ],
    "flags": [
@@ -5704,15 +5704,14 @@
    "tpHit": [
     1,
     2,
-    3,
-    4
+    3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-15T13:59:00Z",
-   "r": 0.9,
-   "rAlt": 1.15,
+   "closed": "2026-12-15T13:16:00Z",
+   "r": 0.43,
+   "rAlt": 0.2,
    "estimate": false,
-   "outcome": "wszystkie TP"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -5752,11 +5751,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-15T17:54:00Z",
+     "at": "2026-12-15T14:51:00Z",
      "byQuotes": true,
-     "level": 3715
+     "level": 3704.0
     }
    ],
    "flags": [
@@ -5775,11 +5774,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-15T17:54:00Z",
-   "r": 0.34,
-   "rAlt": -0.23,
+   "closed": "2026-12-15T14:51:00Z",
+   "r": 0.59,
+   "rAlt": 0.27,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -5863,11 +5862,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-16T21:29:00Z",
+     "at": "2026-12-16T13:49:00Z",
      "byQuotes": true,
-     "level": 3660.0
+     "level": 3642.5
     }
    ],
    "flags": [
@@ -5886,11 +5885,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-16T21:29:00Z",
-   "r": 0.2,
-   "rAlt": -0.26,
+   "closed": "2026-12-16T13:49:00Z",
+   "r": 0.45,
+   "rAlt": 0.24,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -5930,11 +5929,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-16T21:29:00Z",
+     "at": "2026-12-16T19:59:00Z",
      "byQuotes": true,
-     "level": 3660.0
+     "level": 3646.0
     }
    ],
    "flags": [
@@ -5953,11 +5952,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-16T21:29:00Z",
-   "r": 0.29,
-   "rAlt": -0.21,
+   "closed": "2026-12-16T19:59:00Z",
+   "r": 0.54,
+   "rAlt": 0.29,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -5997,11 +5996,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-17T17:53:00Z",
+     "at": "2026-12-17T17:17:00Z",
      "byQuotes": true,
-     "level": 3710.0
+     "level": 3693.0
     }
    ],
    "flags": [
@@ -6020,11 +6019,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-17T17:53:00Z",
-   "r": 0.19,
-   "rAlt": -0.26,
+   "closed": "2026-12-17T17:17:00Z",
+   "r": 0.44,
+   "rAlt": 0.24,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -6109,11 +6108,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-21T00:22:00Z",
+     "at": "2026-12-20T23:00:00Z",
      "byQuotes": true,
-     "level": 3681.0
+     "level": 3663.0
     }
    ],
    "flags": [
@@ -6132,11 +6131,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-21T00:22:00Z",
-   "r": 0.17,
-   "rAlt": -0.28,
+   "closed": "2026-12-20T23:00:00Z",
+   "r": 0.42,
+   "rAlt": 0.22,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -6176,11 +6175,11 @@
      "tp": 3
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-20T23:00:00Z",
+     "at": "2026-12-18T16:16:00Z",
      "byQuotes": true,
-     "level": 3664.0
+     "level": 3646.0
     }
    ],
    "flags": [
@@ -6199,11 +6198,11 @@
     3
    ],
    "status": "zamknięta",
-   "closed": "2026-12-20T23:00:00Z",
-   "r": 0.17,
-   "rAlt": -0.28,
+   "closed": "2026-12-18T16:16:00Z",
+   "r": 0.42,
+   "rAlt": 0.22,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "ETHUSD",
