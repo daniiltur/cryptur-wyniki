@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:12:55Z",
+ "updated": "2026-12-23T07:57:01Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -6513,6 +6513,367 @@
    "rAlt": 1.19,
    "estimate": false,
    "outcome": "wszystkie TP"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3608.0,
+    3612.0
+   ],
+   "sl": 3628.0,
+   "tps": [
+    3604.0,
+    3600.0,
+    3596.0,
+    3580.0
+   ],
+   "id": 651,
+   "post": 651,
+   "opened": "2026-12-22T09:16:31Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 669,
+     "at": "2026-12-22T14:55:35Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 671,
+     "at": "2026-12-22T16:18:03Z",
+     "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 672,
+     "at": "2026-12-22T16:24:28Z",
+     "tp": 3
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-23T01:03:00Z",
+     "byQuotes": true,
+     "level": 3610.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.33,
+    0.56,
+    0.78,
+    1.67
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-23T01:03:00Z",
+   "r": 0.42,
+   "rAlt": 0.22,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3585,
+    3590
+   ],
+   "sl": 3605,
+   "tps": [
+    3581,
+    3577,
+    3572,
+    3550
+   ],
+   "id": 653,
+   "post": 653,
+   "opened": "2026-12-22T12:36:55Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 656,
+     "at": "2026-12-22T12:44:52Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 658,
+     "at": "2026-12-22T12:48:38Z",
+     "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 659,
+     "at": "2026-12-22T13:00:12Z",
+     "tp": 3
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-22T14:03:00Z",
+     "byQuotes": true,
+     "level": 3587.5
+    }
+   ],
+   "flags": [
+    "literówka w strefie wejścia #653 (3585–35890 → 3585–3590 wg poprawki autora #655)",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.37,
+    0.6,
+    0.89,
+    2.14
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-22T14:03:00Z",
+   "r": 0.46,
+   "rAlt": 0.24,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3592.0,
+    3596.0
+   ],
+   "sl": 3612.0,
+   "tps": [
+    3588.0,
+    3584.0,
+    3580.0,
+    3560.0
+   ],
+   "id": 661,
+   "post": 661,
+   "opened": "2026-12-22T13:26:59Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 665,
+     "at": "2026-12-22T14:37:42Z",
+     "tp": 1,
+     "price": 3592.0
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-22T14:45:00Z",
+     "byQuotes": true,
+     "level": 3612.0
+    }
+   ],
+   "flags": [
+    "TP1 zrealizowany po 3592.0 (#665), przed poziomem TP1 3588.0",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.33,
+    0.56,
+    0.78,
+    1.89
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-22T14:45:00Z",
+   "r": -0.72,
+   "rAlt": -0.72,
+   "estimate": false,
+   "outcome": "TP + SL"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    45166.0,
+    45266.0
+   ],
+   "sl": 45488.0,
+   "tps": [
+    44934.0,
+    44777.0,
+    44278.0
+   ],
+   "id": 673,
+   "post": 673,
+   "opened": "2026-12-22T17:14:40Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 674,
+     "at": "2026-12-22T17:30:40Z",
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-22T18:30:00Z",
+     "byQuotes": true,
+     "level": 45216.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    1.04,
+    1.61,
+    3.45
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-22T18:30:00Z",
+   "r": 0.26,
+   "rAlt": 0.26,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "sell",
+   "entry": [
+    1460.0,
+    1465.0
+   ],
+   "sl": 1472.0,
+   "tps": [
+    1449.0,
+    1437.0,
+    1425.0
+   ],
+   "id": 675,
+   "post": 675,
+   "opened": "2026-12-22T17:33:58Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 676,
+     "at": "2026-12-22T20:25:19Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    1.42,
+    2.68,
+    3.95
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-22T20:25:19Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3586.0,
+    3590.0
+   ],
+   "sl": 3600.0,
+   "tps": [
+    3582.0,
+    3578.0,
+    3574.0,
+    3550.0
+   ],
+   "id": 678,
+   "post": 678,
+   "opened": "2026-12-23T05:28:01Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "close",
+     "post": 680,
+     "at": "2026-12-23T06:00:30Z",
+     "price": 3595.0
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.5,
+    0.83,
+    1.17,
+    3.17
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-23T06:00:30Z",
+   "r": -0.58,
+   "rAlt": -0.58,
+   "estimate": false,
+   "outcome": "domknięta ręcznie"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3591.0,
+    3595.0
+   ],
+   "sl": 3610.0,
+   "tps": [
+    3587.0,
+    3583.0,
+    3579.0,
+    3550.0
+   ],
+   "id": 681,
+   "post": 681,
+   "opened": "2026-12-23T06:24:30Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "sl",
+     "post": 682,
+     "at": "2026-12-23T07:57:01Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.35,
+    0.59,
+    0.82,
+    2.53
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-23T07:57:01Z",
+   "r": -1.0,
+   "rAlt": -1.0,
+   "estimate": false,
+   "outcome": "SL"
   }
  ]
 }
