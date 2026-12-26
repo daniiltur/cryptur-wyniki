@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:57:01Z",
+ "updated": "2026-12-24T18:36:46Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -6874,6 +6874,236 @@
    "rAlt": -1.0,
    "estimate": false,
    "outcome": "SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3602.0,
+    3606.0
+   ],
+   "sl": 3590.0,
+   "tps": [
+    3610.0,
+    3614.0,
+    3618.0,
+    3640.0
+   ],
+   "id": 683,
+   "post": 683,
+   "opened": "2026-12-23T08:46:07Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 685,
+     "at": "2026-12-23T08:58:07Z",
+     "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-23T13:42:00Z",
+     "byQuotes": true,
+     "level": 3590.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.43,
+    0.71,
+    1.0,
+    2.57
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-23T13:42:00Z",
+   "r": -0.64,
+   "rAlt": -0.64,
+   "estimate": false,
+   "outcome": "TP + SL"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3600.0,
+    3605.0
+   ],
+   "sl": 3615.0,
+   "tps": [
+    3596.0,
+    3592.0,
+    3588.0,
+    3550.0
+   ],
+   "id": 688,
+   "post": 688,
+   "opened": "2026-12-23T12:54:26Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 693,
+     "at": "2026-12-23T13:36:26Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 695,
+     "at": "2026-12-23T13:40:29Z",
+     "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 696,
+     "at": "2026-12-23T13:42:59Z",
+     "tp": 3
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-23T17:23:00Z",
+     "byQuotes": true,
+     "level": 3602.5
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.52,
+    0.84,
+    1.16,
+    4.2
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-23T17:23:00Z",
+   "r": 0.63,
+   "rAlt": 0.34,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "buy",
+   "entry": [
+    1550.0,
+    1555.0
+   ],
+   "sl": 1525.0,
+   "tps": [
+    1573.0,
+    1588.0,
+    1605.0,
+    1623.0
+   ],
+   "id": 697,
+   "post": 697,
+   "opened": "2026-12-24T07:27:49Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 701,
+     "at": "2026-12-24T09:45:12Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 707,
+     "at": "2026-12-24T15:16:51Z",
+     "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 708,
+     "at": "2026-12-24T15:17:21Z",
+     "tp": 3
+    },
+    {
+     "type": "be",
+     "post": 708,
+     "at": "2026-12-24T15:17:21Z"
+    },
+    {
+     "type": "sl",
+     "post": 709,
+     "at": "2026-12-24T18:36:46Z"
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.75,
+    1.29,
+    1.91,
+    2.56
+   ],
+   "tpHit": [
+    1,
+    2,
+    3
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-24T18:36:46Z",
+   "r": 0.99,
+   "rAlt": 0.51,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3644,
+    3648
+   ],
+   "sl": 3628,
+   "tps": [
+    3652,
+    3656,
+    3660,
+    3680
+   ],
+   "id": 702,
+   "post": 702,
+   "opened": "2026-12-24T13:33:38Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "close",
+     "post": 704,
+     "at": "2026-12-24T14:50:35Z",
+     "price": 3637.0
+    }
+   ],
+   "flags": [
+    "literówka w strefie wejścia #702 (3648–3844 → 3648–3644 wg poprawki #703); zamknięte ręcznie po 3637 (#704)"
+   ],
+   "rrTp": [
+    0.33,
+    0.56,
+    0.78,
+    1.89
+   ],
+   "tpHit": [],
+   "status": "zamknięta",
+   "closed": "2026-12-24T14:50:35Z",
+   "r": -0.5,
+   "rAlt": -0.5,
+   "estimate": false,
+   "outcome": "domknięta ręcznie"
   }
  ]
 }
