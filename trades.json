@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:36:46Z",
+ "updated": "2026-12-25T06:09:30Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -7104,6 +7104,62 @@
    "rAlt": -0.5,
    "estimate": false,
    "outcome": "domknięta ręcznie"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    48600.0,
+    48700.0
+   ],
+   "sl": 49150.0,
+   "tps": [
+    48350.0,
+    48070.0,
+    47870.0,
+    47660.0
+   ],
+   "id": 710,
+   "post": 710,
+   "opened": "2026-12-24T18:39:34Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 711,
+     "at": "2026-12-24T19:10:04Z",
+     "tp": 1,
+     "share": 0.2
+    },
+    {
+     "type": "be",
+     "post": 712,
+     "at": "2026-12-25T06:09:30Z"
+    },
+    {
+     "type": "sl",
+     "post": 712,
+     "at": "2026-12-25T06:09:30Z"
+    }
+   ],
+   "flags": [
+    "#712: wyjście na BE po TP1 bez osobnego posta o przeniesieniu SL"
+   ],
+   "rrTp": [
+    0.6,
+    1.16,
+    1.56,
+    1.98
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-25T06:09:30Z",
+   "r": 0.12,
+   "rAlt": 0.12,
+   "estimate": false,
+   "outcome": "TP + BE"
   }
  ]
 }
