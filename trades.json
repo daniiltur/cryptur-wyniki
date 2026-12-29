@@ -7063,6 +7063,61 @@
    "outcome": "TP + BE"
   },
   {
+   "sym": "UNIUSDT",
+   "side": "buy",
+   "entry": [
+    4.44,
+    4.44
+   ],
+   "sl": 4.05,
+   "tps": [
+    4.54,
+    4.89,
+    5.28
+   ],
+   "id": 699,
+   "post": 699,
+   "opened": "2026-12-24T14:30:00Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": null,
+     "at": "2026-12-25T05:35:00Z",
+     "byQuotes": true,
+     "tp": 1,
+     "share": 0.25
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-25T14:59:00Z",
+     "byQuotes": true,
+     "level": 4.44
+    }
+   ],
+   "flags": [
+    "wejście 4,44 $ wg wykresu z posta (#698–#699), SL 4,05 $ (dolna granica strefy 4,050–4,100 $)",
+    "w kanale brak wpisu świątecznego 25.12; wg notowań Binance UNIUSDT: wejście 24.12 14:30 UTC, TP1 4,54 $ (25%) 25.12 05:35 UTC, reszta zamknięta na BE 4,44 $ (zgodnie z zasadą w poście „Po TP1 przesuwam SL na wejście”) 25.12 14:59 UTC",
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Binance): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.26,
+    1.15,
+    2.15
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-25T14:59:00Z",
+   "r": 0.06,
+   "rAlt": 0.06,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
    "sym": "XAUUSD",
    "side": "buy",
    "entry": [
