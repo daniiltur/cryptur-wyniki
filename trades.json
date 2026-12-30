@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-30T12:28:14Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
- "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
+ "method": "R po częściowych zamknięciach 25/35/40 (4 TP: 25/25/25/25), lub wg % z posta, patrz methodology.md",
  "trades": [
   {
    "sym": "XAUUSD",
@@ -435,8 +435,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-09T14:21:41Z",
-   "r": 1.14,
-   "rAlt": 1.14,
+   "r": 1.06,
+   "rAlt": 1.06,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -1568,11 +1568,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-11-19T21:24:00Z",
+     "at": "2026-11-19T19:05:00Z",
      "byQuotes": true,
-     "level": 3644.0
+     "level": 3675.0
     }
    ],
    "flags": [
@@ -1589,11 +1589,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-11-19T21:24:00Z",
-   "r": -0.67,
-   "rAlt": -0.67,
+   "closed": "2026-11-19T19:05:00Z",
+   "r": 0.08,
+   "rAlt": 0.08,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -1685,8 +1685,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-23T08:42:12Z",
-   "r": 1.24,
-   "rAlt": 1.24,
+   "r": 1.14,
+   "rAlt": 1.14,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -2156,8 +2156,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-23T14:10:18Z",
-   "r": 1.32,
-   "rAlt": 1.32,
+   "r": 1.26,
+   "rAlt": 1.26,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -2202,89 +2202,6 @@
    "rAlt": -1.0,
    "estimate": false,
    "outcome": "SL"
-  },
-  {
-   "sym": "ETHUSD",
-   "side": "sell",
-   "entry": [
-    1805.0,
-    1815.0
-   ],
-   "sl": 1849.0,
-   "tps": [
-    1777.0,
-    1765.0,
-    1755.0,
-    1733.0
-   ],
-   "id": 219,
-   "post": 219,
-   "opened": "2026-11-23T14:15:14Z",
-   "market": "krypto",
-   "events": [
-    {
-     "type": "slmove",
-     "post": 225,
-     "at": "2026-11-23T14:33:39Z",
-     "level": 1845.0
-    },
-    {
-     "type": "tp",
-     "post": 227,
-     "at": "2026-11-23T14:50:34Z",
-     "tp": 1
-    },
-    {
-     "type": "slmove",
-     "post": 227,
-     "at": "2026-11-23T14:50:34Z",
-     "level": 1820.0
-    },
-    {
-     "type": "tp",
-     "post": 228,
-     "at": "2026-11-23T15:46:14Z",
-     "tp": 2
-    },
-    {
-     "type": "be",
-     "post": 228,
-     "at": "2026-11-23T15:46:14Z"
-    },
-    {
-     "type": "tp",
-     "post": 231,
-     "at": "2026-11-23T16:43:58Z",
-     "tp": 3
-    },
-    {
-     "type": "tp",
-     "post": 236,
-     "at": "2026-11-23T17:44:14Z",
-     "tp": 4
-    }
-   ],
-   "flags": [
-    "в посте дважды «Take-profit 3»; второй считаю TP4"
-   ],
-   "rrTp": [
-    0.85,
-    1.15,
-    1.41,
-    1.97
-   ],
-   "tpHit": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "status": "zamknięta",
-   "closed": "2026-11-23T17:44:14Z",
-   "r": 1.35,
-   "rAlt": 1.49,
-   "estimate": false,
-   "outcome": "wszystkie TP"
   },
   {
    "sym": "XAUUSD",
@@ -2398,8 +2315,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-24T13:43:46Z",
-   "r": 1.55,
-   "rAlt": 1.55,
+   "r": 1.49,
+   "rAlt": 1.49,
    "estimate": false,
    "outcome": "domknięta ręcznie"
   },
@@ -3073,8 +2990,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-11-30T14:39:47Z",
-   "r": 1.1,
-   "rAlt": 1.1,
+   "r": 1.04,
+   "rAlt": 1.04,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -3670,8 +3587,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-12-01T14:31:38Z",
-   "r": 1.39,
-   "rAlt": 1.39,
+   "r": 1.29,
+   "rAlt": 1.29,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -4060,8 +3977,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-12-03T02:10:00Z",
-   "r": 0.33,
-   "rAlt": 0.33,
+   "r": 0.42,
+   "rAlt": 0.42,
    "estimate": false,
    "outcome": "TP + BE"
   },
@@ -4253,155 +4170,6 @@
    "rAlt": -0.8,
    "estimate": false,
    "outcome": "SL po przesunięciu"
-  },
-  {
-   "sym": "BTCUSD",
-   "side": "sell",
-   "entry": [
-    52350.0,
-    52650.0
-   ],
-   "sl": 53444.0,
-   "tps": [
-    51852.0,
-    49936.0,
-    49444.0,
-    47888.0
-   ],
-   "id": 438,
-   "post": 438,
-   "opened": "2026-12-04T13:48:59Z",
-   "market": "krypto",
-   "events": [
-    {
-     "type": "tp",
-     "post": 442,
-     "at": "2026-12-04T14:01:12Z",
-     "tp": 1,
-     "share": 0.15
-    },
-    {
-     "type": "tp",
-     "post": 464,
-     "at": "2026-12-04T18:01:09Z",
-     "tp": 2,
-     "share": 0.35
-    },
-    {
-     "type": "be",
-     "post": 466,
-     "at": "2026-12-04T18:02:57Z"
-    },
-    {
-     "type": "tp",
-     "post": 469,
-     "at": "2026-12-04T18:56:53Z",
-     "tp": 3,
-     "share": 0.2
-    },
-    {
-     "type": "tp",
-     "post": 471,
-     "at": "2026-12-04T20:29:28Z",
-     "tp": 4
-    }
-   ],
-   "flags": [
-    "в посте дважды «Take-profit 3»; второй считаю TP4",
-    "#471: w poście „TP 3”, ale cena 47888.0 to TP4 z planu"
-   ],
-   "rrTp": [
-    0.69,
-    2.72,
-    3.24,
-    4.89
-   ],
-   "tpHit": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "status": "zamknięta",
-   "closed": "2026-12-04T20:29:28Z",
-   "r": 3.17,
-   "rAlt": 3.17,
-   "estimate": false,
-   "outcome": "wszystkie TP"
-  },
-  {
-   "sym": "ETHUSD",
-   "side": "sell",
-   "entry": [
-    1579,
-    1579
-   ],
-   "sl": 1611,
-   "tps": [
-    1572,
-    1555,
-    1534,
-    1492
-   ],
-   "id": 443,
-   "post": 443,
-   "opened": "2026-12-04T14:07:58Z",
-   "market": "krypto",
-   "events": [
-    {
-     "type": "tp",
-     "post": 454,
-     "at": "2026-12-04T14:38:53Z",
-     "tp": 1,
-     "share": 0.15
-    },
-    {
-     "type": "tp",
-     "post": 457,
-     "at": "2026-12-04T14:46:52Z",
-     "tp": 2,
-     "share": 0.25
-    },
-    {
-     "type": "be",
-     "post": 458,
-     "at": "2026-12-04T14:47:17Z"
-    },
-    {
-     "type": "tp",
-     "post": 465,
-     "at": "2026-12-04T18:01:54Z",
-     "tp": 3,
-     "share": 0.2
-    },
-    {
-     "type": "tp",
-     "post": 473,
-     "at": "2026-12-04T22:39:23Z",
-     "tp": 4
-    }
-   ],
-   "flags": [
-    "#447 „daję sell po cenie rynkowej / 1579” (15:16) — wejście poza strefą 1591–1597, więc R liczę od prawdziwego wejścia 1579 (stop 1611, ryzyko 32). TP1 15%, TP2 25% („łącznie 40%”), #458 SL na BE. Uwaga: na Binance ETHUSDT 1555 padło dopiero 16:15, post o TP2 jest z 15:46 — liczę wg posta (cena CFD u brokera może się różnić)"
-   ],
-   "rrTp": [
-    0.22,
-    0.75,
-    1.41,
-    2.72
-   ],
-   "tpHit": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "status": "zamknięta",
-   "closed": "2026-12-04T22:39:23Z",
-   "r": 1.59,
-   "rAlt": 1.59,
-   "estimate": false,
-   "outcome": "wszystkie TP"
   },
   {
    "sym": "XAUUSD",
@@ -4684,8 +4452,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-12-07T09:52:00Z",
-   "r": 0.26,
-   "rAlt": 0.26,
+   "r": 0.33,
+   "rAlt": 0.33,
    "estimate": false,
    "outcome": "TP + BE"
   },
@@ -5641,8 +5409,8 @@
    ],
    "status": "zamknięta",
    "closed": "2026-12-16T00:14:00Z",
-   "r": 1.63,
-   "rAlt": 1.63,
+   "r": 1.52,
+   "rAlt": 1.52,
    "estimate": false,
    "outcome": "wszystkie TP"
   },
@@ -6676,11 +6444,11 @@
      "price": 3592.0
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-22T14:45:00Z",
+     "at": "2026-12-22T14:38:00Z",
      "byQuotes": true,
-     "level": 3612.0
+     "level": 3594.0
     }
    ],
    "flags": [
@@ -6698,11 +6466,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-22T14:45:00Z",
-   "r": -0.72,
-   "rAlt": -0.72,
+   "closed": "2026-12-22T14:38:00Z",
+   "r": 0.03,
+   "rAlt": 0.03,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "BTCUSD",
@@ -6901,11 +6669,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-23T13:42:00Z",
+     "at": "2026-12-23T09:19:00Z",
      "byQuotes": true,
-     "level": 3590.0
+     "level": 3604.0
     }
    ],
    "flags": [
@@ -6922,11 +6690,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-23T13:42:00Z",
-   "r": -0.64,
-   "rAlt": -0.64,
+   "closed": "2026-12-23T09:19:00Z",
+   "r": 0.11,
+   "rAlt": 0.11,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",
@@ -7673,11 +7441,11 @@
      "tp": 1
     },
     {
-     "type": "slexit",
+     "type": "beexit",
      "post": null,
-     "at": "2026-12-29T09:46:00Z",
+     "at": "2026-12-29T08:56:00Z",
      "byQuotes": true,
-     "level": 3608.0
+     "level": 3616.0
     }
    ],
    "flags": [
@@ -7694,11 +7462,11 @@
     1
    ],
    "status": "zamknięta",
-   "closed": "2026-12-29T09:46:00Z",
-   "r": -0.56,
-   "rAlt": -0.56,
+   "closed": "2026-12-29T08:56:00Z",
+   "r": 0.19,
+   "rAlt": 0.19,
    "estimate": false,
-   "outcome": "TP + SL"
+   "outcome": "TP + BE"
   },
   {
    "sym": "XAUUSD",

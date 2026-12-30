@@ -128,7 +128,7 @@
   }
 
   function evText(t, e) {
-    const shares = t.tps.length === 3 ? [25, 25, 50] : t.tps.length === 4 ? [25, 25, 25, 25] : [];
+    const shares = t.tps.length === 3 ? [25, 35, 40] : t.tps.length === 4 ? [25, 25, 25, 25] : [];
     if (e.type === "tp") { const sh = e.share ? Math.round(e.share * 100) : shares[e.tp - 1];
       return `TP${e.tp} ${e.price ? "zrealizowany po " + px(e.price) : px(t.tps[e.tp - 1])}${e.tp === t.tps.length ? ", zamknięta reszta" : sh ? `, zamknięte ${sh}%` : ""}`; }
     if (e.type === "be") return `Stop na BE${e.level ? " (" + px(e.level) + ")" : ""}`;
