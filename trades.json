@@ -7018,19 +7018,22 @@
      "type": "tp",
      "post": 701,
      "at": "2026-12-24T09:45:12Z",
-     "tp": 1
+     "tp": 1,
+     "share": 0.25
     },
     {
      "type": "tp",
      "post": 707,
      "at": "2026-12-24T15:16:51Z",
-     "tp": 2
+     "tp": 2,
+     "share": 0.25
     },
     {
      "type": "tp",
      "post": 708,
      "at": "2026-12-24T15:17:21Z",
-     "tp": 3
+     "tp": 3,
+     "share": 0.25
     },
     {
      "type": "be",
@@ -7058,7 +7061,7 @@
    "status": "zamknięta",
    "closed": "2026-12-24T18:36:46Z",
    "r": 0.99,
-   "rAlt": 0.51,
+   "rAlt": 0.99,
    "estimate": false,
    "outcome": "TP + BE"
   },
