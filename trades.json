@@ -7699,6 +7699,66 @@
   },
   {
    "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3582.0,
+    3587.0
+   ],
+   "sl": 3567.0,
+   "tps": [
+    3591.0,
+    3595.0,
+    3600.0,
+    3620.0
+   ],
+   "id": 756,
+   "post": 756,
+   "opened": "2026-12-29T10:34:54Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 758,
+     "at": "2026-12-29T10:45:32Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 760,
+     "at": "2026-12-29T10:57:55Z",
+     "tp": 2
+    },
+    {
+     "type": "beexit",
+     "post": null,
+     "at": "2026-12-29T13:06:00Z",
+     "byQuotes": true,
+     "level": 3584.5
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.37,
+    0.6,
+    0.89,
+    2.03
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-29T13:06:00Z",
+   "r": 0.24,
+   "rAlt": 0.24,
+   "estimate": false,
+   "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
    "side": "sell",
    "entry": [
     3558.0,
