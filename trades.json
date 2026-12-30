@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T12:28:14Z",
- "source": "VIP Cryptur, zamknięte transakcje od posta #30",
+ "updated": "2026-12-30T17:52:08Z",
+ "source": "VIP Cryptur, zamknięte transakcje i aktywne po TP od posta #30",
  "method": "R po częściowych zamknięciach 25/35/40 (4 TP: 25/25/25/25), lub wg % z posta, patrz methodology.md",
  "trades": [
   {
@@ -7823,6 +7823,153 @@
    "rAlt": 1.06,
    "estimate": false,
    "outcome": "wszystkie TP"
+  },
+  {
+   "sym": "ETHUSD",
+   "side": "sell",
+   "entry": [
+    1581.0,
+    1585.0
+   ],
+   "sl": 1595.0,
+   "tps": [
+    1575.0,
+    1562.0,
+    null
+   ],
+   "id": 771,
+   "post": 771,
+   "opened": "2026-12-30T15:31:00Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 772,
+     "at": "2026-12-30T15:46:14Z",
+     "tp": 1,
+     "share": 0.3
+    },
+    {
+     "type": "tp",
+     "post": 783,
+     "at": "2026-12-30T17:52:08Z",
+     "tp": 2,
+     "share": 0.3
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.67,
+    1.75,
+    null
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "otwarta",
+   "rRealized": 0.72,
+   "openShare": 0.4,
+   "r": null,
+   "lastUpdate": "2026-12-30T17:52:08Z"
+  },
+  {
+   "sym": "BTCUSD",
+   "side": "sell",
+   "entry": [
+    48950.0,
+    49050.0
+   ],
+   "sl": 49177.0,
+   "tps": [
+    48790.0,
+    48480.0,
+    null
+   ],
+   "id": 773,
+   "post": 773,
+   "opened": "2026-12-30T15:59:09Z",
+   "market": "krypto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 775,
+     "at": "2026-12-30T16:12:03Z",
+     "tp": 1,
+     "share": 0.2
+    },
+    {
+     "type": "tp",
+     "post": 782,
+     "at": "2026-12-30T17:51:59Z",
+     "tp": 2,
+     "share": 0.3
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    1.19,
+    2.94,
+    null
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "otwarta",
+   "rRealized": 1.12,
+   "openShare": 0.5,
+   "r": null,
+   "lastUpdate": "2026-12-30T17:51:59Z"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "sell",
+   "entry": [
+    3525.0,
+    3530.0
+   ],
+   "sl": 3545.0,
+   "tps": [
+    3521.0,
+    3517.0,
+    null,
+    null
+   ],
+   "id": 776,
+   "post": 776,
+   "opened": "2026-12-30T16:22:22Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 777,
+     "at": "2026-12-30T17:00:34Z",
+     "tp": 1
+    },
+    {
+     "type": "tp",
+     "post": 779,
+     "at": "2026-12-30T17:00:54Z",
+     "tp": 2
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.37,
+    0.6,
+    null,
+    null
+   ],
+   "tpHit": [
+    1,
+    2
+   ],
+   "status": "otwarta",
+   "rRealized": 0.24,
+   "openShare": 0.5,
+   "r": null,
+   "lastUpdate": "2026-12-30T17:00:54Z"
   }
  ]
 }
