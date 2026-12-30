@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:26:00Z",
+ "updated": "2026-12-29T09:46:00Z",
  "source": "VIP Cryptur, zamknięte transakcje od posta #30",
  "method": "R po częściowych zamknięciach 25/25/50 (4 TP: 25/25/25/25), patrz methodology.md",
  "trades": [
@@ -7643,6 +7643,59 @@
    "rAlt": 0.08,
    "estimate": false,
    "outcome": "TP + BE"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3614.0,
+    3618.0
+   ],
+   "sl": 3608.0,
+   "tps": [
+    3622.0,
+    3626.0,
+    3630.0,
+    3640.0
+   ],
+   "id": 752,
+   "post": 752,
+   "opened": "2026-12-29T08:14:57Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 754,
+     "at": "2026-12-29T08:40:37Z",
+     "tp": 1
+    },
+    {
+     "type": "slexit",
+     "post": null,
+     "at": "2026-12-29T09:46:00Z",
+     "byQuotes": true,
+     "level": 3608.0
+    }
+   ],
+   "flags": [
+    "w kanale nie było posta o zamknięciu reszty; dalszy przebieg z notowań minutowych (Dukascopy): następny TP albo stop (pierwotny SL, a po przeniesieniu — BE), co było pierwsze"
+   ],
+   "remainderByQuotes": true,
+   "rrTp": [
+    0.75,
+    1.25,
+    1.75,
+    3.0
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "zamknięta",
+   "closed": "2026-12-29T09:46:00Z",
+   "r": -0.56,
+   "rAlt": -0.56,
+   "estimate": false,
+   "outcome": "TP + SL"
   }
  ]
 }
