@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:14:52Z",
+ "updated": "2026-12-31T03:05:31Z",
  "source": "VIP Cryptur, zamknięte transakcje i aktywne po TP od posta #30",
  "method": "R po częściowych zamknięciach 25/35/40 (4 TP: 25/25/25/25), lub wg % z posta, patrz methodology.md",
  "trades": [
@@ -7949,7 +7949,7 @@
    "tps": [
     3521.0,
     3517.0,
-    null,
+    3513.0,
     null
    ],
    "id": 776,
@@ -7968,24 +7968,31 @@
      "post": 779,
      "at": "2026-12-30T17:00:54Z",
      "tp": 2
+    },
+    {
+     "type": "tp",
+     "post": 788,
+     "at": "2026-12-31T03:05:31Z",
+     "tp": 3
     }
    ],
    "flags": [],
    "rrTp": [
     0.37,
     0.6,
-    null,
+    0.83,
     null
    ],
    "tpHit": [
     1,
-    2
+    2,
+    3
    ],
    "status": "otwarta",
-   "rRealized": 0.24,
-   "openShare": 0.5,
+   "rRealized": 0.45,
+   "openShare": 0.25,
    "r": null,
-   "lastUpdate": "2026-12-30T17:00:54Z"
+   "lastUpdate": "2026-12-31T03:05:31Z"
   }
  ]
 }
