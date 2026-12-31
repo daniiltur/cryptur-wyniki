@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:05:31Z",
+ "updated": "2026-12-31T09:26:18Z",
  "source": "VIP Cryptur, zamknięte transakcje i aktywne po TP od posta #30",
  "method": "R po częściowych zamknięciach 25/35/40 (4 TP: 25/25/25/25), lub wg % z posta, patrz methodology.md",
  "trades": [
@@ -7993,6 +7993,48 @@
    "openShare": 0.25,
    "r": null,
    "lastUpdate": "2026-12-31T03:05:31Z"
+  },
+  {
+   "sym": "XAUUSD",
+   "side": "buy",
+   "entry": [
+    3564.0,
+    3568.0
+   ],
+   "sl": 3548.0,
+   "tps": [
+    3572.0,
+    null,
+    null,
+    null
+   ],
+   "id": 795,
+   "post": 795,
+   "opened": "2026-12-31T09:10:52Z",
+   "market": "złoto",
+   "events": [
+    {
+     "type": "tp",
+     "post": 797,
+     "at": "2026-12-31T09:26:18Z",
+     "tp": 1
+    }
+   ],
+   "flags": [],
+   "rrTp": [
+    0.33,
+    null,
+    null,
+    null
+   ],
+   "tpHit": [
+    1
+   ],
+   "status": "otwarta",
+   "rRealized": 0.08,
+   "openShare": 0.75,
+   "r": null,
+   "lastUpdate": "2026-12-31T09:26:18Z"
   }
  ]
 }
